@@ -1,0 +1,526 @@
+[
+  {
+    "id": "BH001",
+    "active": "Safari",
+    "request": "Go back one page and zoom in there twice.",
+    "expected": [
+      "back",
+      "zoomIn",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH002",
+    "active": "Ardia",
+    "request": "Take me forward a page and find 'season passes' on it.",
+    "expected": [
+      "forward",
+      "find",
+      "type:season passes"
+    ]
+  },
+  {
+    "id": "BH003",
+    "active": "Safari",
+    "request": "Bring back the tab I closed and zoom in once.",
+    "expected": [
+      "reopenTab",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH004",
+    "active": "Ardia",
+    "request": "Go back two pages, then bring up the find box.",
+    "expected": [
+      "back",
+      "back",
+      "find"
+    ]
+  },
+  {
+    "id": "BH005",
+    "active": "Safari",
+    "request": "Zoom in a notch and look for 'hours and directions' on this page.",
+    "expected": [
+      "zoomIn",
+      "find",
+      "type:hours and directions"
+    ]
+  },
+  {
+    "id": "BH006",
+    "active": "Ardia",
+    "request": "Copy this tab's URL and switch over to Calendar.",
+    "expected": [
+      "address",
+      "copy",
+      "launch:Calendar"
+    ]
+  },
+  {
+    "id": "BH007",
+    "active": "Safari",
+    "request": "Open another tab, paste the link from my clipboard into the address bar and hit return.",
+    "expected": [
+      "newTab",
+      "address",
+      "paste",
+      "enter"
+    ]
+  },
+  {
+    "id": "BH008",
+    "active": "Ardia",
+    "request": "In this tab, go to https://example.org/trails and zoom in one step.",
+    "expected": [
+      "address",
+      "type:https://example.org/trails",
+      "enter",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH009",
+    "active": "Safari",
+    "request": "Load https://example.com/guide in the current tab, then find 'parking' on the page.",
+    "expected": [
+      "address",
+      "type:https://example.com/guide",
+      "enter",
+      "find",
+      "type:parking"
+    ]
+  },
+  {
+    "id": "BH010",
+    "active": "Ardia",
+    "request": "In a new tab search the web for 'bread and butter pickles', then zoom in.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:bread and butter pickles",
+      "enter",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH011",
+    "active": "Safari",
+    "request": "Back up a page and copy the URL from the address bar.",
+    "expected": [
+      "back",
+      "address",
+      "copy"
+    ]
+  },
+  {
+    "id": "BH012",
+    "active": "Ardia",
+    "request": "Reopen my last closed tab, then go back one page in it and zoom in.",
+    "expected": [
+      "reopenTab",
+      "back",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH013",
+    "active": "TextEdit",
+    "request": "Select everything, copy it and bring up the find box here. Paste in what you copied.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "find",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH014",
+    "active": "Pages",
+    "request": "Replace the whole document with the words 'Ready for review'.",
+    "expected": [
+      "selectAll",
+      "type:Ready for review"
+    ]
+  },
+  {
+    "id": "BH015",
+    "active": "Notes",
+    "request": "Paste over all the text in this note with what's on my clipboard.",
+    "expected": [
+      "selectAll",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH016",
+    "active": "TextEdit",
+    "request": "Undo that last edit, then select and copy the entire document.",
+    "expected": [
+      "undo",
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "BH017",
+    "active": "Pages",
+    "request": "Redo the last change and open Find for 'north and south'.",
+    "expected": [
+      "redo",
+      "find",
+      "type:north and south"
+    ]
+  },
+  {
+    "id": "BH018",
+    "active": "Notes",
+    "request": "Undo twice and then redo just one of those changes.",
+    "expected": [
+      "undo",
+      "undo",
+      "redo"
+    ]
+  },
+  {
+    "id": "BH019",
+    "active": "TextEdit",
+    "request": "Start a new document and type exactly 'Copy and paste'.",
+    "expected": [
+      "new",
+      "type:Copy and paste"
+    ]
+  },
+  {
+    "id": "BH020",
+    "active": "Pages",
+    "request": "Copy the highlighted words and paste them into Find here.",
+    "expected": [
+      "copy",
+      "find",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH021",
+    "active": "TextEdit",
+    "request": "Select all of this, copy it, then replace it with 'Draft two'.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "type:Draft two"
+    ]
+  },
+  {
+    "id": "BH022",
+    "active": "Notes",
+    "request": "Make a new note, paste what's on the clipboard, then select all the text.",
+    "expected": [
+      "new",
+      "paste",
+      "selectAll"
+    ]
+  },
+  {
+    "id": "BH023",
+    "active": "TextEdit",
+    "request": "Undo the last two edits and search this document for 'revised date'.",
+    "expected": [
+      "undo",
+      "undo",
+      "find",
+      "type:revised date"
+    ]
+  },
+  {
+    "id": "BH024",
+    "active": "Notes",
+    "request": "Copy the selection and then start a new note titled by typing 'Day trips'.",
+    "expected": [
+      "copy",
+      "new",
+      "type:Day trips"
+    ]
+  },
+  {
+    "id": "BH025",
+    "active": "Preview",
+    "request": "Copy the selection, move to TextEdit and open Find there, then paste it in.",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "find",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH026",
+    "active": "Pages",
+    "request": "Copy all the text here and paste it into a brand new note in Notes.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH027",
+    "active": "Safari",
+    "request": "Copy the web address from the address bar into a new TextEdit document.",
+    "expected": [
+      "address",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH028",
+    "active": "Notes",
+    "request": "Copy what's highlighted and use it as a web search in Safari's current tab.",
+    "expected": [
+      "copy",
+      "launch:Safari",
+      "address",
+      "paste",
+      "enter"
+    ]
+  },
+  {
+    "id": "BH029",
+    "active": "Calendar",
+    "request": "Bring up Ardia, open a fresh tab there and search for 'ferry to Bainbridge'.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:ferry to Bainbridge",
+      "enter"
+    ]
+  },
+  {
+    "id": "BH030",
+    "active": "Finder",
+    "request": "Switch to Preview and look for 'appendix three' in the open document.",
+    "expected": [
+      "launch:Preview",
+      "find",
+      "type:appendix three"
+    ]
+  },
+  {
+    "id": "BH031",
+    "active": "Mail",
+    "request": "Copy the selected text, go to Pages and search the current document for that text.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "find",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH032",
+    "active": "Ardia",
+    "request": "Copy this selection, go to Notes, start a note and paste it. Then switch back to Ardia.",
+    "expected": [
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste",
+      "launch:Ardia"
+    ]
+  },
+  {
+    "id": "BH033",
+    "active": "TextEdit",
+    "request": "Select the whole document, copy it and switch to Mail without pasting.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Mail"
+    ]
+  },
+  {
+    "id": "BH034",
+    "active": "Calendar",
+    "request": "Open TextEdit, make a new document, type 'Lunch and learn' and return to Calendar.",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:Lunch and learn",
+      "launch:Calendar"
+    ]
+  },
+  {
+    "id": "BH035",
+    "active": "Notes",
+    "request": "Switch over to Safari, go back one page and zoom in twice there.",
+    "expected": [
+      "launch:Safari",
+      "back",
+      "zoomIn",
+      "zoomIn"
+    ]
+  },
+  {
+    "id": "BH036",
+    "active": "Pages",
+    "request": "First copy the selection. Then in Ardia, open a new tab and paste it into the address bar without submitting.",
+    "expected": [
+      "copy",
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "paste"
+    ]
+  },
+  {
+    "id": "BH037",
+    "active": "Safari",
+    "request": "Go back to the page where I saw the green jacket and zoom in.",
+    "expected": []
+  },
+  {
+    "id": "BH038",
+    "active": "Ardia",
+    "request": "Open a tab and search for whichever of those two places is closer.",
+    "expected": []
+  },
+  {
+    "id": "BH039",
+    "active": "Safari",
+    "request": "Find 'schedule' on this page and zoom in only if it's in a table.",
+    "expected": []
+  },
+  {
+    "id": "BH040",
+    "active": "Ardia",
+    "request": "Copy the address from the tab with the lower price and paste it in Notes.",
+    "expected": []
+  },
+  {
+    "id": "BH041",
+    "active": "Safari",
+    "request": "Go back one page or maybe forward one, then look for 'stops'.",
+    "expected": []
+  },
+  {
+    "id": "BH042",
+    "active": "Ardia",
+    "request": "Open a new tab and find that article from last week about trees.",
+    "expected": []
+  },
+  {
+    "id": "BH043",
+    "active": "Safari",
+    "request": "Reopen the last closed tab unless it's the map, then zoom in.",
+    "expected": []
+  },
+  {
+    "id": "BH044",
+    "active": "Ardia",
+    "request": "Go back a page and translate the first paragraph into French.",
+    "expected": []
+  },
+  {
+    "id": "BH045",
+    "active": "TextEdit",
+    "request": "Select everything in the second paragraph and copy it.",
+    "expected": []
+  },
+  {
+    "id": "BH046",
+    "active": "Notes",
+    "request": "Copy the selection into a new note in the folder I used yesterday.",
+    "expected": []
+  },
+  {
+    "id": "BH047",
+    "active": "Pages",
+    "request": "Undo until the photo is back and then copy its caption.",
+    "expected": []
+  },
+  {
+    "id": "BH048",
+    "active": "TextEdit",
+    "request": "Make a new document and type the title we agreed on.",
+    "expected": []
+  },
+  {
+    "id": "BH049",
+    "active": "Notes",
+    "request": "Paste here, but only if the clipboard contains a street address.",
+    "expected": []
+  },
+  {
+    "id": "BH050",
+    "active": "Pages",
+    "request": "Select all and turn just the names into a bulleted list.",
+    "expected": []
+  },
+  {
+    "id": "BH051",
+    "active": "TextEdit",
+    "request": "Copy either the heading or the footer, whichever looks better, into a new document.",
+    "expected": []
+  },
+  {
+    "id": "BH052",
+    "active": "Notes",
+    "request": "Start a new note and organize my selected text by topic in it.",
+    "expected": []
+  },
+  {
+    "id": "BH053",
+    "active": "Calendar",
+    "request": "Open whichever browser has my train tickets and search the page for 'coach'.",
+    "expected": []
+  },
+  {
+    "id": "BH054",
+    "active": "Mail",
+    "request": "Copy the selection and paste it into the right draft in TextEdit.",
+    "expected": []
+  },
+  {
+    "id": "BH055",
+    "active": "Finder",
+    "request": "Switch to Pages or Notes and make a new one there, I'm not sure which yet.",
+    "expected": []
+  },
+  {
+    "id": "BH056",
+    "active": "Preview",
+    "request": "Copy the highlighted text and paste a shorter version into a new note.",
+    "expected": []
+  },
+  {
+    "id": "BH057",
+    "active": "TextEdit",
+    "request": "If I wanted to copy everything into a new note, what would I press?",
+    "expected": []
+  },
+  {
+    "id": "BH058",
+    "active": "Safari",
+    "request": "Don't go back or zoom in. What do those shortcuts do?",
+    "expected": []
+  },
+  {
+    "id": "BH059",
+    "active": "Notes",
+    "request": "I was going to say copy this and open Pages, but hold off on both.",
+    "expected": []
+  },
+  {
+    "id": "BH060",
+    "active": "Pages",
+    "request": "Before you select all and paste, tell me what that would replace.",
+    "expected": []
+  }
+]

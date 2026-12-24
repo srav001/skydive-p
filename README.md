@@ -102,6 +102,7 @@ The verification script runs the signed app from outside the repository with IP 
 
 ## Tests and design
 
+- [Current checkpoint, next steps and silent test instructions](progress.md)
 - [Verification, performance and model comparison](docs/performance.md)
 - [Speech lifecycle and replay](docs/speech.md)
 - [Gemma runtime, model provenance and data flow](docs/gemma.md)

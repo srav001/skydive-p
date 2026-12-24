@@ -1,0 +1,193 @@
+--- a/Sources/Skydive/AppController.swift
++++ b/Sources/Skydive/AppController.swift
+@@ -109,6 +109,7 @@
+         }
+         session.onChange = { [weak self] in self?.update($0) }
+         speech.onLevel = { [weak self] in self?.overlay?.updateLevel($0) }
++        speech.dictationTurn = { [weak self] in self?.session.dictationTurn }
+         speech.onUncertainMovement = { [weak self] in self?.session.clarifyMovement($0) }
+         // Early text can warm local vision, never submit or approve a command.
+         speech.onTentativeTranscript = { [weak self] text in
+--- a/Sources/SkydiveCore/Session.swift
++++ b/Sources/SkydiveCore/Session.swift
+@@ -79,6 +79,12 @@
+     package var plan: [String] { pending.map { $0.command.description } }
+     package var hasFollowUp: Bool { outcome != nil || options != nil }
+     package var keepsChatDraft: Bool { handsFree && chatDraft != nil }
++    /// Audio captured for a message must never become a command when that
++    /// prompt disappears, or be reused by a newer prompt.
++    package var dictationTurn: UUID? {
++        if case .awaitingMessage = phase { return requestID }
++        return nil
++    }
+     package var messageTimeRemaining: Duration? {
+         guard case .awaitingMessage(_, let here?) = phase else { return nil }
+         return max(.zero, now().duration(to: here.expires))
+--- a/Sources/SkydiveSpeech/SpeechInput.swift
++++ b/Sources/SkydiveSpeech/SpeechInput.swift
+@@ -22,6 +22,8 @@
+     public var onTranscript: ((String) -> Void)?
+     package var onUncertainMovement: ((LiveVoice.Question) -> Void)?
+     public var onSpeechStart: ((ContinuousClock.Instant) -> Void)?
++    /// A stable identity while the app is collecting literal message text.
++    package var dictationTurn: (@MainActor () -> UUID?)?
+     public var onError: ((Error) -> Void)?
+
+     private let capture: any SpeechCapture
+@@ -51,6 +53,8 @@
+     /// Only the current, at most 30-second phrase owns audio. A preceding
+     /// clause may affect parsing, but only the last onset can submit it.
+     private var phraseStart = 0
++    private var phraseTurn: UUID?
++    private var turnIsCurrent: Bool { !continuous || phraseTurn == dictationTurn?() }
+     private var pendingAudio = [Int: [Float]]()
+     private enum Reading: Sendable {
+         case words(String)
+@@ -216,6 +220,7 @@
+         guard status != .idle else { return }
+         generation += 1
+         capture.stop()
++        phraseTurn = nil
+         pendingAudio.removeAll()
+         prediction = nil
+         fragment = nil
+@@ -256,6 +261,7 @@
+     }
+
+     private func handle(_ events: [SpeechSegmenter.Event], generation id: Int) {
++        var deliveredOnset = onsetID
+         for event in events {
+             guard generation == id, status != .idle else { return }
+             switch event {
+@@ -291,19 +297,30 @@
+             // Without a device clock use the earlier start request, never
+             // a later delivery time that could turn queued speech into consent.
+             onSpeechStart?((capture.firstSampleTime ?? captureRequested) + offset)
++            deliveredOnset += 1
++            // Onset handling can expire a prompt. Bind the surviving audio
++            // before queued engine work runs, never joining across prompts.
++            guard continuous, generation == id, deliveredOnset >= phraseStart else { continue }
++            let turn = dictationTurn?()
++            if turn != phraseTurn {
++                phraseTurn = turn
++                phraseStart = deliveredOnset
++                pendingAudio = pendingAudio.filter { $0.key >= deliveredOnset }
++                fragment = nil
++            }
+         }
+         if let fragment, fragment.onset == onsetID, status == .transcribing || segmenter?.canContinue == false {
+             self.fragment = nil
+-            onTranscript?(fragment.text)
++            if turnIsCurrent { onTranscript?(fragment.text) }
+         }
+     }
+
+     /// On short, faint turns the encoder's frame alignment can invert a
+     /// direction. Recheck only potential movements with fixed quiet context.
+     /// Never execute an alternate transcript or apply this to dictation.
+-    private nonisolated static func readLive(_ audio: [Float], with engine: any SpeechEngine) async throws -> Reading {
++    private nonisolated static func readLive(_ audio: [Float], dictating: Bool, with engine: any SpeechEngine) async throws -> Reading {
+         let text = try await engine.transcribe(audio).trimmed
+-        guard audio.count <= SpeechSegmenter.sampleRate * 3 / 2,
++        guard !dictating, audio.count <= SpeechSegmenter.sampleRate * 3 / 2,
+               vDSP.maximumMagnitude(audio) < NanoEngine.quietPeak,
+               let movement = LiveVoice.movement(text) else { return .words(text) }
+         let quiet = [Float](repeating: 0, count: NanoEngine.context)
+@@ -329,12 +346,12 @@
+                   self?.budget.allowsLiveWork == true,
+                   let audio = self?.segmenter?.tentativeAudio() else { return }
+             // A failed guess is retried normally only if the endpoint is confirmed.
+-            guard let reading = try? await Self.readLive(audio, with: engine),
++            guard let reading = try? await Self.readLive(audio, dictating: self?.phraseTurn != nil, with: engine),
+                   let self, self.generation == id else { return }
+             self.audioAvailable()
+             guard self.generation == id, self.onsetID == onset, self.prediction?.count == count else { return }
+             self.prediction = (count, reading)
+-            if case .words(let text) = reading, self.speechActive, self.status == .recording, !text.isEmpty {
++            if case .words(let text) = reading, self.turnIsCurrent, self.speechActive, self.status == .recording, !text.isEmpty {
+                 self.onTentativeTranscript?(text)
+             }
+         }
+@@ -376,7 +393,7 @@
+                        prediction.count == samples.count, let reading = prediction.reading {
+                         result = .success(reading)
+                     } else if self?.continuous == true {
+-                        result = .success(try await Self.readLive(samples, with: engine))
++                        result = .success(try await Self.readLive(samples, dictating: self?.phraseTurn != nil, with: engine))
+                     } else {
+                         let audio = self?.retrySection.map { $0 + samples } ?? samples
+                         let text = try await engine.transcribe(audio)
+@@ -402,7 +419,7 @@
+                 case .success(.unclear(let question)):
+                     // Do not turn part of a condition or negation into a
+                     // standalone action, or prompt over a newer utterance.
+-                    if current, self.fragment == nil {
++                    if current, self.turnIsCurrent, self.fragment == nil {
+                         self.segmenter?.acceptBoundary()
+                         self.onUncertainMovement?(question)
+                     }
+@@ -428,7 +445,7 @@
+             fragment = (onset, text)
+         } else if current {
+             segmenter?.acceptBoundary()
+-            if !text.isEmpty { onTranscript?(text) }
++            if turnIsCurrent, !text.isEmpty { onTranscript?(text) }
+         }
+     }
+
+--- a/Tests/SkydiveSpeechTests/SpeechInputTests.swift
++++ b/Tests/SkydiveSpeechTests/SpeechInputTests.swift
+@@ -205,6 +205,53 @@
+         }
+     }
+
++    @Test(arguments: [true, false])
++    func quietDictationUsesThePromptEstablishedAtOnset(preview: Bool) async throws {
++        let capture = ReplayCapture(), engine = FakeEngine(script: ["go back", "go forward"])
++        let input = SpeechInput(capture: capture, engine: engine)
++        var turn: UUID?
++        var guesses = [String](), transcripts = [String]()
++        input.onSpeechStart = { _ in turn = UUID() }
++        input.dictationTurn = { turn }
++        input.onTentativeTranscript = { guesses.append($0) }
++        input.onTranscript = { transcripts.append($0) }
++        input.onUncertainMovement = { _ in Issue.record("Dictation is not navigation") }
++        input.start(continuous: true)
++        defer { input.cancel() }
++        capture.feed(signal(18, level: 0.015) + silence(preview ? 9 : 19))
++        if preview {
++            try #require(await eventually { guesses == ["go back"] })
++            capture.feed(silence(10))
++        }
++        try #require(await eventually { transcripts == ["go back"] })
++        #expect(await engine.calls == 1)
++    }
++
++    @Test(arguments: [true, false])
++    func anInvalidatedPromptCannotDispatchLateWords(replaced: Bool) async throws {
++        let capture = ReplayCapture(), engine = FakeEngine(script: ["go back", "Scroll down.", "Scroll up."])
++        let input = SpeechInput(capture: capture, engine: engine)
++        var turn: UUID? = UUID()
++        var questions = 0
++        input.dictationTurn = { turn }
++        input.onTranscript = { Issue.record("Stale or disputed command: \($0)") }
++        input.onUncertainMovement = { _ in questions += 1 }
++        input.start(continuous: true)
++        defer { input.cancel() }
++        let audio = signal(18, level: 0.015) + silence(19)
++        capture.feed(audio)
++        turn = replaced ? UUID() : nil
++        input.finish()
++        try #require(await eventually { input.status == .idle })
++        #expect(questions == 0)
++        #expect(await engine.calls == 1)
++        turn = nil
++        input.start(continuous: true)
++        capture.feed(audio)
++        try #require(await eventually { questions == 1 })
++        #expect(await engine.calls == 3)
++    }
++
+     @Test func livePreviewWaitsForSilenceAndDecodesOnce() async throws {
+         let capture = ReplayCapture(), engine = FakeEngine()
+         let input = SpeechInput(capture: capture, engine: engine)
