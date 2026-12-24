@@ -1,0 +1,4834 @@
+[
+  {
+    "app": "Folio Studio",
+    "id": "folio",
+    "controls": [
+      {
+        "label": "New Portfolio",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Export Proofs",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Arrange Pages",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Invite Reviewers",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Page Layout",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Presentation Mode",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Studio",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Saffron Editorial",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Saffron Editorial"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Saffron Editorial"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Saffron Editorial"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Saffron Editorial"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Saffron Editorial"
+      },
+      {
+        "label": "Quartz Catalog",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Quartz Catalog"
+      },
+      {
+        "label": "Lake House",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Lake House"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Lake House"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Lake House"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Lake House"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Lake House"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Lake House"
+      },
+      {
+        "label": "Cedar Lookbook",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Cedar Lookbook"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Cedar Lookbook"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Cedar Lookbook"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Cedar Lookbook"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cedar Lookbook"
+      },
+      {
+        "label": "Juniper Portraits",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Juniper Portraits"
+      },
+      {
+        "label": "Fennel Annual",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Fennel Annual"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Fennel Annual"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Fennel Annual"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Fennel Annual"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Fennel Annual"
+      },
+      {
+        "label": "Copper Journal",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Copper Journal"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Copper Journal"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Copper Journal"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Copper Journal"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Copper Journal"
+      },
+      {
+        "label": "Bluebird Monograph",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Bluebird Monograph"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Bluebird Monograph"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Bluebird Monograph"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Bluebird Monograph"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Bluebird Monograph"
+      },
+      {
+        "label": "Starlight Portfolio",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Starlight Portfolio"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Starlight Portfolio"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Starlight Portfolio"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Starlight Portfolio"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Starlight Portfolio"
+      },
+      {
+        "label": "Golden Workshop",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Golden Workshop"
+      },
+      {
+        "label": "Sunday Press",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Sunday Press"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Sunday Press"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Sunday Press"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Sunday Press"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Sunday Press"
+      },
+      {
+        "label": "Willow Gallery",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Willow Gallery"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXButton",
+        "context": "Willow Gallery"
+      },
+      {
+        "label": "Rename",
+        "role": "AXButton",
+        "context": "Willow Gallery"
+      },
+      {
+        "label": "Preview",
+        "role": "AXButton",
+        "context": "Willow Gallery"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Willow Gallery"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Arrange Pages",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Invite Reviewers button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click create another portfolio",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click download review copies",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Lake House",
+        "expected": [
+          26
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          26,
+          39,
+          70
+        ]
+      },
+      {
+        "request": "Click Show Print Invoice",
+        "expected": []
+      },
+      {
+        "request": "Click Show Poster Template",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Harbor Recipes",
+    "id": "recipes",
+    "controls": [
+      {
+        "label": "Add Recipe",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Shopping List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Meal Calendar",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Pantry Inventory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Serving Size",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Cooking Notes",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Recipes",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Maple Oats",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Maple Oats"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Maple Oats"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Maple Oats"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Maple Oats"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Maple Oats"
+      },
+      {
+        "label": "Lemon Risotto",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Lemon Risotto"
+      },
+      {
+        "label": "Coconut Curry",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Coconut Curry"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Coconut Curry"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Coconut Curry"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Coconut Curry"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Coconut Curry"
+      },
+      {
+        "label": "Apple Galette",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Apple Galette"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Apple Galette"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Apple Galette"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Apple Galette"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Apple Galette"
+      },
+      {
+        "label": "Ginger Noodles",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Ginger Noodles"
+      },
+      {
+        "label": "Basil Soup",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Basil Soup"
+      },
+      {
+        "label": "Beet Salad",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Beet Salad"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Beet Salad"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Beet Salad"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Beet Salad"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Beet Salad"
+      },
+      {
+        "label": "Plum Crumble",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Plum Crumble"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Plum Crumble"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Plum Crumble"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Plum Crumble"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Plum Crumble"
+      },
+      {
+        "label": "Mushroom Stew",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Mushroom Stew"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Mushroom Stew"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Mushroom Stew"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Mushroom Stew"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Mushroom Stew"
+      },
+      {
+        "label": "Herb Omelet",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Herb Omelet"
+      },
+      {
+        "label": "Pear Tart",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Pear Tart"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Pear Tart"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Pear Tart"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Pear Tart"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Pear Tart"
+      },
+      {
+        "label": "Olive Focaccia",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Olive Focaccia"
+      },
+      {
+        "label": "Add to Plan",
+        "role": "AXButton",
+        "context": "Olive Focaccia"
+      },
+      {
+        "label": "Edit Recipe",
+        "role": "AXButton",
+        "context": "Olive Focaccia"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Olive Focaccia"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Olive Focaccia"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Meal Calendar",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Pantry Inventory button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click create a cooking entry",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click send grocery checklist to printer",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Basil Soup",
+        "expected": [
+          45
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          45,
+          70
+        ]
+      },
+      {
+        "request": "Click Order Groceries",
+        "expected": []
+      },
+      {
+        "request": "Click Bake Timer",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Mosaic Classroom",
+    "id": "classroom",
+    "controls": [
+      {
+        "label": "Create Assignment",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Show Attendance",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Class Schedule",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Grade Summary",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Student Groups",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Course Materials",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Classroom",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Clay Workshop",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Clay Workshop"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Clay Workshop"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Clay Workshop"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Clay Workshop"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Clay Workshop"
+      },
+      {
+        "label": "River Geography",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "River Geography"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "River Geography"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "River Geography"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "River Geography"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "River Geography"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "River Geography"
+      },
+      {
+        "label": "Plant Cells",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Plant Cells"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Plant Cells"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Plant Cells"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Plant Cells"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Plant Cells"
+      },
+      {
+        "label": "Poetry Circle",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Poetry Circle"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Poetry Circle"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Poetry Circle"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Poetry Circle"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Poetry Circle"
+      },
+      {
+        "label": "Solar System",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Solar System"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Solar System"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Solar System"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Solar System"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Solar System"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Solar System"
+      },
+      {
+        "label": "Fraction Practice",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Fraction Practice"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Fraction Practice"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Fraction Practice"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Fraction Practice"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Fraction Practice"
+      },
+      {
+        "label": "Jazz History",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Jazz History"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Jazz History"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Jazz History"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Jazz History"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Jazz History"
+      },
+      {
+        "label": "Ocean Currents",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Ocean Currents"
+      },
+      {
+        "label": "Folktales",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Folktales"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Folktales"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Folktales"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Folktales"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Folktales"
+      },
+      {
+        "label": "Stone Sculpture",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Stone Sculpture"
+      },
+      {
+        "label": "Logic Puzzles",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Logic Puzzles"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Logic Puzzles"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Logic Puzzles"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Logic Puzzles"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Logic Puzzles"
+      },
+      {
+        "label": "Forest Ecology",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Open Lesson",
+        "role": "AXButton",
+        "context": "Forest Ecology"
+      },
+      {
+        "label": "Edit Lesson",
+        "role": "AXButton",
+        "context": "Forest Ecology"
+      },
+      {
+        "label": "Resources",
+        "role": "AXButton",
+        "context": "Forest Ecology"
+      },
+      {
+        "label": "Review",
+        "role": "AXButton",
+        "context": "Forest Ecology"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Forest Ecology"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Class Schedule",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Grade Summary button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click prepare a new homework task",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click display who attended class",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Ocean Currents",
+        "expected": [
+          57
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          57,
+          70
+        ]
+      },
+      {
+        "request": "Click Dismiss Class",
+        "expected": []
+      },
+      {
+        "request": "Click Start Video Lesson",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Evergreen Nursery",
+    "id": "nursery",
+    "controls": [
+      {
+        "label": "Register Plant",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Care Guide",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Watering Schedule",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Garden Zones",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Growth History",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Plant Catalogue",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Nursery",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Silver Fern",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Silver Fern"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Silver Fern"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Silver Fern"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Silver Fern"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Silver Fern"
+      },
+      {
+        "label": "Lemon Thyme",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Lemon Thyme"
+      },
+      {
+        "label": "Alpine Violet",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Alpine Violet"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Alpine Violet"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Alpine Violet"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Alpine Violet"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Alpine Violet"
+      },
+      {
+        "label": "Blue Sage",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Blue Sage"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Blue Sage"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Blue Sage"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Blue Sage"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Blue Sage"
+      },
+      {
+        "label": "Red Maple",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Red Maple"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Red Maple"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Red Maple"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Red Maple"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Red Maple"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Red Maple"
+      },
+      {
+        "label": "Snowdrop",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Snowdrop"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Snowdrop"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Snowdrop"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Snowdrop"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Snowdrop"
+      },
+      {
+        "label": "Sweet Pea",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Sweet Pea"
+      },
+      {
+        "label": "Wild Mint",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Wild Mint"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Wild Mint"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Wild Mint"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Wild Mint"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Wild Mint"
+      },
+      {
+        "label": "Golden Yarrow",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Golden Yarrow"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Golden Yarrow"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Golden Yarrow"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Golden Yarrow"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Golden Yarrow"
+      },
+      {
+        "label": "Cypress",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Cypress"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Cypress"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Cypress"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Cypress"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Cypress"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cypress"
+      },
+      {
+        "label": "Pink Cosmos",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Pink Cosmos"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Pink Cosmos"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Pink Cosmos"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Pink Cosmos"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Pink Cosmos"
+      },
+      {
+        "label": "Ivy",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Inspect",
+        "role": "AXButton",
+        "context": "Ivy"
+      },
+      {
+        "label": "Edit Plant",
+        "role": "AXButton",
+        "context": "Ivy"
+      },
+      {
+        "label": "Care Notes",
+        "role": "AXButton",
+        "context": "Ivy"
+      },
+      {
+        "label": "Mark Watered",
+        "role": "AXButton",
+        "context": "Ivy"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Ivy"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Watering Schedule",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Garden Zones button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click add a new garden specimen",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the plant maintenance instructions",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Sweet Pea",
+        "expected": [
+          51
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          51,
+          70
+        ]
+      },
+      {
+        "request": "Click Order Seeds",
+        "expected": []
+      },
+      {
+        "request": "Click Check Soil Acidity",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Interval Workshop",
+    "id": "workshop",
+    "controls": [
+      {
+        "label": "Create Project",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Materials List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Workshop Calendar",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Tool Inventory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Project Templates",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Cutting Plans",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Workshop",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Oak Stool",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Oak Stool"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Oak Stool"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Oak Stool"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Oak Stool"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Oak Stool"
+      },
+      {
+        "label": "Walnut Tray",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Walnut Tray"
+      },
+      {
+        "label": "Birch Shelf",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Birch Shelf"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Birch Shelf"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Birch Shelf"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Birch Shelf"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Birch Shelf"
+      },
+      {
+        "label": "Pine Planter",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Pine Planter"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Pine Planter"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Pine Planter"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Pine Planter"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Pine Planter"
+      },
+      {
+        "label": "Ash Frame",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Ash Frame"
+      },
+      {
+        "label": "Cherry Box",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Cherry Box"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Cherry Box"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Cherry Box"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Cherry Box"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cherry Box"
+      },
+      {
+        "label": "Maple Desk",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Maple Desk"
+      },
+      {
+        "label": "Beech Cabinet",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Beech Cabinet"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Beech Cabinet"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Beech Cabinet"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Beech Cabinet"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Beech Cabinet"
+      },
+      {
+        "label": "Cedar Bench",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Cedar Bench"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Cedar Bench"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Cedar Bench"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Cedar Bench"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cedar Bench"
+      },
+      {
+        "label": "Spruce Rack",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Spruce Rack"
+      },
+      {
+        "label": "Elm Ladder",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Elm Ladder"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Elm Ladder"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Elm Ladder"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Elm Ladder"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Elm Ladder"
+      },
+      {
+        "label": "Poplar Crate",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Plan",
+        "role": "AXButton",
+        "context": "Poplar Crate"
+      },
+      {
+        "label": "Edit Project",
+        "role": "AXButton",
+        "context": "Poplar Crate"
+      },
+      {
+        "label": "Materials",
+        "role": "AXButton",
+        "context": "Poplar Crate"
+      },
+      {
+        "label": "Mark Finished",
+        "role": "AXButton",
+        "context": "Poplar Crate"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Poplar Crate"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Workshop Calendar",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Tool Inventory button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click begin a new craft project",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the list of supplies needed",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Maple Desk",
+        "expected": [
+          51
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          51,
+          70
+        ]
+      },
+      {
+        "request": "Click Reserve Bench",
+        "expected": []
+      },
+      {
+        "request": "Click Measure Board",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Northstar Travel Planner",
+    "id": "travel",
+    "controls": [
+      {
+        "label": "Add Itinerary",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Packing List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Trip Timeline",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Travel Preferences",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Map Overview",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Budget Summary",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Planner",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Hill Country",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Hill Country"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Hill Country"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Hill Country"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Hill Country"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Hill Country"
+      },
+      {
+        "label": "Coastal Loop",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Coastal Loop"
+      },
+      {
+        "label": "City Weekend",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "City Weekend"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "City Weekend"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "City Weekend"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "City Weekend"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "City Weekend"
+      },
+      {
+        "label": "Mountain Train",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Mountain Train"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Mountain Train"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Mountain Train"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Mountain Train"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Mountain Train"
+      },
+      {
+        "label": "Orchard Tour",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Orchard Tour"
+      },
+      {
+        "label": "Island Escape",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Island Escape"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Island Escape"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Island Escape"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Island Escape"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Island Escape"
+      },
+      {
+        "label": "Desert Drive",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Desert Drive"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Desert Drive"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Desert Drive"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Desert Drive"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Desert Drive"
+      },
+      {
+        "label": "Lakeside Retreat",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Lakeside Retreat"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Lakeside Retreat"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Lakeside Retreat"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Lakeside Retreat"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Lakeside Retreat"
+      },
+      {
+        "label": "Art Walk",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Art Walk"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Art Walk"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Art Walk"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Art Walk"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Art Walk"
+      },
+      {
+        "label": "Northern Lights",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Northern Lights"
+      },
+      {
+        "label": "Harbor Cruise",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Harbor Cruise"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Harbor Cruise"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Harbor Cruise"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Harbor Cruise"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Harbor Cruise"
+      },
+      {
+        "label": "Forest Cabins",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Forest Cabins"
+      },
+      {
+        "label": "Edit Itinerary",
+        "role": "AXButton",
+        "context": "Forest Cabins"
+      },
+      {
+        "label": "Travel Notes",
+        "role": "AXButton",
+        "context": "Forest Cabins"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Forest Cabins"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Forest Cabins"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Trip Timeline",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Travel Preferences button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click create a new trip plan",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the checklist of things to bring",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Coastal Loop",
+        "expected": [
+          19
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          69
+        ]
+      },
+      {
+        "request": "Click Book Flight",
+        "expected": []
+      },
+      {
+        "request": "Click Check Hotel Availability",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Lumen Music Library",
+    "id": "music",
+    "controls": [
+      {
+        "label": "Create Playlist",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Export Track List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Listening History",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Album Artwork",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Playback Settings",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Library Statistics",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Library",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Morning Light",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Morning Light"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Morning Light"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Morning Light"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Morning Light"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Morning Light"
+      },
+      {
+        "label": "Paper Moon",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Paper Moon"
+      },
+      {
+        "label": "Quiet Roads",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Quiet Roads"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Quiet Roads"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Quiet Roads"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Quiet Roads"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Quiet Roads"
+      },
+      {
+        "label": "Deep Tide",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Deep Tide"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Deep Tide"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Deep Tide"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Deep Tide"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Deep Tide"
+      },
+      {
+        "label": "Amber Strings",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Amber Strings"
+      },
+      {
+        "label": "Silver Skies",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Silver Skies"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Silver Skies"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Silver Skies"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Silver Skies"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Silver Skies"
+      },
+      {
+        "label": "Night Bloom",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Night Bloom"
+      },
+      {
+        "label": "Cloud Atlas",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Cloud Atlas"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Cloud Atlas"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Cloud Atlas"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Cloud Atlas"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cloud Atlas"
+      },
+      {
+        "label": "Driftwood",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Driftwood"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Driftwood"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Driftwood"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Driftwood"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Driftwood"
+      },
+      {
+        "label": "Wild Echo",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Wild Echo"
+      },
+      {
+        "label": "Soft Horizon",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Soft Horizon"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Soft Horizon"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Soft Horizon"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Soft Horizon"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Soft Horizon"
+      },
+      {
+        "label": "Open Fields",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Open Fields"
+      },
+      {
+        "label": "Edit Playlist",
+        "role": "AXButton",
+        "context": "Open Fields"
+      },
+      {
+        "label": "Track Details",
+        "role": "AXButton",
+        "context": "Open Fields"
+      },
+      {
+        "label": "Add to Queue",
+        "role": "AXButton",
+        "context": "Open Fields"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Open Fields"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Listening History",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Album Artwork button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click make a new song collection",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click save a copy of the song titles",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Night Bloom",
+        "expected": [
+          51
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          51,
+          70
+        ]
+      },
+      {
+        "request": "Click Buy Concert Tickets",
+        "expected": []
+      },
+      {
+        "request": "Click Record New Track",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Canvas Museum",
+    "id": "museum",
+    "controls": [
+      {
+        "label": "Register Artwork",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Exhibit Labels",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Exhibition Calendar",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Gallery Directory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Collection History",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Display Preferences",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Museum",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Still Water",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Still Water"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Still Water"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Still Water"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Still Water"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Still Water"
+      },
+      {
+        "label": "Copper Dunes",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Copper Dunes"
+      },
+      {
+        "label": "Violet Street",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Violet Street"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Violet Street"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Violet Street"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Violet Street"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Violet Street"
+      },
+      {
+        "label": "Blue Window",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Blue Window"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Blue Window"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Blue Window"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Blue Window"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Blue Window"
+      },
+      {
+        "label": "Fern Study",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Fern Study"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Fern Study"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Fern Study"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Fern Study"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Fern Study"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Fern Study"
+      },
+      {
+        "label": "Ivory Clouds",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Ivory Clouds"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Ivory Clouds"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Ivory Clouds"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Ivory Clouds"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Ivory Clouds"
+      },
+      {
+        "label": "Red Orchard",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Red Orchard"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Red Orchard"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Red Orchard"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Red Orchard"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Red Orchard"
+      },
+      {
+        "label": "River Lantern",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "River Lantern"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "River Lantern"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "River Lantern"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "River Lantern"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "River Lantern"
+      },
+      {
+        "label": "Winter Garden",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Winter Garden"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Winter Garden"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Winter Garden"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Winter Garden"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Winter Garden"
+      },
+      {
+        "label": "Paper Birds",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Paper Birds"
+      },
+      {
+        "label": "Silver Mask",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Silver Mask"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Silver Mask"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Silver Mask"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Silver Mask"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Silver Mask"
+      },
+      {
+        "label": "Abstract Coast",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Artwork",
+        "role": "AXButton",
+        "context": "Abstract Coast"
+      },
+      {
+        "label": "Edit Record",
+        "role": "AXButton",
+        "context": "Abstract Coast"
+      },
+      {
+        "label": "Exhibit Notes",
+        "role": "AXButton",
+        "context": "Abstract Coast"
+      },
+      {
+        "label": "Mark Displayed",
+        "role": "AXButton",
+        "context": "Abstract Coast"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Abstract Coast"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Exhibition Calendar",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Gallery Directory button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click catalogue a new piece of art",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the captions for the display items",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Fern Study",
+        "expected": [
+          38
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          69
+        ]
+      },
+      {
+        "request": "Click Purchase Artwork",
+        "expected": []
+      },
+      {
+        "request": "Click Reserve Guided Tour",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Atlas Book Club",
+    "id": "books",
+    "controls": [
+      {
+        "label": "Add Book",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Reading List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Meeting Schedule",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Member Directory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reading Progress",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Genre Filters",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Club",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "The Quiet Orchard",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "The Quiet Orchard"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "The Quiet Orchard"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "The Quiet Orchard"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "The Quiet Orchard"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "The Quiet Orchard"
+      },
+      {
+        "label": "Moonlit Harbor",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Moonlit Harbor"
+      },
+      {
+        "label": "Paper Lanterns",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Paper Lanterns"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Paper Lanterns"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Paper Lanterns"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Paper Lanterns"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Paper Lanterns"
+      },
+      {
+        "label": "Hidden Path",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Hidden Path"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Hidden Path"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Hidden Path"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Hidden Path"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Hidden Path"
+      },
+      {
+        "label": "Cloud Garden",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Cloud Garden"
+      },
+      {
+        "label": "River Letters",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "River Letters"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "River Letters"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "River Letters"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "River Letters"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "River Letters"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "River Letters"
+      },
+      {
+        "label": "Copper Sky",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Copper Sky"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Copper Sky"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Copper Sky"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Copper Sky"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Copper Sky"
+      },
+      {
+        "label": "Winter Fern",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Winter Fern"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Winter Fern"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Winter Fern"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Winter Fern"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Winter Fern"
+      },
+      {
+        "label": "Distant Islands",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Distant Islands"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Distant Islands"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Distant Islands"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Distant Islands"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Distant Islands"
+      },
+      {
+        "label": "Velvet Clock",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Velvet Clock"
+      },
+      {
+        "label": "Summer Map",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Summer Map"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Summer Map"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Summer Map"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Summer Map"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Summer Map"
+      },
+      {
+        "label": "Golden Hour",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Book Details",
+        "role": "AXButton",
+        "context": "Golden Hour"
+      },
+      {
+        "label": "Edit Book",
+        "role": "AXButton",
+        "context": "Golden Hour"
+      },
+      {
+        "label": "Discussion Notes",
+        "role": "AXButton",
+        "context": "Golden Hour"
+      },
+      {
+        "label": "Mark Read",
+        "role": "AXButton",
+        "context": "Golden Hour"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Golden Hour"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Meeting Schedule",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Member Directory button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click register a new title",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the list of books to read",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for River Letters",
+        "expected": [
+          45
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          45,
+          70
+        ]
+      },
+      {
+        "request": "Click Purchase Paperback",
+        "expected": []
+      },
+      {
+        "request": "Click Start Audiobook",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Beacon Events",
+    "id": "events",
+    "controls": [
+      {
+        "label": "Create Event",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Print Guest List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Event Calendar",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Venue Directory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Planning Templates",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Attendance Report",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Search Events",
+        "role": "AXTextField",
+        "context": ""
+      },
+      {
+        "label": "Sort by Name",
+        "role": "AXPopUpButton",
+        "context": ""
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Help and Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Autumn Fair",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Autumn Fair"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Autumn Fair"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Autumn Fair"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Autumn Fair"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Autumn Fair"
+      },
+      {
+        "label": "Poetry Night",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Poetry Night"
+      },
+      {
+        "label": "Garden Picnic",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Garden Picnic"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Garden Picnic"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Garden Picnic"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Garden Picnic"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Garden Picnic"
+      },
+      {
+        "label": "Craft Market",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Craft Market"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Craft Market"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Craft Market"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Craft Market"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Craft Market"
+      },
+      {
+        "label": "Film Matinee",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Film Matinee"
+      },
+      {
+        "label": "Science Meetup",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Science Meetup"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Science Meetup"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Science Meetup"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Science Meetup"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Science Meetup"
+      },
+      {
+        "label": "Jazz Brunch",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Jazz Brunch"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Jazz Brunch"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Jazz Brunch"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Jazz Brunch"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Jazz Brunch"
+      },
+      {
+        "label": "Book Exchange",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Book Exchange"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Book Exchange"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Book Exchange"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Book Exchange"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Book Exchange"
+      },
+      {
+        "label": "Art Reception",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Art Reception"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Art Reception"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Art Reception"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Art Reception"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Art Reception"
+      },
+      {
+        "label": "Food Festival",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Food Festival"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Food Festival"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Food Festival"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Food Festival"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Food Festival"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Food Festival"
+      },
+      {
+        "label": "Nature Walk",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Nature Walk"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Nature Walk"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Nature Walk"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Nature Walk"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Nature Walk"
+      },
+      {
+        "label": "Choir Concert",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "View Event",
+        "role": "AXButton",
+        "context": "Choir Concert"
+      },
+      {
+        "label": "Edit Event",
+        "role": "AXButton",
+        "context": "Choir Concert"
+      },
+      {
+        "label": "Event Notes",
+        "role": "AXButton",
+        "context": "Choir Concert"
+      },
+      {
+        "label": "Mark Ready",
+        "role": "AXButton",
+        "context": "Choir Concert"
+      },
+      {
+        "label": "Select",
+        "role": "AXCheckBox",
+        "context": "Choir Concert"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Event Calendar",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click the Venue Directory button",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click schedule a new gathering",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click print the list of invited people",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click More for Film Matinee",
+        "expected": [
+          38
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          19,
+          38,
+          69
+        ]
+      },
+      {
+        "request": "Click Buy Event Tickets",
+        "expected": []
+      },
+      {
+        "request": "Click Reserve Hotel Rooms",
+        "expected": []
+      }
+    ]
+  }
+]

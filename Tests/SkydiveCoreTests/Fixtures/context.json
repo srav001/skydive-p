@@ -1,0 +1,614 @@
+[
+  {
+    "id": "context-001",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Open the third result, please.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-002",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "Could you press the bottom one?",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-003",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "The other one.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-004",
+    "kind": "choices",
+    "n": 6,
+    "current": 4,
+    "request": "Actually, use number two.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-005",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "go to result 4",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-006",
+    "kind": "choices",
+    "n": 2,
+    "current": 0,
+    "request": "No, the other one.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-007",
+    "kind": "search",
+    "n": 5,
+    "current": 1,
+    "request": "Actually, make it the first one.",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "context-008",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Hit the second button on the list.",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "context-009",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "I want the last search result.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "context-010",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "Choose number 0.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-011",
+    "kind": "search",
+    "n": 3,
+    "current": 0,
+    "request": "Wait, go with the third instead.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-012",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "the fourth one",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-013",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "Can you open the cheapest one?",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-014",
+    "kind": "choices",
+    "n": 2,
+    "current": 1,
+    "request": "Wait, not that one. The other one, please.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-015",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "Open number one.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "context-016",
+    "kind": "choices",
+    "n": 5,
+    "current": 2,
+    "request": "No, the other one!",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-017",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "get me the fifth result",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "context-018",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "Number two, please.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-019",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "Open number three or number two, I'm not sure.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-020",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "Press the sixth button.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "context-021",
+    "kind": "search",
+    "n": 2,
+    "current": 1,
+    "request": "Actually, I meant the other result.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-022",
+    "kind": "choices",
+    "n": 2,
+    "current": 0,
+    "request": "Other one, sorry.",
+    "condition": "ended",
+    "expected": null
+  },
+  {
+    "id": "context-023",
+    "kind": "search",
+    "n": 4,
+    "current": 3,
+    "request": "No, open result two instead.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-024",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "can you click the button on the top row",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-025",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "Go to the one I normally use.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-026",
+    "kind": "choices",
+    "n": 3,
+    "current": 2,
+    "request": "Wait, I meant the first row.",
+    "condition": "otherApp",
+    "expected": null
+  },
+  {
+    "id": "context-027",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "The fifth one, please",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "context-028",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Pick the one in the middle.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-029",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "Open result #7.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-030",
+    "kind": "choices",
+    "n": 2,
+    "current": null,
+    "request": "Let's do the second.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-031",
+    "kind": "search",
+    "n": 6,
+    "current": 0,
+    "request": "No, sorry, the fourth result.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-032",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "click the fifth button",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "context-033",
+    "kind": "search",
+    "n": 2,
+    "current": 0,
+    "request": "Actually, can we do the other one?",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-034",
+    "kind": "choices",
+    "n": 5,
+    "current": 4,
+    "request": "Actually, take the third button.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-035",
+    "kind": "search",
+    "n": 5,
+    "current": 2,
+    "request": "Click the first result instead.",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "context-036",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "the other one please",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-037",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "Can you follow the top search result?",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-038",
+    "kind": "choices",
+    "n": 4,
+    "current": 1,
+    "request": "No, sorry. The very last one.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-039",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "Open the second result.",
+    "condition": "otherApp",
+    "expected": null
+  },
+  {
+    "id": "context-040",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "Do the sixth button.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-041",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "That one there.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-042",
+    "kind": "choices",
+    "n": 2,
+    "current": null,
+    "request": "First button, thanks.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-043",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "can you open the second one",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-044",
+    "kind": "choices",
+    "n": 4,
+    "current": 3,
+    "request": "Actually, the third button.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "context-045",
+    "kind": "search",
+    "n": 5,
+    "current": 3,
+    "request": "Actually, neither. Don't open anything.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-046",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "The fourth one down.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-047",
+    "kind": "search",
+    "n": 4,
+    "current": 0,
+    "request": "Wait, actually, the last result please.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-048",
+    "kind": "choices",
+    "n": 5,
+    "current": 0,
+    "request": "Hold on, go with button five instead.",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "context-049",
+    "kind": "search",
+    "n": 4,
+    "current": 1,
+    "request": "That's not it. Pick the other result.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-050",
+    "kind": "choices",
+    "n": 2,
+    "current": null,
+    "request": "Click both buttons.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-051",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "I'd like to see result number six.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "context-052",
+    "kind": "choices",
+    "n": 3,
+    "current": 1,
+    "request": "Switch that to the first one.",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "context-053",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "The second result, please.",
+    "condition": "ended",
+    "expected": null
+  },
+  {
+    "id": "context-054",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "please click button 3",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-055",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Open the second-to-last result.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-056",
+    "kind": "choices",
+    "n": 6,
+    "current": 5,
+    "request": "Actually, fifth, not sixth.",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "context-057",
+    "kind": "search",
+    "n": 2,
+    "current": 1,
+    "request": "Wait, the other one instead.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "context-058",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "Maybe the first button? Or the last one.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-059",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "take me to the first link in the results",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "context-060",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "Can you press the second one from the bottom?",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "context-061",
+    "kind": "search",
+    "n": 5,
+    "current": 0,
+    "request": "Never mind, I want result three instead.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "context-062",
+    "kind": "choices",
+    "n": 2,
+    "current": 1,
+    "request": "The other one, actually.",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "context-063",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "Can you open both the top and the bottom results?",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-064",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "Please click number four.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "context-065",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Let's try search result 2.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-066",
+    "kind": "choices",
+    "n": 4,
+    "current": 2,
+    "request": "Hmm, not that one.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "context-067",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "Go with the one below the first result.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "context-068",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "press the middle one",
+    "condition": "same",
+    "expected": 1
+  }
+]

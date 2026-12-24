@@ -1,0 +1,5629 @@
+[
+  {
+    "app": "Finder",
+    "id": "D01",
+    "controls": [
+      {
+        "label": "Back",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show as Icons",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show as List",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show as Columns",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show as Gallery",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Group",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Tags",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Action",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "New Folder",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Recents",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Applications",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Desktop",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Documents",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Downloads",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "iCloud Drive",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Shared",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "AirDrop",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Network",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "External SSD",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Work in Progress",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Archives",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Receipts",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Projects",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Name",
+        "role": "AXStaticText",
+        "context": "Downloads"
+      },
+      {
+        "label": "Date Modified",
+        "role": "AXStaticText",
+        "context": "Downloads"
+      },
+      {
+        "label": "Size",
+        "role": "AXStaticText",
+        "context": "Downloads"
+      },
+      {
+        "label": "Kind",
+        "role": "AXStaticText",
+        "context": "Downloads"
+      },
+      {
+        "label": "Workshop agenda.pdf",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 17, 2026",
+        "role": "AXStaticText",
+        "context": "Workshop agenda.pdf"
+      },
+      {
+        "label": "340 KB",
+        "role": "AXStaticText",
+        "context": "Workshop agenda.pdf"
+      },
+      {
+        "label": "PDF document",
+        "role": "AXStaticText",
+        "context": "Workshop agenda.pdf"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Workshop agenda.pdf"
+      },
+      {
+        "label": "Trail locations.gpx",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 16, 2026",
+        "role": "AXStaticText",
+        "context": "Trail locations.gpx"
+      },
+      {
+        "label": "48 KB",
+        "role": "AXStaticText",
+        "context": "Trail locations.gpx"
+      },
+      {
+        "label": "GPX document",
+        "role": "AXStaticText",
+        "context": "Trail locations.gpx"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Trail locations.gpx"
+      },
+      {
+        "label": "Window seating.csv",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 15, 2026",
+        "role": "AXStaticText",
+        "context": "Window seating.csv"
+      },
+      {
+        "label": "12 KB",
+        "role": "AXStaticText",
+        "context": "Window seating.csv"
+      },
+      {
+        "label": "CSV document",
+        "role": "AXStaticText",
+        "context": "Window seating.csv"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Window seating.csv"
+      },
+      {
+        "label": "Product mockup.png",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 14, 2026",
+        "role": "AXStaticText",
+        "context": "Product mockup.png"
+      },
+      {
+        "label": "1.2 MB",
+        "role": "AXStaticText",
+        "context": "Product mockup.png"
+      },
+      {
+        "label": "PNG image",
+        "role": "AXStaticText",
+        "context": "Product mockup.png"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Product mockup.png"
+      },
+      {
+        "label": "Ceramics invoice.pdf",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 12, 2026",
+        "role": "AXStaticText",
+        "context": "Ceramics invoice.pdf"
+      },
+      {
+        "label": "86 KB",
+        "role": "AXStaticText",
+        "context": "Ceramics invoice.pdf"
+      },
+      {
+        "label": "PDF document",
+        "role": "AXStaticText",
+        "context": "Ceramics invoice.pdf"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Ceramics invoice.pdf"
+      },
+      {
+        "label": "Sample audio.wav",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 11, 2026",
+        "role": "AXStaticText",
+        "context": "Sample audio.wav"
+      },
+      {
+        "label": "14 MB",
+        "role": "AXStaticText",
+        "context": "Sample audio.wav"
+      },
+      {
+        "label": "Audio file",
+        "role": "AXStaticText",
+        "context": "Sample audio.wav"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Sample audio.wav"
+      },
+      {
+        "label": "Winter illustrations.zip",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 10, 2026",
+        "role": "AXStaticText",
+        "context": "Winter illustrations.zip"
+      },
+      {
+        "label": "8 MB",
+        "role": "AXStaticText",
+        "context": "Winter illustrations.zip"
+      },
+      {
+        "label": "ZIP archive",
+        "role": "AXStaticText",
+        "context": "Winter illustrations.zip"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Winter illustrations.zip"
+      },
+      {
+        "label": "Reading list.txt",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 9, 2026",
+        "role": "AXStaticText",
+        "context": "Reading list.txt"
+      },
+      {
+        "label": "3 KB",
+        "role": "AXStaticText",
+        "context": "Reading list.txt"
+      },
+      {
+        "label": "Plain text",
+        "role": "AXStaticText",
+        "context": "Reading list.txt"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Reading list.txt"
+      },
+      {
+        "label": "Packing diagram.svg",
+        "role": "AXRow",
+        "context": "Downloads"
+      },
+      {
+        "label": "Dec 8, 2026",
+        "role": "AXStaticText",
+        "context": "Packing diagram.svg"
+      },
+      {
+        "label": "510 KB",
+        "role": "AXStaticText",
+        "context": "Packing diagram.svg"
+      },
+      {
+        "label": "SVG image",
+        "role": "AXStaticText",
+        "context": "Packing diagram.svg"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Packing diagram.svg"
+      },
+      {
+        "label": "9 items",
+        "role": "AXStaticText",
+        "context": "Status Bar"
+      },
+      {
+        "label": "46 GB available",
+        "role": "AXStaticText",
+        "context": "Status Bar"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click AirDrop",
+        "expected": [
+          19
+        ]
+      },
+      {
+        "request": "Click Show as List",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click make a new directory",
+        "expected": [
+          10
+        ]
+      },
+      {
+        "request": "Click switch to a grid of file thumbnails",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click More for Reading list.txt",
+        "expected": [
+          69
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          34,
+          39,
+          44,
+          49,
+          54,
+          59,
+          64,
+          69,
+          74
+        ]
+      },
+      {
+        "request": "Click Spring budget.xlsx",
+        "expected": []
+      },
+      {
+        "request": "Click the Bluetooth device manager",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Mail",
+    "id": "D02",
+    "controls": [
+      {
+        "label": "Compose",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Get Mail",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Archive Message",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Delete Message",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Junk",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Move Message",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Filter",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "VIPs",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Flagged",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Drafts",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Sent",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Junk",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Trash",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Archive",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "All Mailboxes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Receipts",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Volunteer Group",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Design Notes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Travel",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Studio schedule",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Community Studio",
+        "role": "AXStaticText",
+        "context": "Studio schedule"
+      },
+      {
+        "label": "Today, 9:28 AM",
+        "role": "AXStaticText",
+        "context": "Studio schedule"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Studio schedule"
+      },
+      {
+        "label": "Building gate maintenance",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Facilities Desk",
+        "role": "AXStaticText",
+        "context": "Building gate maintenance"
+      },
+      {
+        "label": "Today, 8:14 AM",
+        "role": "AXStaticText",
+        "context": "Building gate maintenance"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Building gate maintenance"
+      },
+      {
+        "label": "Meeting notes for review",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Design Circle",
+        "role": "AXStaticText",
+        "context": "Meeting notes for review"
+      },
+      {
+        "label": "Yesterday",
+        "role": "AXStaticText",
+        "context": "Meeting notes for review"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Meeting notes for review"
+      },
+      {
+        "label": "New seminar recordings",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Learning Centre",
+        "role": "AXStaticText",
+        "context": "New seminar recordings"
+      },
+      {
+        "label": "Yesterday",
+        "role": "AXStaticText",
+        "context": "New seminar recordings"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "New seminar recordings"
+      },
+      {
+        "label": "Print order ready",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Local Print Shop",
+        "role": "AXStaticText",
+        "context": "Print order ready"
+      },
+      {
+        "label": "Monday",
+        "role": "AXStaticText",
+        "context": "Print order ready"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Print order ready"
+      },
+      {
+        "label": "Volunteer roster update",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Outreach Team",
+        "role": "AXStaticText",
+        "context": "Volunteer roster update"
+      },
+      {
+        "label": "Monday",
+        "role": "AXStaticText",
+        "context": "Volunteer roster update"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Volunteer roster update"
+      },
+      {
+        "label": "December event map",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Events Team",
+        "role": "AXStaticText",
+        "context": "December event map"
+      },
+      {
+        "label": "Sunday",
+        "role": "AXStaticText",
+        "context": "December event map"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "December event map"
+      },
+      {
+        "label": "Workshop registration confirmation",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Training Desk",
+        "role": "AXStaticText",
+        "context": "Workshop registration confirmation"
+      },
+      {
+        "label": "Friday",
+        "role": "AXStaticText",
+        "context": "Workshop registration confirmation"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Workshop registration confirmation"
+      },
+      {
+        "label": "Package pickup reminder",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Parcel Service",
+        "role": "AXStaticText",
+        "context": "Package pickup reminder"
+      },
+      {
+        "label": "Friday",
+        "role": "AXStaticText",
+        "context": "Package pickup reminder"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Package pickup reminder"
+      },
+      {
+        "label": "Membership guide",
+        "role": "AXRow",
+        "context": "Inbox"
+      },
+      {
+        "label": "Library Desk",
+        "role": "AXStaticText",
+        "context": "Membership guide"
+      },
+      {
+        "label": "Thursday",
+        "role": "AXStaticText",
+        "context": "Membership guide"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "Membership guide"
+      },
+      {
+        "label": "Studio schedule",
+        "role": "AXStaticText",
+        "context": "Message"
+      },
+      {
+        "label": "Community Studio",
+        "role": "AXStaticText",
+        "context": "Message"
+      },
+      {
+        "label": "To: Studio members",
+        "role": "AXStaticText",
+        "context": "Message"
+      },
+      {
+        "label": "The studio will open at 10 AM on Saturday.",
+        "role": "AXStaticText",
+        "context": "Message"
+      },
+      {
+        "label": "View opening hours",
+        "role": "AXLink",
+        "context": "Message"
+      },
+      {
+        "label": "Download Attachment",
+        "role": "AXButton",
+        "context": "Message"
+      },
+      {
+        "label": "Show Message Details",
+        "role": "AXButton",
+        "context": "Message"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Reply All",
+        "expected": [
+          6
+        ]
+      },
+      {
+        "request": "Click Volunteer Group",
+        "expected": [
+          23
+        ]
+      },
+      {
+        "request": "Click write a new email",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click send this message to another recipient",
+        "expected": [
+          7
+        ]
+      },
+      {
+        "request": "Click Flag for Print order ready",
+        "expected": [
+          45
+        ]
+      },
+      {
+        "request": "Click Flag",
+        "expected": [
+          9,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65
+        ]
+      },
+      {
+        "request": "Click Annual tax statement",
+        "expected": []
+      },
+      {
+        "request": "Click Schedule Send for Tuesday",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Calendar",
+    "id": "D03",
+    "controls": [
+      {
+        "label": "Previous",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Next",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Today",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Create Event",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Calendars",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Day",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Week",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Month",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Year",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Print",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Home",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Office",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Community",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Holidays",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Birthdays",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Shared Events",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Travel",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Fitness",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Classes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "December 2026",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Monday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Tuesday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Wednesday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Thursday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Friday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Saturday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Sunday",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Mon 14",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Planning review",
+        "role": "AXButton",
+        "context": "Mon 14"
+      },
+      {
+        "label": "Lunch break",
+        "role": "AXButton",
+        "context": "Mon 14"
+      },
+      {
+        "label": "Water plants",
+        "role": "AXButton",
+        "context": "Mon 14"
+      },
+      {
+        "label": "Tue 15",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Library returns",
+        "role": "AXButton",
+        "context": "Tue 15"
+      },
+      {
+        "label": "Workshop prep",
+        "role": "AXButton",
+        "context": "Tue 15"
+      },
+      {
+        "label": "Team sync",
+        "role": "AXButton",
+        "context": "Tue 15"
+      },
+      {
+        "label": "Wed 16",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Cycling group",
+        "role": "AXButton",
+        "context": "Wed 16"
+      },
+      {
+        "label": "Ceramics class",
+        "role": "AXButton",
+        "context": "Wed 16"
+      },
+      {
+        "label": "Office hours",
+        "role": "AXButton",
+        "context": "Wed 16"
+      },
+      {
+        "label": "Thu 17",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Design review",
+        "role": "AXButton",
+        "context": "Thu 17"
+      },
+      {
+        "label": "Grocery pickup",
+        "role": "AXButton",
+        "context": "Thu 17"
+      },
+      {
+        "label": "Community supper",
+        "role": "AXButton",
+        "context": "Thu 17"
+      },
+      {
+        "label": "Fri 18",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Office hours",
+        "role": "AXButton",
+        "context": "Fri 18"
+      },
+      {
+        "label": "Film club",
+        "role": "AXButton",
+        "context": "Fri 18"
+      },
+      {
+        "label": "Studio cleanup",
+        "role": "AXButton",
+        "context": "Fri 18"
+      },
+      {
+        "label": "Sat 19",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Market visit",
+        "role": "AXButton",
+        "context": "Sat 19"
+      },
+      {
+        "label": "Ceramics class",
+        "role": "AXButton",
+        "context": "Sat 19"
+      },
+      {
+        "label": "Volunteer orientation",
+        "role": "AXButton",
+        "context": "Sat 19"
+      },
+      {
+        "label": "Sun 20",
+        "role": "AXStaticText",
+        "context": "Week View"
+      },
+      {
+        "label": "Trail walk",
+        "role": "AXButton",
+        "context": "Sun 20"
+      },
+      {
+        "label": "Family games",
+        "role": "AXButton",
+        "context": "Sun 20"
+      },
+      {
+        "label": "Reading hour",
+        "role": "AXButton",
+        "context": "Sun 20"
+      },
+      {
+        "label": "December 2026",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "Week 50",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "All-day",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "Previous Month",
+        "role": "AXButton",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "Next Month",
+        "role": "AXButton",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "14",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "15",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "16",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "17",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "18",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "19",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "20",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "21",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "22",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "23",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "24",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "25",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "26",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "27",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "28",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "29",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "30",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      },
+      {
+        "label": "31",
+        "role": "AXStaticText",
+        "context": "Mini Calendar"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Today",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click Volunteer orientation",
+        "expected": [
+          52
+        ]
+      },
+      {
+        "request": "Click schedule a new appointment",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click show the entire current year",
+        "expected": [
+          9
+        ]
+      },
+      {
+        "request": "Click Ceramics class on Saturday",
+        "expected": [
+          51
+        ]
+      },
+      {
+        "request": "Click Office hours",
+        "expected": [
+          40,
+          46
+        ]
+      },
+      {
+        "request": "Click Flight to Madrid",
+        "expected": []
+      },
+      {
+        "request": "Click Add holiday subscription",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Numbers",
+    "id": "D04",
+    "controls": [
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Zoom",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Insert",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Table",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Chart",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Text",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Shape",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Media",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Comment",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Collaborate",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Format",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Organize",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Overview",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Inventory",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Incoming Orders",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Supplier Notes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Annual Summary",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Inventory - December",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Stock room counts",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "SKU",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Item",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Available",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "On order",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Unit Cost",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Location",
+        "role": "AXStaticText",
+        "context": "Inventory table"
+      },
+      {
+        "label": "Graph paper",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "A104",
+        "role": "AXTextField",
+        "context": "Graph paper"
+      },
+      {
+        "label": "34",
+        "role": "AXTextField",
+        "context": "Graph paper"
+      },
+      {
+        "label": "12",
+        "role": "AXTextField",
+        "context": "Graph paper"
+      },
+      {
+        "label": "$3.50",
+        "role": "AXTextField",
+        "context": "Graph paper"
+      },
+      {
+        "label": "Shelf 1",
+        "role": "AXTextField",
+        "context": "Graph paper"
+      },
+      {
+        "label": "Brush pack",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "A108",
+        "role": "AXTextField",
+        "context": "Brush pack"
+      },
+      {
+        "label": "18",
+        "role": "AXTextField",
+        "context": "Brush pack"
+      },
+      {
+        "label": "0",
+        "role": "AXTextField",
+        "context": "Brush pack"
+      },
+      {
+        "label": "$8.25",
+        "role": "AXTextField",
+        "context": "Brush pack"
+      },
+      {
+        "label": "Shelf 2",
+        "role": "AXTextField",
+        "context": "Brush pack"
+      },
+      {
+        "label": "Air-dry clay",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "B201",
+        "role": "AXTextField",
+        "context": "Air-dry clay"
+      },
+      {
+        "label": "9",
+        "role": "AXTextField",
+        "context": "Air-dry clay"
+      },
+      {
+        "label": "24",
+        "role": "AXTextField",
+        "context": "Air-dry clay"
+      },
+      {
+        "label": "$14.00",
+        "role": "AXTextField",
+        "context": "Air-dry clay"
+      },
+      {
+        "label": "Shelf 3",
+        "role": "AXTextField",
+        "context": "Air-dry clay"
+      },
+      {
+        "label": "Mat board",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "B204",
+        "role": "AXTextField",
+        "context": "Mat board"
+      },
+      {
+        "label": "40",
+        "role": "AXTextField",
+        "context": "Mat board"
+      },
+      {
+        "label": "8",
+        "role": "AXTextField",
+        "context": "Mat board"
+      },
+      {
+        "label": "$5.50",
+        "role": "AXTextField",
+        "context": "Mat board"
+      },
+      {
+        "label": "Shelf 1",
+        "role": "AXTextField",
+        "context": "Mat board"
+      },
+      {
+        "label": "Cutting mat",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "C301",
+        "role": "AXTextField",
+        "context": "Cutting mat"
+      },
+      {
+        "label": "6",
+        "role": "AXTextField",
+        "context": "Cutting mat"
+      },
+      {
+        "label": "4",
+        "role": "AXTextField",
+        "context": "Cutting mat"
+      },
+      {
+        "label": "$19.00",
+        "role": "AXTextField",
+        "context": "Cutting mat"
+      },
+      {
+        "label": "Shelf 4",
+        "role": "AXTextField",
+        "context": "Cutting mat"
+      },
+      {
+        "label": "Pencil set",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "C310",
+        "role": "AXTextField",
+        "context": "Pencil set"
+      },
+      {
+        "label": "28",
+        "role": "AXTextField",
+        "context": "Pencil set"
+      },
+      {
+        "label": "16",
+        "role": "AXTextField",
+        "context": "Pencil set"
+      },
+      {
+        "label": "$4.75",
+        "role": "AXTextField",
+        "context": "Pencil set"
+      },
+      {
+        "label": "Shelf 2",
+        "role": "AXTextField",
+        "context": "Pencil set"
+      },
+      {
+        "label": "Acrylic paint",
+        "role": "AXRow",
+        "context": "Inventory table"
+      },
+      {
+        "label": "D420",
+        "role": "AXTextField",
+        "context": "Acrylic paint"
+      },
+      {
+        "label": "17",
+        "role": "AXTextField",
+        "context": "Acrylic paint"
+      },
+      {
+        "label": "10",
+        "role": "AXTextField",
+        "context": "Acrylic paint"
+      },
+      {
+        "label": "$12.00",
+        "role": "AXTextField",
+        "context": "Acrylic paint"
+      },
+      {
+        "label": "Shelf 3",
+        "role": "AXTextField",
+        "context": "Acrylic paint"
+      },
+      {
+        "label": "Table",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Cell",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Text",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Arrange",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Table Styles",
+        "role": "AXPopUpButton",
+        "context": "Table"
+      },
+      {
+        "label": "Headers & Footer",
+        "role": "AXPopUpButton",
+        "context": "Table"
+      },
+      {
+        "label": "Alternating Row Color",
+        "role": "AXPopUpButton",
+        "context": "Table"
+      },
+      {
+        "label": "Table Name",
+        "role": "AXCheckBox",
+        "context": "Table"
+      },
+      {
+        "label": "Outline",
+        "role": "AXCheckBox",
+        "context": "Table"
+      },
+      {
+        "label": "Gridlines",
+        "role": "AXCheckBox",
+        "context": "Table"
+      },
+      {
+        "label": "Freeze Header Rows",
+        "role": "AXButton",
+        "context": "Table"
+      },
+      {
+        "label": "Freeze Header Columns",
+        "role": "AXButton",
+        "context": "Table"
+      },
+      {
+        "label": "Rows",
+        "role": "AXTextField",
+        "context": "Table"
+      },
+      {
+        "label": "Columns",
+        "role": "AXTextField",
+        "context": "Table"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Organize",
+        "expected": [
+          11
+        ]
+      },
+      {
+        "request": "Click Mat board",
+        "expected": [
+          43
+        ]
+      },
+      {
+        "request": "Click add a graph to the spreadsheet",
+        "expected": [
+          4
+        ]
+      },
+      {
+        "request": "Click insert a written annotation",
+        "expected": [
+          8
+        ]
+      },
+      {
+        "request": "Click Shelf 1 for Graph paper",
+        "expected": [
+          30
+        ]
+      },
+      {
+        "request": "Click Shelf 3",
+        "expected": [
+          42,
+          66
+        ]
+      },
+      {
+        "request": "Click Warranty expiration",
+        "expected": []
+      },
+      {
+        "request": "Click Publish as a database",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Photos",
+    "id": "D05",
+    "controls": [
+      {
+        "label": "Back",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "All Photos",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Days",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Months",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Years",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Rotate",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Enhance",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Edit",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Add Album",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Library",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Memories",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "People & Pets",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Places",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Favorites",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recents",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Imports",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Hidden",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recently Deleted",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Albums",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Street Scenes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Botanical Studies",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Weekend Trips",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Studio Reference",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Moss on stone",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 20",
+        "role": "AXStaticText",
+        "context": "Moss on stone"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Moss on stone"
+      },
+      {
+        "label": "Cafe window",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 19",
+        "role": "AXStaticText",
+        "context": "Cafe window"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Cafe window"
+      },
+      {
+        "label": "River footbridge",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 18",
+        "role": "AXStaticText",
+        "context": "River footbridge"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "River footbridge"
+      },
+      {
+        "label": "Orange dahlia",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 16",
+        "role": "AXStaticText",
+        "context": "Orange dahlia"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Orange dahlia"
+      },
+      {
+        "label": "Blue enamel mug",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 15",
+        "role": "AXStaticText",
+        "context": "Blue enamel mug"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Blue enamel mug"
+      },
+      {
+        "label": "Frosted grass",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 14",
+        "role": "AXStaticText",
+        "context": "Frosted grass"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Frosted grass"
+      },
+      {
+        "label": "Market stall",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 14",
+        "role": "AXStaticText",
+        "context": "Market stall"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Market stall"
+      },
+      {
+        "label": "Brick courtyard",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 12",
+        "role": "AXStaticText",
+        "context": "Brick courtyard"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Brick courtyard"
+      },
+      {
+        "label": "Paint swatches",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 10",
+        "role": "AXStaticText",
+        "context": "Paint swatches"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Paint swatches"
+      },
+      {
+        "label": "Paper lanterns",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 9",
+        "role": "AXStaticText",
+        "context": "Paper lanterns"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Paper lanterns"
+      },
+      {
+        "label": "Pine needles",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 7",
+        "role": "AXStaticText",
+        "context": "Pine needles"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Pine needles"
+      },
+      {
+        "label": "Library stairwell",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 6",
+        "role": "AXStaticText",
+        "context": "Library stairwell"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Library stairwell"
+      },
+      {
+        "label": "Cloud reflections",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 5",
+        "role": "AXStaticText",
+        "context": "Cloud reflections"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Cloud reflections"
+      },
+      {
+        "label": "Herb garden",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 3",
+        "role": "AXStaticText",
+        "context": "Herb garden"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Herb garden"
+      },
+      {
+        "label": "Studio shelf",
+        "role": "AXImage",
+        "context": "All Photos"
+      },
+      {
+        "label": "Dec 2",
+        "role": "AXStaticText",
+        "context": "Studio shelf"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Studio shelf"
+      },
+      {
+        "label": "15 photos",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "December 2026",
+        "role": "AXStaticText",
+        "context": "Library"
+      },
+      {
+        "label": "Thumbnail Size",
+        "role": "AXSlider",
+        "context": "Toolbar"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Botanical Studies",
+        "expected": [
+          25
+        ]
+      },
+      {
+        "request": "Click Rotate",
+        "expected": [
+          9
+        ]
+      },
+      {
+        "request": "Click automatically improve the selected photo",
+        "expected": [
+          10
+        ]
+      },
+      {
+        "request": "Click go to the map of photo locations",
+        "expected": [
+          17
+        ]
+      },
+      {
+        "request": "Click Favorite for Paper lanterns",
+        "expected": [
+          57
+        ]
+      },
+      {
+        "request": "Click Favorite",
+        "expected": [
+          8,
+          30,
+          33,
+          36,
+          39,
+          42,
+          45,
+          48,
+          51,
+          54,
+          57,
+          60,
+          63,
+          66,
+          69,
+          72
+        ]
+      },
+      {
+        "request": "Click Beach volleyball.jpg",
+        "expected": []
+      },
+      {
+        "request": "Click Remove lens distortion",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Music",
+    "id": "D06",
+    "controls": [
+      {
+        "label": "Previous Track",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Next Track",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Shuffle",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Repeat",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "AirPlay",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Lyrics",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Playing Next",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Account",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Home",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "New",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Radio",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recently Added",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Artists",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Albums",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Songs",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Music Videos",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Downloaded",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Relaxing Jazz",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Piano Practice",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Late Night",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Morning Walk",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Study Instrumentals",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Morning Walk",
+        "role": "AXStaticText",
+        "context": "Playlist"
+      },
+      {
+        "label": "Title",
+        "role": "AXStaticText",
+        "context": "Playlist"
+      },
+      {
+        "label": "Artist",
+        "role": "AXStaticText",
+        "context": "Playlist"
+      },
+      {
+        "label": "Album",
+        "role": "AXStaticText",
+        "context": "Playlist"
+      },
+      {
+        "label": "Time",
+        "role": "AXStaticText",
+        "context": "Playlist"
+      },
+      {
+        "label": "Open Air",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "River Lantern",
+        "role": "AXStaticText",
+        "context": "Open Air"
+      },
+      {
+        "label": "Quiet Corners",
+        "role": "AXStaticText",
+        "context": "Open Air"
+      },
+      {
+        "label": "3:48",
+        "role": "AXStaticText",
+        "context": "Open Air"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Open Air"
+      },
+      {
+        "label": "Green Street",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Maple Echo",
+        "role": "AXStaticText",
+        "context": "Green Street"
+      },
+      {
+        "label": "City Mornings",
+        "role": "AXStaticText",
+        "context": "Green Street"
+      },
+      {
+        "label": "4:11",
+        "role": "AXStaticText",
+        "context": "Green Street"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Green Street"
+      },
+      {
+        "label": "After Sunrise",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Silver Steps",
+        "role": "AXStaticText",
+        "context": "After Sunrise"
+      },
+      {
+        "label": "Eastbound",
+        "role": "AXStaticText",
+        "context": "After Sunrise"
+      },
+      {
+        "label": "3:05",
+        "role": "AXStaticText",
+        "context": "After Sunrise"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "After Sunrise"
+      },
+      {
+        "label": "Walk Slowly",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Rooftop Ensemble",
+        "role": "AXStaticText",
+        "context": "Walk Slowly"
+      },
+      {
+        "label": "Blue Hours",
+        "role": "AXStaticText",
+        "context": "Walk Slowly"
+      },
+      {
+        "label": "4:32",
+        "role": "AXStaticText",
+        "context": "Walk Slowly"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Walk Slowly"
+      },
+      {
+        "label": "Paper Boats",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "North Current",
+        "role": "AXStaticText",
+        "context": "Paper Boats"
+      },
+      {
+        "label": "River Lines",
+        "role": "AXStaticText",
+        "context": "Paper Boats"
+      },
+      {
+        "label": "3:41",
+        "role": "AXStaticText",
+        "context": "Paper Boats"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Paper Boats"
+      },
+      {
+        "label": "Long Avenue",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Morning Trio",
+        "role": "AXStaticText",
+        "context": "Long Avenue"
+      },
+      {
+        "label": "City Mornings",
+        "role": "AXStaticText",
+        "context": "Long Avenue"
+      },
+      {
+        "label": "5:02",
+        "role": "AXStaticText",
+        "context": "Long Avenue"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Long Avenue"
+      },
+      {
+        "label": "Hillside",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Field Notes",
+        "role": "AXStaticText",
+        "context": "Hillside"
+      },
+      {
+        "label": "Quiet Corners",
+        "role": "AXStaticText",
+        "context": "Hillside"
+      },
+      {
+        "label": "3:26",
+        "role": "AXStaticText",
+        "context": "Hillside"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Hillside"
+      },
+      {
+        "label": "Grey Sky",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Station House",
+        "role": "AXStaticText",
+        "context": "Grey Sky"
+      },
+      {
+        "label": "Cloud Paths",
+        "role": "AXStaticText",
+        "context": "Grey Sky"
+      },
+      {
+        "label": "4:20",
+        "role": "AXStaticText",
+        "context": "Grey Sky"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Grey Sky"
+      },
+      {
+        "label": "Side Road",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "Copper Band",
+        "role": "AXStaticText",
+        "context": "Side Road"
+      },
+      {
+        "label": "Eastbound",
+        "role": "AXStaticText",
+        "context": "Side Road"
+      },
+      {
+        "label": "3:33",
+        "role": "AXStaticText",
+        "context": "Side Road"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Side Road"
+      },
+      {
+        "label": "Turning Leaves",
+        "role": "AXRow",
+        "context": "Morning Walk"
+      },
+      {
+        "label": "River Lantern",
+        "role": "AXStaticText",
+        "context": "Turning Leaves"
+      },
+      {
+        "label": "Open Window",
+        "role": "AXStaticText",
+        "context": "Turning Leaves"
+      },
+      {
+        "label": "4:15",
+        "role": "AXStaticText",
+        "context": "Turning Leaves"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Turning Leaves"
+      },
+      {
+        "label": "Volume",
+        "role": "AXSlider",
+        "context": "Player"
+      },
+      {
+        "label": "Playback Position",
+        "role": "AXSlider",
+        "context": "Player"
+      },
+      {
+        "label": "Open Air",
+        "role": "AXStaticText",
+        "context": "Player"
+      },
+      {
+        "label": "River Lantern",
+        "role": "AXStaticText",
+        "context": "Player"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Playing Next",
+        "expected": [
+          7
+        ]
+      },
+      {
+        "request": "Click Study Instrumentals",
+        "expected": [
+          23
+        ]
+      },
+      {
+        "request": "Click play songs in random order",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click show the words to this song",
+        "expected": [
+          6
+        ]
+      },
+      {
+        "request": "Click More on the Hillside song",
+        "expected": [
+          63
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          33,
+          38,
+          43,
+          48,
+          53,
+          58,
+          63,
+          68,
+          73,
+          78
+        ]
+      },
+      {
+        "request": "Click Summer Concert Live",
+        "expected": []
+      },
+      {
+        "request": "Click Connect to MIDI keyboard",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Reminders",
+    "id": "D07",
+    "controls": [
+      {
+        "label": "New Reminder",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "New List",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Details",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share List",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Sort By",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Group By",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Completed",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Today",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Scheduled",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "All",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Flagged",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Completed",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Personal",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Groceries",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Studio errands",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Books to read",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Volunteer tasks",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Home maintenance",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Packing list",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Errands",
+        "role": "AXStaticText",
+        "context": "Personal"
+      },
+      {
+        "label": "Collect frame",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Collect frame"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Collect frame"
+      },
+      {
+        "label": "Buy wood glue",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Buy wood glue"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Buy wood glue"
+      },
+      {
+        "label": "Pick up clay",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Pick up clay"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Pick up clay"
+      },
+      {
+        "label": "Return library books",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Return library books"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Return library books"
+      },
+      {
+        "label": "Collect parcel",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Collect parcel"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Collect parcel"
+      },
+      {
+        "label": "Donate spare blankets",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Donate spare blankets"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Donate spare blankets"
+      },
+      {
+        "label": "Replace bike light",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Replace bike light"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Replace bike light"
+      },
+      {
+        "label": "Buy batteries",
+        "role": "AXRow",
+        "context": "Errands"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Buy batteries"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Buy batteries"
+      },
+      {
+        "label": "Studio",
+        "role": "AXStaticText",
+        "context": "Personal"
+      },
+      {
+        "label": "Clean paint palette",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Clean paint palette"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Clean paint palette"
+      },
+      {
+        "label": "Order sketch pads",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Order sketch pads"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Order sketch pads"
+      },
+      {
+        "label": "Refill soap",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Refill soap"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Refill soap"
+      },
+      {
+        "label": "Print class schedule",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Print class schedule"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Print class schedule"
+      },
+      {
+        "label": "Check projector",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Check projector"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Check projector"
+      },
+      {
+        "label": "Wash aprons",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Wash aprons"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Wash aprons"
+      },
+      {
+        "label": "Repair stool",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Repair stool"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Repair stool"
+      },
+      {
+        "label": "Label storage bins",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Label storage bins"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Label storage bins"
+      },
+      {
+        "label": "Home",
+        "role": "AXStaticText",
+        "context": "Personal"
+      },
+      {
+        "label": "Water ferns",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Water ferns"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Water ferns"
+      },
+      {
+        "label": "Wash kitchen towels",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Wash kitchen towels"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Wash kitchen towels"
+      },
+      {
+        "label": "Tighten door handle",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Tighten door handle"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Tighten door handle"
+      },
+      {
+        "label": "Book boiler service",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Book boiler service"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Book boiler service"
+      },
+      {
+        "label": "Replace air filter",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Replace air filter"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Replace air filter"
+      },
+      {
+        "label": "Sort recycling",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Sort recycling"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Sort recycling"
+      },
+      {
+        "label": "Clean windows",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Clean windows"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Clean windows"
+      },
+      {
+        "label": "Patch garden hose",
+        "role": "AXRow",
+        "context": "Home"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Patch garden hose"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Patch garden hose"
+      },
+      {
+        "label": "24 reminders",
+        "role": "AXStaticText",
+        "context": "Summary"
+      },
+      {
+        "label": "No flagged reminders",
+        "role": "AXStaticText",
+        "context": "Summary"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click New List",
+        "expected": [
+          1
+        ]
+      },
+      {
+        "request": "Click Volunteer tasks",
+        "expected": [
+          17
+        ]
+      },
+      {
+        "request": "Click create another to-do item",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click reveal finished tasks",
+        "expected": [
+          6
+        ]
+      },
+      {
+        "request": "Click Complete for Label storage bins",
+        "expected": [
+          68
+        ]
+      },
+      {
+        "request": "Click Info",
+        "expected": [
+          23,
+          26,
+          29,
+          32,
+          35,
+          38,
+          41,
+          44,
+          48,
+          51,
+          54,
+          57,
+          60,
+          63,
+          66,
+          69,
+          73,
+          76,
+          79,
+          82,
+          85,
+          88,
+          91,
+          94
+        ]
+      },
+      {
+        "request": "Click Renew marine insurance",
+        "expected": []
+      },
+      {
+        "request": "Click Assign priority 9",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "System Settings",
+    "id": "D08",
+    "controls": [
+      {
+        "label": "Back",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Wi-Fi",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Bluetooth",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Network",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Notifications",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Sound",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Focus",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Screen Time",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "General",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Appearance",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Accessibility",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Control Center",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Menu Bar",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Desktop & Dock",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Displays",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Wallpaper",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Screen Saver",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Battery",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Lock Screen",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Privacy & Security",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Touch ID & Password",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Users & Groups",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Internet Accounts",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Game Center",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "iCloud",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Wallet & Apple Pay",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Keyboard",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Trackpad",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Printers & Scanners",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Notifications",
+        "role": "AXStaticText",
+        "context": "Notifications"
+      },
+      {
+        "label": "Notification Center",
+        "role": "AXStaticText",
+        "context": "Notifications"
+      },
+      {
+        "label": "Application Notifications",
+        "role": "AXStaticText",
+        "context": "Notifications"
+      },
+      {
+        "label": "Show Previews",
+        "role": "AXPopUpButton",
+        "context": "Notifications"
+      },
+      {
+        "label": "Notification Grouping",
+        "role": "AXPopUpButton",
+        "context": "Notifications"
+      },
+      {
+        "label": "Allow notifications when the display is sleeping",
+        "role": "AXCheckBox",
+        "context": "Notifications"
+      },
+      {
+        "label": "Allow notifications when the screen is locked",
+        "role": "AXCheckBox",
+        "context": "Notifications"
+      },
+      {
+        "label": "Allow notifications when mirroring or sharing the display",
+        "role": "AXCheckBox",
+        "context": "Notifications"
+      },
+      {
+        "label": "Calendar",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners, Sounds",
+        "role": "AXStaticText",
+        "context": "Calendar"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Calendar"
+      },
+      {
+        "label": "Mail",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Alerts, Sounds",
+        "role": "AXStaticText",
+        "context": "Mail"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Mail"
+      },
+      {
+        "label": "Messages",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Badges, Banners",
+        "role": "AXStaticText",
+        "context": "Messages"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Messages"
+      },
+      {
+        "label": "Music",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners",
+        "role": "AXStaticText",
+        "context": "Music"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Music"
+      },
+      {
+        "label": "News",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Off",
+        "role": "AXStaticText",
+        "context": "News"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "News"
+      },
+      {
+        "label": "Notes",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners",
+        "role": "AXStaticText",
+        "context": "Notes"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Notes"
+      },
+      {
+        "label": "Photos",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Off",
+        "role": "AXStaticText",
+        "context": "Photos"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Photos"
+      },
+      {
+        "label": "Reminders",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Alerts, Sounds",
+        "role": "AXStaticText",
+        "context": "Reminders"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Reminders"
+      },
+      {
+        "label": "Safari",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners",
+        "role": "AXStaticText",
+        "context": "Safari"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Safari"
+      },
+      {
+        "label": "System Settings",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners",
+        "role": "AXStaticText",
+        "context": "System Settings"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "System Settings"
+      },
+      {
+        "label": "Weather",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Off",
+        "role": "AXStaticText",
+        "context": "Weather"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Weather"
+      },
+      {
+        "label": "Clock",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Alerts",
+        "role": "AXStaticText",
+        "context": "Clock"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Clock"
+      },
+      {
+        "label": "FaceTime",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Banners",
+        "role": "AXStaticText",
+        "context": "FaceTime"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "FaceTime"
+      },
+      {
+        "label": "Shortcuts",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Off",
+        "role": "AXStaticText",
+        "context": "Shortcuts"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Shortcuts"
+      },
+      {
+        "label": "Tips",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Off",
+        "role": "AXStaticText",
+        "context": "Tips"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Tips"
+      },
+      {
+        "label": "App Store",
+        "role": "AXRow",
+        "context": "Application Notifications"
+      },
+      {
+        "label": "Badges",
+        "role": "AXStaticText",
+        "context": "App Store"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "App Store"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Accessibility",
+        "expected": [
+          12
+        ]
+      },
+      {
+        "request": "Click Touch ID & Password",
+        "expected": [
+          22
+        ]
+      },
+      {
+        "request": "Click wireless internet settings",
+        "expected": [
+          3
+        ]
+      },
+      {
+        "request": "Click battery power preferences",
+        "expected": [
+          19
+        ]
+      },
+      {
+        "request": "Click Details for Safari",
+        "expected": [
+          65
+        ]
+      },
+      {
+        "request": "Click Details",
+        "expected": [
+          41,
+          44,
+          47,
+          50,
+          53,
+          56,
+          59,
+          62,
+          65,
+          68,
+          71,
+          74,
+          77,
+          80,
+          83,
+          86
+        ]
+      },
+      {
+        "request": "Click Set up a cellular SIM",
+        "expected": []
+      },
+      {
+        "request": "Click Manage virtual reality headset",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Notes",
+    "id": "D09",
+    "controls": [
+      {
+        "label": "New Note",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "New Folder",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Checklist",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Table",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Attachments",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Text Style",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Gallery View",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "All iCloud",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Notes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Quick Notes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recently Deleted",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Home renovation",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Course notes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Writing prompts",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recipes",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Studio ideas",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Reference",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Archive",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Garden lighting",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 22",
+        "role": "AXStaticText",
+        "context": "Garden lighting"
+      },
+      {
+        "label": "Low-voltage fixtures",
+        "role": "AXStaticText",
+        "context": "Garden lighting"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Garden lighting"
+      },
+      {
+        "label": "Reading corner",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 21",
+        "role": "AXStaticText",
+        "context": "Reading corner"
+      },
+      {
+        "label": "Measure shelf width",
+        "role": "AXStaticText",
+        "context": "Reading corner"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Reading corner"
+      },
+      {
+        "label": "Winter soup",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 20",
+        "role": "AXStaticText",
+        "context": "Winter soup"
+      },
+      {
+        "label": "Roast squash first",
+        "role": "AXStaticText",
+        "context": "Winter soup"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Winter soup"
+      },
+      {
+        "label": "Film review outline",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 18",
+        "role": "AXStaticText",
+        "context": "Film review outline"
+      },
+      {
+        "label": "Opening paragraph",
+        "role": "AXStaticText",
+        "context": "Film review outline"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Film review outline"
+      },
+      {
+        "label": "Ceramic glaze tests",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 16",
+        "role": "AXStaticText",
+        "context": "Ceramic glaze tests"
+      },
+      {
+        "label": "Sample tile labels",
+        "role": "AXStaticText",
+        "context": "Ceramic glaze tests"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Ceramic glaze tests"
+      },
+      {
+        "label": "Volunteer welcome plan",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 13",
+        "role": "AXStaticText",
+        "context": "Volunteer welcome plan"
+      },
+      {
+        "label": "Arrival and introduction",
+        "role": "AXStaticText",
+        "context": "Volunteer welcome plan"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Volunteer welcome plan"
+      },
+      {
+        "label": "Watercolor technique",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 12",
+        "role": "AXStaticText",
+        "context": "Watercolor technique"
+      },
+      {
+        "label": "Wet-on-wet washes",
+        "role": "AXStaticText",
+        "context": "Watercolor technique"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Watercolor technique"
+      },
+      {
+        "label": "Weekend travel notes",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 10",
+        "role": "AXStaticText",
+        "context": "Weekend travel notes"
+      },
+      {
+        "label": "Check train timetable",
+        "role": "AXStaticText",
+        "context": "Weekend travel notes"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Weekend travel notes"
+      },
+      {
+        "label": "Workshop outline",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 8",
+        "role": "AXStaticText",
+        "context": "Workshop outline"
+      },
+      {
+        "label": "Handout draft",
+        "role": "AXStaticText",
+        "context": "Workshop outline"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Workshop outline"
+      },
+      {
+        "label": "Sketchbook supplies",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 6",
+        "role": "AXStaticText",
+        "context": "Sketchbook supplies"
+      },
+      {
+        "label": "Mechanical pencils",
+        "role": "AXStaticText",
+        "context": "Sketchbook supplies"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Sketchbook supplies"
+      },
+      {
+        "label": "Desk layout",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Dec 2",
+        "role": "AXStaticText",
+        "context": "Desk layout"
+      },
+      {
+        "label": "Monitor placement",
+        "role": "AXStaticText",
+        "context": "Desk layout"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Desk layout"
+      },
+      {
+        "label": "Herb drying method",
+        "role": "AXRow",
+        "context": "Notes"
+      },
+      {
+        "label": "Nov 30",
+        "role": "AXStaticText",
+        "context": "Herb drying method"
+      },
+      {
+        "label": "Cool, ventilated room",
+        "role": "AXStaticText",
+        "context": "Herb drying method"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Herb drying method"
+      },
+      {
+        "label": "Garden lighting",
+        "role": "AXStaticText",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Low-voltage fixtures",
+        "role": "AXStaticText",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Pathway lighting",
+        "role": "AXStaticText",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Avoid glare near seating",
+        "role": "AXStaticText",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Check weather rating",
+        "role": "AXStaticText",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Measure walkway",
+        "role": "AXCheckBox",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Compare transformer options",
+        "role": "AXCheckBox",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Discuss installation",
+        "role": "AXCheckBox",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Outdoor lighting reference",
+        "role": "AXLink",
+        "context": "Note Editor"
+      },
+      {
+        "label": "Open Attachment",
+        "role": "AXButton",
+        "context": "Note Editor"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Quick Notes",
+        "expected": [
+          13
+        ]
+      },
+      {
+        "request": "Click Gallery View",
+        "expected": [
+          9
+        ]
+      },
+      {
+        "request": "Click make a new note",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click protect this note with a password",
+        "expected": [
+          8
+        ]
+      },
+      {
+        "request": "Click More on Winter soup",
+        "expected": [
+          33
+        ]
+      },
+      {
+        "request": "Click More",
+        "expected": [
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65,
+          69
+        ]
+      },
+      {
+        "request": "Click Employee parking permit",
+        "expected": []
+      },
+      {
+        "request": "Click Translate note to Japanese",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Xcode",
+    "id": "D10",
+    "controls": [
+      {
+        "label": "Run",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Stop",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Navigator",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Inspectors",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Debug Area",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Add Editor",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Library",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Scheme",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Destination",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Search",
+        "role": "AXSearchField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Project Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Source Control Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Symbol Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Find Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Issue Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Test Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Debug Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Breakpoint Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Report Navigator",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "GardenLog",
+        "role": "AXStaticText",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Build Succeeded",
+        "role": "AXStaticText",
+        "context": "Toolbar"
+      },
+      {
+        "label": "iPhone 16",
+        "role": "AXStaticText",
+        "context": "Toolbar"
+      },
+      {
+        "label": "GardenLog",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "GardenLogTests",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Products",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "App",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Models",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Views",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Storage",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Resources",
+        "role": "AXRow",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "GardenLogApp.swift",
+        "role": "AXRow",
+        "context": "App"
+      },
+      {
+        "label": "AppRouter.swift",
+        "role": "AXRow",
+        "context": "App"
+      },
+      {
+        "label": "AppState.swift",
+        "role": "AXRow",
+        "context": "App"
+      },
+      {
+        "label": "Plant.swift",
+        "role": "AXRow",
+        "context": "Models"
+      },
+      {
+        "label": "WateringEvent.swift",
+        "role": "AXRow",
+        "context": "Models"
+      },
+      {
+        "label": "GardenBed.swift",
+        "role": "AXRow",
+        "context": "Models"
+      },
+      {
+        "label": "Season.swift",
+        "role": "AXRow",
+        "context": "Models"
+      },
+      {
+        "label": "GardenListView.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "PlantDetailView.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "WateringSheet.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "GardenMapView.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "SettingsView.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "PlantRow.swift",
+        "role": "AXRow",
+        "context": "Views"
+      },
+      {
+        "label": "GardenStore.swift",
+        "role": "AXRow",
+        "context": "Storage"
+      },
+      {
+        "label": "PlantRepository.swift",
+        "role": "AXRow",
+        "context": "Storage"
+      },
+      {
+        "label": "SeedData.swift",
+        "role": "AXRow",
+        "context": "Storage"
+      },
+      {
+        "label": "Assets.xcassets",
+        "role": "AXRow",
+        "context": "Resources"
+      },
+      {
+        "label": "Localizable.xcstrings",
+        "role": "AXRow",
+        "context": "Resources"
+      },
+      {
+        "label": "Info.plist",
+        "role": "AXRow",
+        "context": "Resources"
+      },
+      {
+        "label": "PlantTests.swift",
+        "role": "AXRow",
+        "context": "GardenLogTests"
+      },
+      {
+        "label": "GardenStoreTests.swift",
+        "role": "AXRow",
+        "context": "GardenLogTests"
+      },
+      {
+        "label": "WateringEventTests.swift",
+        "role": "AXRow",
+        "context": "GardenLogTests"
+      },
+      {
+        "label": "File Inspector",
+        "role": "AXRadioButton",
+        "context": "Inspectors"
+      },
+      {
+        "label": "History Inspector",
+        "role": "AXRadioButton",
+        "context": "Inspectors"
+      },
+      {
+        "label": "Quick Help",
+        "role": "AXRadioButton",
+        "context": "Inspectors"
+      },
+      {
+        "label": "Identity and Type",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Name",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Type",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Location",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Target Membership",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Text Settings",
+        "role": "AXStaticText",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Plant.swift",
+        "role": "AXTextField",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Relative to Group",
+        "role": "AXTextField",
+        "context": "File Inspector"
+      },
+      {
+        "label": "GardenLog",
+        "role": "AXCheckBox",
+        "context": "Target Membership"
+      },
+      {
+        "label": "GardenLogTests",
+        "role": "AXCheckBox",
+        "context": "Target Membership"
+      },
+      {
+        "label": "Swift Source",
+        "role": "AXPopUpButton",
+        "context": "File Inspector"
+      },
+      {
+        "label": "UTF-8",
+        "role": "AXPopUpButton",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Spaces",
+        "role": "AXPopUpButton",
+        "context": "File Inspector"
+      },
+      {
+        "label": "Breakpoints",
+        "role": "AXStaticText",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Runtime",
+        "role": "AXStaticText",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Console",
+        "role": "AXStaticText",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Continue",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Step Over",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Step Into",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Step Out",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Clear Console",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Hide Console",
+        "role": "AXButton",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Filter",
+        "role": "AXTextField",
+        "context": "Debug Area"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Target Membership"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Target Membership"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Breakpoints"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Breakpoints"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Project Navigator"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Project Navigator"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Issue Navigator",
+        "expected": [
+          14
+        ]
+      },
+      {
+        "request": "Click WateringEventTests.swift",
+        "expected": [
+          51
+        ]
+      },
+      {
+        "request": "Click start the app in the selected simulator",
+        "expected": [
+          0
+        ]
+      },
+      {
+        "request": "Click step into the current function call",
+        "expected": [
+          73
+        ]
+      },
+      {
+        "request": "Click Remove in Target Membership",
+        "expected": [
+          79
+        ]
+      },
+      {
+        "request": "Click Add",
+        "expected": [
+          78,
+          80,
+          82
+        ]
+      },
+      {
+        "request": "Click PaymentProcessor.swift",
+        "expected": []
+      },
+      {
+        "request": "Click Upload to Google Play",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Pages",
+    "id": "D11",
+    "controls": [
+      {
+        "label": "View",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Zoom",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Insert",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Table",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Chart",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Text",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Shape",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Media",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Comment",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Collaborate",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Format",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Document",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Page 1",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Page 2",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Page 3",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Page 4",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Page 5",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Page 6",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Introduction",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Materials",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Method",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Results",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Appendix",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Botanical illustration workshop",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Course handbook",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Introduction",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Materials checklist",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Drawing exercises",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Color mixing",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Reference guide",
+        "role": "AXStaticText",
+        "context": "Document"
+      },
+      {
+        "label": "Text",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Style",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Layout",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "More",
+        "role": "AXRadioButton",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Paragraph Style",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Font",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Typeface",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Text Color",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Bullets & Lists",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Line Spacing",
+        "role": "AXPopUpButton",
+        "context": "Style"
+      },
+      {
+        "label": "Bold",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Italic",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Underline",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Strikethrough",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Align Left",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Center",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Align Right",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Justify",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Decrease Indent",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Increase Indent",
+        "role": "AXButton",
+        "context": "Style"
+      },
+      {
+        "label": "Font Size",
+        "role": "AXTextField",
+        "context": "Style"
+      },
+      {
+        "label": "Before Paragraph",
+        "role": "AXTextField",
+        "context": "Style"
+      },
+      {
+        "label": "After Paragraph",
+        "role": "AXTextField",
+        "context": "Style"
+      },
+      {
+        "label": "Keep with following paragraph",
+        "role": "AXCheckBox",
+        "context": "Layout"
+      },
+      {
+        "label": "Prevent widow & orphan lines",
+        "role": "AXCheckBox",
+        "context": "Layout"
+      },
+      {
+        "label": "Keep lines together",
+        "role": "AXCheckBox",
+        "context": "Layout"
+      },
+      {
+        "label": "Columns",
+        "role": "AXPopUpButton",
+        "context": "Layout"
+      },
+      {
+        "label": "Tab Stops",
+        "role": "AXPopUpButton",
+        "context": "Layout"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Tab Stops"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Tab Stops"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Paragraph Borders"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Paragraph Borders"
+      },
+      {
+        "label": "Add",
+        "role": "AXButton",
+        "context": "Bullets & Lists"
+      },
+      {
+        "label": "Remove",
+        "role": "AXButton",
+        "context": "Bullets & Lists"
+      },
+      {
+        "label": "1 pt",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "0 pt",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Body",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "12 pt",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Single",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Left",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "None",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "100%",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Portrait",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "A4",
+        "role": "AXStaticText",
+        "context": "Format Sidebar"
+      },
+      {
+        "label": "Header",
+        "role": "AXCheckBox",
+        "context": "Document"
+      },
+      {
+        "label": "Footer",
+        "role": "AXCheckBox",
+        "context": "Document"
+      },
+      {
+        "label": "Document Body",
+        "role": "AXCheckBox",
+        "context": "Document"
+      },
+      {
+        "label": "Page Setup",
+        "role": "AXButton",
+        "context": "Document"
+      },
+      {
+        "label": "Print",
+        "role": "AXButton",
+        "context": "Document"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Page 5",
+        "expected": [
+          16
+        ]
+      },
+      {
+        "request": "Click Strikethrough",
+        "expected": [
+          43
+        ]
+      },
+      {
+        "request": "Click align the paragraph to both margins",
+        "expected": [
+          47
+        ]
+      },
+      {
+        "request": "Click make the selected words slanted",
+        "expected": [
+          41
+        ]
+      },
+      {
+        "request": "Click Remove in Tab Stops",
+        "expected": [
+          59
+        ]
+      },
+      {
+        "request": "Click Add",
+        "expected": [
+          58,
+          60,
+          62
+        ]
+      },
+      {
+        "request": "Click Export as CAD drawing",
+        "expected": []
+      },
+      {
+        "request": "Click Quarterly revenue forecast",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "app": "Safari",
+    "id": "D12",
+    "controls": [
+      {
+        "label": "Back",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Reload",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "New Tab",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Tab Overview",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Show Sidebar",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Reader",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Downloads",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Favorites",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Reading List",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Shared with You",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Design references",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Local history",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Weekend reading",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Recipe research",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Workshop links",
+        "role": "AXRow",
+        "context": "Sidebar"
+      },
+      {
+        "label": "Address and Search",
+        "role": "AXTextField",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Open Workshop Guide",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Reference Archive",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Notebook supplies",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Community calendar",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Local trail map",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Documentation",
+        "role": "AXRadioButton",
+        "context": "Tab Bar"
+      },
+      {
+        "label": "Community Workshop Guide",
+        "role": "AXStaticText",
+        "context": "Web Page"
+      },
+      {
+        "label": "Find a class",
+        "role": "AXStaticText",
+        "context": "Web Page"
+      },
+      {
+        "label": "Browse upcoming activities",
+        "role": "AXStaticText",
+        "context": "Web Page"
+      },
+      {
+        "label": "Filter by topic",
+        "role": "AXStaticText",
+        "context": "Web Page"
+      },
+      {
+        "label": "Next available sessions",
+        "role": "AXStaticText",
+        "context": "Web Page"
+      },
+      {
+        "label": "Home",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "About",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Classes",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Resources",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Contact",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Accessibility",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Privacy Policy",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Help Centre",
+        "role": "AXLink",
+        "context": "Navigation"
+      },
+      {
+        "label": "Enter a topic",
+        "role": "AXTextField",
+        "context": "Search Classes"
+      },
+      {
+        "label": "All Skill Levels",
+        "role": "AXPopUpButton",
+        "context": "Search Classes"
+      },
+      {
+        "label": "All Locations",
+        "role": "AXPopUpButton",
+        "context": "Search Classes"
+      },
+      {
+        "label": "All Dates",
+        "role": "AXPopUpButton",
+        "context": "Search Classes"
+      },
+      {
+        "label": "Apply Filters",
+        "role": "AXButton",
+        "context": "Search Classes"
+      },
+      {
+        "label": "Clear Filters",
+        "role": "AXButton",
+        "context": "Search Classes"
+      },
+      {
+        "label": "Ink Drawing Basics",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Art",
+        "role": "AXStaticText",
+        "context": "Ink Drawing Basics"
+      },
+      {
+        "label": "Saturday 10 AM",
+        "role": "AXStaticText",
+        "context": "Ink Drawing Basics"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Ink Drawing Basics"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Ink Drawing Basics"
+      },
+      {
+        "label": "Intro to Bookbinding",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Craft",
+        "role": "AXStaticText",
+        "context": "Intro to Bookbinding"
+      },
+      {
+        "label": "Sunday 1 PM",
+        "role": "AXStaticText",
+        "context": "Intro to Bookbinding"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Intro to Bookbinding"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Intro to Bookbinding"
+      },
+      {
+        "label": "Repair Your Bicycle",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Practical Skills",
+        "role": "AXStaticText",
+        "context": "Repair Your Bicycle"
+      },
+      {
+        "label": "Saturday 2 PM",
+        "role": "AXStaticText",
+        "context": "Repair Your Bicycle"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Repair Your Bicycle"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Repair Your Bicycle"
+      },
+      {
+        "label": "Urban Birdwatching",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Outdoors",
+        "role": "AXStaticText",
+        "context": "Urban Birdwatching"
+      },
+      {
+        "label": "Monday 8 AM",
+        "role": "AXStaticText",
+        "context": "Urban Birdwatching"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Urban Birdwatching"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Urban Birdwatching"
+      },
+      {
+        "label": "Beginner Pottery",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Craft",
+        "role": "AXStaticText",
+        "context": "Beginner Pottery"
+      },
+      {
+        "label": "Wednesday 6 PM",
+        "role": "AXStaticText",
+        "context": "Beginner Pottery"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Beginner Pottery"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Beginner Pottery"
+      },
+      {
+        "label": "Map Reading Essentials",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Outdoors",
+        "role": "AXStaticText",
+        "context": "Map Reading Essentials"
+      },
+      {
+        "label": "Thursday 5 PM",
+        "role": "AXStaticText",
+        "context": "Map Reading Essentials"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Map Reading Essentials"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Map Reading Essentials"
+      },
+      {
+        "label": "Plant Identification",
+        "role": "AXLink",
+        "context": "Upcoming Sessions"
+      },
+      {
+        "label": "Botany",
+        "role": "AXStaticText",
+        "context": "Plant Identification"
+      },
+      {
+        "label": "Friday 11 AM",
+        "role": "AXStaticText",
+        "context": "Plant Identification"
+      },
+      {
+        "label": "Register",
+        "role": "AXButton",
+        "context": "Plant Identification"
+      },
+      {
+        "label": "Save",
+        "role": "AXButton",
+        "context": "Plant Identification"
+      },
+      {
+        "label": "Previous Page",
+        "role": "AXLink",
+        "context": "Footer"
+      },
+      {
+        "label": "Next Page",
+        "role": "AXLink",
+        "context": "Footer"
+      },
+      {
+        "label": "Terms of Use",
+        "role": "AXLink",
+        "context": "Footer"
+      },
+      {
+        "label": "Contact Support",
+        "role": "AXLink",
+        "context": "Footer"
+      },
+      {
+        "label": "Showing 1 to 7 of 24 sessions",
+        "role": "AXStaticText",
+        "context": "Upcoming Sessions"
+      }
+    ],
+    "queries": [
+      {
+        "request": "Click Reader",
+        "expected": [
+          7
+        ]
+      },
+      {
+        "request": "Click Map Reading Essentials",
+        "expected": [
+          68
+        ]
+      },
+      {
+        "request": "Click refresh the current webpage",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "request": "Click show all open browser tabs at once",
+        "expected": [
+          5
+        ]
+      },
+      {
+        "request": "Click Register for Beginner Pottery",
+        "expected": [
+          66
+        ]
+      },
+      {
+        "request": "Click Save",
+        "expected": [
+          47,
+          52,
+          57,
+          62,
+          67,
+          72,
+          77
+        ]
+      },
+      {
+        "request": "Click Advanced Metal Casting",
+        "expected": []
+      },
+      {
+        "request": "Click Pay annual membership",
+        "expected": []
+      }
+    ]
+  }
+]

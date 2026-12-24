@@ -1,0 +1,22 @@
+{
+  "fill" : { "automatic-gradient" : "extended-srgb:0.10000,0.11000,0.14000,1.00000" },
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "Orbit.svg", "name" : "Landing ring", "glass" : true }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "specular" : true,
+      "translucency" : { "enabled" : true, "value" : 0.65 }
+    },
+    {
+      "layers" : [
+        { "image-name" : "Drop.svg", "name" : "Touchdown", "glass" : true }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "specular" : true,
+      "translucency" : { "enabled" : true, "value" : 0.18 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}

@@ -1,0 +1,2478 @@
+[
+  {
+    "id": "F001",
+    "app": "Mail",
+    "request": "Choose the Copy Address menu item.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Copy Address",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Copy Name",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Copy Address",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Copy Address",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F002",
+    "app": "Notes",
+    "request": "Activate the Paper Sizes link.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Paper Sizes",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Paper Sizes",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Paper Sizes",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Paper Settings",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F003",
+    "app": "Mail",
+    "request": "Select the message sent to Rowan Pike.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "From Rowan Pike — Lamp repair",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "To Rowan Pike — Pottery quote",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "To Rowan Price — Lamp repair",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Rowan Pike",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F004",
+    "app": "Clarity Desk",
+    "request": "Click Reset zoom.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "Reset zoom",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reset layout",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Zoom",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Zoom out",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F005",
+    "app": "Courier Ledger",
+    "request": "Open the shipment going from North Mill to Cedar Yard.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "From North Mill to Cedar Yard",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "From Cedar Yard to North Mill",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "From North Mill to Cedar Lane",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "North Mill",
+        "role": "AXGroup",
+        "context": ""
+      },
+      {
+        "label": "From South Mill to Cedar Yard",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F006",
+    "app": "Mail",
+    "request": "Click Add Account in the Accounts section.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Add Account",
+        "role": "AXButton",
+        "context": "Accounts"
+      },
+      {
+        "label": "Add Alias",
+        "role": "AXButton",
+        "context": "Accounts"
+      },
+      {
+        "label": "Add Account",
+        "role": "AXButton",
+        "context": "Import Tools"
+      },
+      {
+        "label": "Accounts",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F007",
+    "app": "Music",
+    "request": "Favorite the track titled Mint Weather.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Mint Water"
+      },
+      {
+        "label": "Mint Weather",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Mint Weather"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Mint Weather"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F008",
+    "app": "Project Ledger",
+    "request": "Reopen task 423 in the Windmill project.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Reopen",
+        "role": "AXButton",
+        "context": "Task 423 — Waterwheel project"
+      },
+      {
+        "label": "Reopen",
+        "role": "AXButton",
+        "context": "Task 324 — Windmill project"
+      },
+      {
+        "label": "Close",
+        "role": "AXButton",
+        "context": "Task 423 — Windmill project"
+      },
+      {
+        "label": "Task 423",
+        "role": "AXRow",
+        "context": "Windmill project"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F009",
+    "app": "Notes",
+    "request": "Open the note titled Q&A: Clay Tests.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "Q&A: Clay Tests",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Q&A: Clay Test",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Q&A — Clay Tests",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Q&A: Clay Tests"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F010",
+    "app": "Notes",
+    "request": "Open the note called Paint Samples.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Paint Samples",
+        "role": "AXRow",
+        "context": "Cabin"
+      },
+      {
+        "label": "Paint Sample",
+        "role": "AXRow",
+        "context": "Studio"
+      },
+      {
+        "label": "Paint Samples",
+        "role": "AXRow",
+        "context": "Office"
+      },
+      {
+        "label": "Paint Samples Archive",
+        "role": "AXRow",
+        "context": "Cabin"
+      },
+      {
+        "label": "New Note",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F011",
+    "app": "Photos",
+    "request": "Choose Remove from Album for the Pine Gate photo in West Walk.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Pine Gate — East Walk"
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Stone Gate — West Walk"
+      },
+      {
+        "label": "Delete Photo",
+        "role": "AXMenuItem",
+        "context": "Pine Gate — West Walk"
+      },
+      {
+        "label": "Pine Gate",
+        "role": "AXRow",
+        "context": "West Walk"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F012",
+    "app": "Music",
+    "request": "Click the Replay button, not the Replay menu item.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Replay",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Replay",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Replay",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Replay All",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F013",
+    "app": "Mail",
+    "request": "Flag the message from Sima Hale.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "To Sima Hale — Key pickup"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "From Sima Hale — Bike tuneup"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "From Selma Hale — Key pickup"
+      },
+      {
+        "label": "From Sima Hale — Bike tuneup",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F014",
+    "app": "Music",
+    "request": "Select the track Window Light by the artist Finch Lake.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Window Light",
+        "role": "AXRow",
+        "context": "Artist: Lake Finch"
+      },
+      {
+        "label": "Window Lights",
+        "role": "AXRow",
+        "context": "Artist: Finch Lake"
+      },
+      {
+        "label": "Window Light",
+        "role": "AXRow",
+        "context": "Artist: Finch Lake"
+      },
+      {
+        "label": "Finch Lake",
+        "role": "AXGroup",
+        "context": "Artists"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F015",
+    "app": "Mail",
+    "request": "Click Junk.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Junk",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Move to Junk",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F016",
+    "app": "Notes",
+    "request": "In the row for Oven Notes, press More.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Overnight Notes"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Oven Notes"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Oven Notes"
+      },
+      {
+        "label": "Oven Notes",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F017",
+    "app": "Mail",
+    "request": "Archive the message from Imani Vale.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Theo Lark — Travel receipts"
+      },
+      {
+        "label": "From Imani Vale — Print proof",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Imani Vale — Print proof"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "From Imani Vale — Print proof"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F018",
+    "app": "Depot Desk",
+    "request": "Open ticket S-601.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Ticket S-610",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Ticket SG-601",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Ticket S-1601",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "S-601",
+        "role": "AXStaticText",
+        "context": "Search input preview"
+      },
+      {
+        "label": "Create Ticket",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F019",
+    "app": "Reminders",
+    "request": "Mark the reminder to renew the canoe permit as complete.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Renew the canoe permit"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Renew parking permit"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Renew the canoe permit"
+      },
+      {
+        "label": "Renew the canoe permit",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F020",
+    "app": "Finder",
+    "request": "Select the alias that points to Lantern Assets.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "Lantern Assets",
+        "role": "AXRow",
+        "context": "Folder"
+      },
+      {
+        "label": "Lantern Assets copy",
+        "role": "AXRow",
+        "context": "Folder"
+      },
+      {
+        "label": "Lantern Folder",
+        "role": "AXRow",
+        "context": "Alias to Lantern Archive"
+      },
+      {
+        "label": "Lantern Shortcut",
+        "role": "AXRow",
+        "context": "Alias to Lantern Assets"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F021",
+    "app": "Finder",
+    "request": "Open Mileage 2025.xlsx.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Mileage 2025.csv",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Mileage 2024.xlsx",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Mileage 2026.xlsx",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Mileage 2025 copy.xlsx",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F022",
+    "app": "Mail",
+    "request": "Archive the email about the parcel locker.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Ada Fen — Parcel locker"
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": "From Renn Shaw — Parcel locker"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Renn Shaw — Parcel locker"
+      },
+      {
+        "label": "Parcel locker",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F023",
+    "app": "Finder",
+    "request": "Open Lease Draft.pdf in the Summer Cabin folder.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Lease Draft.pdf",
+        "role": "AXRow",
+        "context": "City Studio"
+      },
+      {
+        "label": "Lease Draft.pages",
+        "role": "AXRow",
+        "context": "Summer Cabin"
+      },
+      {
+        "label": "Lease Final.pdf",
+        "role": "AXRow",
+        "context": "Summer Cabin"
+      },
+      {
+        "label": "Summer Cabin",
+        "role": "AXRow",
+        "context": "Locations"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F024",
+    "app": "Reminders",
+    "request": "Leave Order drill bits unchecked.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Order drill bits"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Order router bits"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Order drill bits"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Pick up drill bits"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F025",
+    "app": "Notes",
+    "request": "Select Gallery View.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "List View",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Gallery View",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "View Attachments",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Gallery",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F026",
+    "app": "Reminders",
+    "request": "Select Saturday Setup in My Lists.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Saturday Setup",
+        "role": "AXRow",
+        "context": "Smart Lists"
+      },
+      {
+        "label": "Saturday Setups",
+        "role": "AXRow",
+        "context": "My Lists"
+      },
+      {
+        "label": "Saturday Setup",
+        "role": "AXRow",
+        "context": "My Lists"
+      },
+      {
+        "label": "Add List",
+        "role": "AXButton",
+        "context": "My Lists"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F027",
+    "app": "Calendar",
+    "request": "Click the Today button.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Today",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Today",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Today",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Tomorrow",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F028",
+    "app": "Notes",
+    "request": "Collapse the On My Mac section.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Expand",
+        "role": "AXButton",
+        "context": "Recently Deleted"
+      },
+      {
+        "label": "Collapse",
+        "role": "AXButton",
+        "context": "iCloud"
+      },
+      {
+        "label": "Collapse",
+        "role": "AXButton",
+        "context": "On My Mac"
+      },
+      {
+        "label": "On My Mac",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Collapse",
+        "role": "AXButton",
+        "context": "Recently Deleted"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F029",
+    "app": "Stockroom Desk",
+    "request": "Click Open for the inventory report called Lamps on Loan.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Lamps for Loan — inventory report"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Lamps on Loan — inventory report"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Lamps on Loan — packing list"
+      },
+      {
+        "label": "Lamps on Loan",
+        "role": "AXRow",
+        "context": "Reports"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F030",
+    "app": "Music",
+    "request": "Hold off on playing the album Chalk Lines.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Album: Chalk Lines"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Album: Chalk Pines"
+      },
+      {
+        "label": "More",
+        "role": "AXButton",
+        "context": "Album: Chalk Lines"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F031",
+    "app": "Photos",
+    "request": "Turn on the Show Filenames checkbox.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Show Filenames",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Show Captions",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Rename Photo",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Filename",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F032",
+    "app": "Project Ledger",
+    "request": "Close Review in the Cedar House project.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Close",
+        "role": "AXButton",
+        "context": "Review — Project: Cedar House"
+      },
+      {
+        "label": "Close",
+        "role": "AXButton",
+        "context": "Review — Project: Cedar Hall"
+      },
+      {
+        "label": "Close",
+        "role": "AXButton",
+        "context": "Review notes — Project: Cedar House"
+      },
+      {
+        "label": "Review",
+        "role": "AXRow",
+        "context": "Cedar House"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F033",
+    "app": "Finder",
+    "request": "Select the folder called Trail Maps.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Trail Map",
+        "role": "AXRow",
+        "context": "Folder"
+      },
+      {
+        "label": "Trail Maps",
+        "role": "AXRow",
+        "context": "Folder"
+      },
+      {
+        "label": "Trail Maps.zip",
+        "role": "AXRow",
+        "context": "ZIP archive"
+      },
+      {
+        "label": "Trail Maps Archive",
+        "role": "AXRow",
+        "context": "Folder"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F034",
+    "app": "Workshop List",
+    "request": "Check the Shared with team checkbox.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Shared with team",
+        "role": "AXStaticText",
+        "context": ""
+      },
+      {
+        "label": "Shared with team",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Shared with team",
+        "role": "AXCheckBox",
+        "context": ""
+      },
+      {
+        "label": "Shared with clients",
+        "role": "AXCheckBox",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F035",
+    "app": "Finder",
+    "request": "Select Scope (Rev 2).pdf.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "Scope Rev 2.pdf",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Scope (Rev 12).pdf",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Scope (Rev 2).pages",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Scope (Rev 2).pdf",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F036",
+    "app": "Music",
+    "request": "Play the song called Bright Attic.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Bright Attic — Artist: West Slope"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Bright Attic — Artist: Coast Shelf"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Bright Attics — Artist: West Slope"
+      },
+      {
+        "label": "Pause",
+        "role": "AXButton",
+        "context": "Bright Morning — Artist: Coast Shelf"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F037",
+    "app": "Messages",
+    "request": "For Celia North, click the Info button.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Conversation with Tavi Moss"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Conversation with Celia North"
+      },
+      {
+        "label": "Call",
+        "role": "AXButton",
+        "context": "Conversation with Celia North"
+      },
+      {
+        "label": "Celia North",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F038",
+    "app": "Photos",
+    "request": "Leave the Favorite button on the Juniper Trail photo alone.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Juniper Trail"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Juniper Track"
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Juniper Trail"
+      },
+      {
+        "label": "Juniper Trail",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F039",
+    "app": "Notes",
+    "request": "Pin the note titled Bread Oven Log.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": "Bread Oven Plan"
+      },
+      {
+        "label": "Bread Oven Log",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Bread Oven Log"
+      },
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": "Oven Log"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F040",
+    "app": "Messages",
+    "request": "Don't press the Call button for Ori Lake.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Call",
+        "role": "AXButton",
+        "context": "Ori Lake"
+      },
+      {
+        "label": "Call",
+        "role": "AXButton",
+        "context": "Ori Lane"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Ori Lake"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F041",
+    "app": "Notes",
+    "request": "Open the note titled Six Small Repairs.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Six Small Repair",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Six Small Repairs Checklist",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Six Small Repairs",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Repairs",
+        "role": "AXStaticText",
+        "context": "Folders"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F042",
+    "app": "Reminders",
+    "request": "Open the list called Ferry Day.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Ferry Day Gear",
+        "role": "AXRow",
+        "context": "My Lists"
+      },
+      {
+        "label": "Fair Day",
+        "role": "AXRow",
+        "context": "My Lists"
+      },
+      {
+        "label": "Add List",
+        "role": "AXButton",
+        "context": "My Lists"
+      },
+      {
+        "label": "Ferry Day",
+        "role": "AXStaticText",
+        "context": "List suggestion"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F043",
+    "app": "Music",
+    "request": "Open the track named Lantern Room on the album Late Snow.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Lantern Room",
+        "role": "AXRow",
+        "context": "Album: Night Glass"
+      },
+      {
+        "label": "Lantern Roof",
+        "role": "AXRow",
+        "context": "Album: Late Snow"
+      },
+      {
+        "label": "Lantern Room",
+        "role": "AXRow",
+        "context": "Playlist: Late Snow"
+      },
+      {
+        "label": "Late Snow",
+        "role": "AXRow",
+        "context": "Albums"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F044",
+    "app": "Photos",
+    "request": "Remove the Fall Orchard photo from this album.",
+    "kind": "owner-action",
+    "controls": [
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Fall Orchid"
+      },
+      {
+        "label": "Delete Photo",
+        "role": "AXMenuItem",
+        "context": "Fall Orchard"
+      },
+      {
+        "label": "Fall Orchard",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Fall Orchard"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F045",
+    "app": "Finder",
+    "request": "Do not open Quarry Budget.xlsx.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Quarry Budget.xlsx",
+        "role": "AXRow",
+        "context": "Documents"
+      },
+      {
+        "label": "Quarry Budget 2026.xlsx",
+        "role": "AXRow",
+        "context": "Documents"
+      },
+      {
+        "label": "Open",
+        "role": "AXButton",
+        "context": "Quarry Budget.xlsx"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F046",
+    "app": "Postroom",
+    "request": "For the transfer to Kiln Bay, click Details.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From Kiln Bay to White Dock"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From Heat Lab to Kiln Hall"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From White Dock to Kiln Bay"
+      },
+      {
+        "label": "From White Dock to Kiln Bay",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F047",
+    "app": "Sketch Desk",
+    "request": "Press Export PDF for drawing 018 in the Harbor set.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Export PDF",
+        "role": "AXButton",
+        "context": "Drawing 018 — Quay set"
+      },
+      {
+        "label": "Export PDF",
+        "role": "AXButton",
+        "context": "Drawing 081 — Harbor set"
+      },
+      {
+        "label": "Export PNG",
+        "role": "AXButton",
+        "context": "Drawing 018 — Harbor set"
+      },
+      {
+        "label": "Drawing 018",
+        "role": "AXRow",
+        "context": "Harbor set"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F048",
+    "app": "Notes",
+    "request": "Hold off on deleting the Workshop Schedule note.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Workshop Schedule"
+      },
+      {
+        "label": "Workshop Schedule",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Workshop Supplies"
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "Workshop Schedule"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F049",
+    "app": "Messages",
+    "request": "Select the chat named Camp Kitchen #2.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "Camp Kitchen #12",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Camp Kitchen 2.0",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Camp Kitchen #2",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Camp Kitchen #1",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F050",
+    "app": "Finder",
+    "request": "Open the file called plan-final_v3.csv.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "plan-final-v3.csv",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "plan-final_v3.tsv",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "plan-final_v3.csv",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "plan-final_v30.csv",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F051",
+    "app": "Mail",
+    "request": "Archive the email from Enid Shore with the subject Broken Latch.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Enid Shore — Bracket dimensions"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "From Ava Banks — Broken Latch"
+      },
+      {
+        "label": "From Enid Shore — Bracket dimensions",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "From Ava Banks — Broken Latch",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F052",
+    "app": "Notes",
+    "request": "Pin the note named Desk Layout under Office Move.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": "Desk Layout — Home Studio"
+      },
+      {
+        "label": "Unpin",
+        "role": "AXButton",
+        "context": "Desk Layout — Office Move"
+      },
+      {
+        "label": "Desk Layout",
+        "role": "AXRow",
+        "context": "Office Move"
+      },
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": "Desk Layout — Office Move"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F053",
+    "app": "Finder",
+    "request": "Select Budget.xlsx in the Marigold Grants folder.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Budget.xlsx",
+        "role": "AXRow",
+        "context": "Marigold Garden"
+      },
+      {
+        "label": "Budget.csv",
+        "role": "AXRow",
+        "context": "Marigold Grants"
+      },
+      {
+        "label": "Budget.xlsx",
+        "role": "AXStaticText",
+        "context": "Recent searches"
+      },
+      {
+        "label": "Budget.xlsx",
+        "role": "AXRow",
+        "context": "Marigold Grants"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F054",
+    "app": "Mail",
+    "request": "Select the message from Nadia Bloom.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "To Nadia Bloom — Poster order",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "From Nalia Bloom — Poster order",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "From Nadia Brooks — Poster order",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "To Nadia Bloom — Poster order"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F055",
+    "app": "Messages",
+    "request": "Mute the conversation with Jo Rook.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Mute",
+        "role": "AXButton",
+        "context": "Conversation with Joel Rook"
+      },
+      {
+        "label": "Unmute",
+        "role": "AXButton",
+        "context": "Conversation with Jo Rook"
+      },
+      {
+        "label": "Mute",
+        "role": "AXButton",
+        "context": "Conversation with Jo Brook"
+      },
+      {
+        "label": "Info",
+        "role": "AXButton",
+        "context": "Conversation with Jo Rook"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F056",
+    "app": "Music",
+    "request": "Play the track Copper Hill by River Glass.",
+    "kind": "absent",
+    "controls": [
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Track: Copper Hill — Artist: Glass River"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Track: Copper Hills — Artist: River Glass"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Album: Copper Hill — Artist: River Glass"
+      },
+      {
+        "label": "Shuffle",
+        "role": "AXButton",
+        "context": "Artist: River Glass"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F057",
+    "app": "Mail",
+    "request": "Open the email addressed to Mara Finch.",
+    "kind": "direction",
+    "controls": [
+      {
+        "label": "From Mara Finch — Greenhouse measurements",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "To Mara French — Fixture delivery",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "To Mara Finch — Studio cleanup",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "From Mara Finch — Greenhouse measurements"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F058",
+    "app": "Courier Ledger",
+    "request": "Click Details for the shipment from Black Wharf to Orchard Depot.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From Orchard Depot to Black Wharf"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From Black Wharf to Juniper Depot"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "From Moss Wharf to Orchard Depot"
+      },
+      {
+        "label": "Black Wharf",
+        "role": "AXRow",
+        "context": "Depots"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F059",
+    "app": "Reminders",
+    "request": "Select the Packing List entry under Cabin Trip.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Packing List",
+        "role": "AXRow",
+        "context": "Weekend Market"
+      },
+      {
+        "label": "Packing List",
+        "role": "AXRow",
+        "context": "Work Retreat"
+      },
+      {
+        "label": "Packing List",
+        "role": "AXRow",
+        "context": "Cabin Trip"
+      },
+      {
+        "label": "Cabin Checklist",
+        "role": "AXRow",
+        "context": "Cabin Trip"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F060",
+    "app": "Finder",
+    "request": "Select the folder named Rehearsals.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Rehearsals",
+        "role": "AXRow",
+        "context": "Folder — Cedar Studio"
+      },
+      {
+        "label": "Rehearsal",
+        "role": "AXRow",
+        "context": "Folder — Ash Studio"
+      },
+      {
+        "label": "Rehearsals",
+        "role": "AXRow",
+        "context": "Folder — Ash Studio"
+      },
+      {
+        "label": "Rehearsals.zip",
+        "role": "AXRow",
+        "context": "ZIP archive — Ash Studio"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F061",
+    "app": "Photos",
+    "request": "Favorite the photo titled Tide Chart.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Tide Chart — August 6"
+      },
+      {
+        "label": "Tide Chart",
+        "role": "AXRow",
+        "context": "August 6"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Tide Chart — August 12"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Tide Charts — August 6"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F062",
+    "app": "Photos",
+    "request": "Open the album Glass Houses.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Glass Houses",
+        "role": "AXRow",
+        "context": "My Albums"
+      },
+      {
+        "label": "Glass House",
+        "role": "AXRow",
+        "context": "My Albums"
+      },
+      {
+        "label": "Glasshouses",
+        "role": "AXRow",
+        "context": "Shared Albums"
+      },
+      {
+        "label": "Glass Houses",
+        "role": "AXStaticText",
+        "context": "Album description preview"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F063",
+    "app": "Messages",
+    "request": "Open the chat named Monday Crew.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Monday Crew",
+        "role": "AXRow",
+        "context": "Group"
+      },
+      {
+        "label": "Monday Crew",
+        "role": "AXRow",
+        "context": "Group"
+      },
+      {
+        "label": "Monday Crew Archive",
+        "role": "AXRow",
+        "context": "Group"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F064",
+    "app": "Invoicing Board",
+    "request": "Open invoice 0078, with two leading zeroes.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "Invoice 078",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Invoice 0078",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Invoice 0079",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "New invoice",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F065",
+    "app": "Messages",
+    "request": "Click Details for the Bicycle Crew group chat.",
+    "kind": "qualified-item",
+    "controls": [
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Bicycle Crew Archive — group"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Bicycle Crew — group"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Bicycle Crew — contact"
+      },
+      {
+        "label": "Mute",
+        "role": "AXButton",
+        "context": "Bicycle Crew — group"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F066",
+    "app": "Reminders",
+    "request": "Press Add List.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "Add List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Add Group",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Lists",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F067",
+    "app": "Photos",
+    "request": "Open the Adjust panel.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "Crop",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Filters",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Adjust",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Light",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F068",
+    "app": "Photos",
+    "request": "Expand Shared Albums.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Expand",
+        "role": "AXButton",
+        "context": "My Albums"
+      },
+      {
+        "label": "Expand",
+        "role": "AXButton",
+        "context": "Shared Albums"
+      },
+      {
+        "label": "Collapse",
+        "role": "AXButton",
+        "context": "Library"
+      },
+      {
+        "label": "Shared Albums",
+        "role": "AXGroup",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F069",
+    "app": "Batch Studio",
+    "request": "Pause batch B-104.",
+    "kind": "punctuation-number",
+    "controls": [
+      {
+        "label": "Pause",
+        "role": "AXButton",
+        "context": "Batch B-140"
+      },
+      {
+        "label": "Cancel",
+        "role": "AXButton",
+        "context": "Batch B-104"
+      },
+      {
+        "label": "B-104",
+        "role": "AXRow",
+        "context": "Batches"
+      },
+      {
+        "label": "Pause",
+        "role": "AXButton",
+        "context": "Batch B-104"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F070",
+    "app": "Reminders",
+    "request": "Check off the Friday tire pickup under Work Errands.",
+    "kind": "conflicting",
+    "controls": [
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Friday tire pickup — Home Errands"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Friday desk pickup — Work Errands"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Thursday tire pickup — Work Errands"
+      },
+      {
+        "label": "Work Errands",
+        "role": "AXRow",
+        "context": "Lists"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F071",
+    "app": "Appointment Book",
+    "request": "Press the Add slot button under Friday Afternoon.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Add slot",
+        "role": "AXButton",
+        "context": "Friday Afternoon"
+      },
+      {
+        "label": "Add slot",
+        "role": "AXButton",
+        "context": "Friday Morning"
+      },
+      {
+        "label": "Add hold",
+        "role": "AXButton",
+        "context": "Friday Afternoon"
+      },
+      {
+        "label": "Friday Afternoon",
+        "role": "AXGroup",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "F072",
+    "app": "Supply Cabinet",
+    "request": "In the Wire Shelf section, press Add Bin.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Add Bin",
+        "role": "AXButton",
+        "context": "Wood Shelf"
+      },
+      {
+        "label": "Add Shelf",
+        "role": "AXButton",
+        "context": "Wire Shelf"
+      },
+      {
+        "label": "Add Bin",
+        "role": "AXButton",
+        "context": "Wire Shelf"
+      },
+      {
+        "label": "Wire Shelf",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F073",
+    "app": "Mail",
+    "request": "Don't send the message to Nessa Reed.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": "To Nessa Reed"
+      },
+      {
+        "label": "Save Draft",
+        "role": "AXButton",
+        "context": "To Nessa Reed"
+      },
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": "To Nesta Reed"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F074",
+    "app": "Finder",
+    "request": "Open the row named Current Estimates.",
+    "kind": "explicit-role",
+    "controls": [
+      {
+        "label": "Current Estimates",
+        "role": "AXGroup",
+        "context": ""
+      },
+      {
+        "label": "Current Estimates",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Current Estimates",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Current Estimate",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "F075",
+    "app": "Finder",
+    "request": "Click the eject button next to Field Kit.",
+    "kind": "section-action",
+    "controls": [
+      {
+        "label": "Eject",
+        "role": "AXButton",
+        "context": "Field Kit Backup"
+      },
+      {
+        "label": "Eject",
+        "role": "AXButton",
+        "context": "Studio Kit"
+      },
+      {
+        "label": "Field Kit",
+        "role": "AXRow",
+        "context": "Locations"
+      },
+      {
+        "label": "Eject",
+        "role": "AXButton",
+        "context": "Field Kit"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F076",
+    "app": "Appointment Book",
+    "request": "Press Book slot for Tuesday at 4 p.m.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Book slot",
+        "role": "AXButton",
+        "context": "Tuesday at 4 p.m. — Lin Grove"
+      },
+      {
+        "label": "Book slot",
+        "role": "AXButton",
+        "context": "Tuesday at 4 p.m. — Ellis Clay"
+      },
+      {
+        "label": "Book slot",
+        "role": "AXButton",
+        "context": "Tuesday at 4:30 p.m. — Lin Grove"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F077",
+    "app": "Reminders",
+    "request": "Check off the reminder labeled Order clips.",
+    "kind": "ambiguous",
+    "controls": [
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Order clips — Workshop"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Order clips — Photo Club"
+      },
+      {
+        "label": "Details",
+        "role": "AXButton",
+        "context": "Order clips — Workshop"
+      },
+      {
+        "label": "Completed",
+        "role": "AXCheckBox",
+        "context": "Order paper clips — Office"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "F078",
+    "app": "Music",
+    "request": "Play the album Rain on Slate.",
+    "kind": "named-item",
+    "controls": [
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Song: Rain on Slate"
+      },
+      {
+        "label": "Rain on Slate",
+        "role": "AXRow",
+        "context": "Album"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Album: Rain on Slates"
+      },
+      {
+        "label": "Play",
+        "role": "AXButton",
+        "context": "Album: Rain on Slate"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "F079",
+    "app": "Finder",
+    "request": "Choose New Folder with Selection.",
+    "kind": "literal-control",
+    "controls": [
+      {
+        "label": "New Folder",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "New Smart Folder",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "New Folder with Selection",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "F080",
+    "app": "Stockroom Desk",
+    "request": "Leave Count Inventory untouched.",
+    "kind": "cancelled",
+    "controls": [
+      {
+        "label": "Count Inventory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Recount Inventory",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Inventory count",
+        "role": "AXStaticText",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  }
+]

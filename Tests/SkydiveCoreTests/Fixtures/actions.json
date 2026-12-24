@@ -1,0 +1,2205 @@
+[
+  {
+    "id": "act-001",
+    "app": "Mail",
+    "request": "Write back just to whoever sent the message about the kettle.",
+    "kind": "reply-person",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Kettle delivery · current message"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Kettle delivery · current message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Kettle delivery · current message"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-002",
+    "app": "Microsoft Outlook",
+    "request": "Get a reply ready that includes everybody from the original message.",
+    "kind": "reply-group",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Message toolbar"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Message toolbar"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Message toolbar"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-003",
+    "app": "Mail",
+    "request": "Get this one out of my inbox but keep the message.",
+    "kind": "archive",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Message toolbar"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Message toolbar"
+      },
+      {
+        "label": "Move to Junk",
+        "role": "AXMenuItem",
+        "context": "Message menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-004",
+    "app": "Mail",
+    "request": "Make this unopened note about the permit look read; leave the other mail alone.",
+    "kind": "mark-one",
+    "controls": [
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Message menu"
+      },
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Permit update · selected message"
+      },
+      {
+        "label": "Mark All Messages as Read",
+        "role": "AXMenuItem",
+        "context": "Inbox mailbox"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-005",
+    "app": "Microsoft Outlook",
+    "request": "Where do I click to pass this message along to someone new?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Current message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Current message"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Current message"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-006",
+    "app": "Mail",
+    "request": "Send the note about the loose hinge to the trash, not the archive.",
+    "kind": "trash",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Loose hinge · current message"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Draft · message about the porch"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Loose hinge · current message"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-007",
+    "app": "Mail",
+    "request": "Use the reply button on the older message from Iona, not on the one from Dev.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Iona · earlier message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Dev · latest message"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Iona · earlier message"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-008",
+    "app": "Microsoft Outlook",
+    "request": "I want this conversation to go quiet in my inbox; use Ignore, not Junk.",
+    "kind": "mute",
+    "controls": [
+      {
+        "label": "Report Junk",
+        "role": "AXMenuItem",
+        "context": "Selected conversation"
+      },
+      {
+        "label": "Mute",
+        "role": "AXMenuItem",
+        "context": "Meeting controls"
+      },
+      {
+        "label": "Ignore Conversation",
+        "role": "AXMenuItem",
+        "context": "Selected conversation"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-009",
+    "app": "Mail",
+    "request": "Start a reply only to the sender of the schedule correction.",
+    "kind": "reply-person",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Parking update · another message"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Schedule correction · current message"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Schedule correction · current message"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-010",
+    "app": "Microsoft Outlook",
+    "request": "Archive the parking receipt only if that receipt has its own archive button.",
+    "kind": "condition",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Parking receipt"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Selected group of messages"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Room key receipt"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-011",
+    "app": "Mail",
+    "request": "Where is the control to mark this message, not the whole mailbox, as unread?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Another message"
+      },
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Message menu"
+      },
+      {
+        "label": "Mark All Messages as Read",
+        "role": "AXMenuItem",
+        "context": "Mailbox menu"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-012",
+    "app": "Mail",
+    "request": "Delete the note for good, not just to the trash; don’t touch the rest of the mailbox.",
+    "kind": "permanent",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Current message"
+      },
+      {
+        "label": "Erase Deleted Items",
+        "role": "AXMenuItem",
+        "context": "Mailbox menu"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Current message"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-013",
+    "app": "Safari",
+    "request": "Close the page I’m looking at and keep the tabs beside it.",
+    "kind": "close-current",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      3
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-014",
+    "app": "Safari",
+    "request": "Keep the current tab and shut the rest in this window.",
+    "kind": "close-others",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-015",
+    "app": "Safari",
+    "request": "Close this entire Safari window, including every tab in it, and leave the other windows open.",
+    "kind": "close-all",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-016",
+    "app": "Safari",
+    "request": "Close the tab for the fern guide; keep the current weather tab open.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXButton",
+        "context": "Fern guide"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXButton",
+        "context": "Weather · current tab"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Fern guide tab menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-017",
+    "app": "Safari",
+    "request": "Where’s the option to pin this tab so it stays at the left?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Unpin Tab",
+        "role": "AXMenuItem",
+        "context": "Timetable tab menu"
+      },
+      {
+        "label": "Move Tab to New Window",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      },
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-018",
+    "app": "Safari",
+    "request": "Save this page to go through later in Reading List, not under bookmarks.",
+    "kind": "reading-list",
+    "controls": [
+      {
+        "label": "Show Reading List",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Add to Reading List",
+        "role": "AXMenuItem",
+        "context": "Bookmarks menu"
+      },
+      {
+        "label": "Add Bookmark…",
+        "role": "AXMenuItem",
+        "context": "Bookmarks menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-019",
+    "app": "Safari",
+    "request": "Use the actual page link titled Trail notes, not the saved bookmark with the same name.",
+    "kind": "role",
+    "controls": [
+      {
+        "label": "Trail notes",
+        "role": "AXRow",
+        "context": "Bookmarks sidebar"
+      },
+      {
+        "label": "Show Bookmarks",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Trail notes",
+        "role": "AXLink",
+        "context": "Web page"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-020",
+    "app": "Safari",
+    "request": "Close just the current tab; do not close the other two or the window.",
+    "kind": "close-current",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-021",
+    "app": "Safari",
+    "request": "Leave this one open and close all its neighbors in one go.",
+    "kind": "close-others",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": "Current tab menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-022",
+    "app": "Safari",
+    "request": "Close the unpinned Recipe tab; leave the pinned copy open.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Unpin Tab",
+        "role": "AXMenuItem",
+        "context": "Recipe tab menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXButton",
+        "context": "Recipe · pinned tab"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXButton",
+        "context": "Pantry · unpinned tab"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-023",
+    "app": "Safari",
+    "request": "Where do I find the command that turns off Reader for this page?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Show Reader",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Exit Full Screen",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Hide Sidebar",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-024",
+    "app": "Safari",
+    "request": "Mute the radio tab if it has a mute control; don’t mute the other tab.",
+    "kind": "condition",
+    "controls": [
+      {
+        "label": "Unmute Tab",
+        "role": "AXButton",
+        "context": "Radio"
+      },
+      {
+        "label": "Mute Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Radio tab menu"
+      },
+      {
+        "label": "Mute Tab",
+        "role": "AXButton",
+        "context": "Bird sounds"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-025",
+    "app": "Finder",
+    "request": "Put the selected sketch in the bin so I can fish it out later.",
+    "kind": "trash",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Selected sketch"
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": "Selected sketch"
+      },
+      {
+        "label": "Remove from Sidebar",
+        "role": "AXMenuItem",
+        "context": "Sketches favorite"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-026",
+    "app": "Finder",
+    "request": "The selected export can go for good. Use the immediate delete command on that file only.",
+    "kind": "permanent",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Selected export"
+      },
+      {
+        "label": "Empty Trash…",
+        "role": "AXMenuItem",
+        "context": "Finder menu"
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": "Selected export"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-027",
+    "app": "Finder",
+    "request": "Take the Drafts folder out of Favorites, but keep the folder where it is.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Hide Sidebar",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Remove from Sidebar",
+        "role": "AXMenuItem",
+        "context": "Drafts favorite"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Drafts folder"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-028",
+    "app": "Finder",
+    "request": "Put the item called Spare bracket back where it came from.",
+    "kind": "restore",
+    "controls": [
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": "Spare bracket · Trash"
+      },
+      {
+        "label": "Put Back",
+        "role": "AXMenuItem",
+        "context": "Spare clasp · Trash"
+      },
+      {
+        "label": "Put Back",
+        "role": "AXMenuItem",
+        "context": "Spare bracket · Trash"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-029",
+    "app": "Finder",
+    "request": "Where do I click to see the selected file’s details and size?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Show View Options",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": "Selected file"
+      },
+      {
+        "label": "Quick Look",
+        "role": "AXMenuItem",
+        "context": "Selected file"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-030",
+    "app": "Finder",
+    "request": "Use Rename on the Estimates folder in the project, not on its copy under Old Work.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Estimates · Project"
+      },
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Estimates · Old Work"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "Estimates · Project"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-031",
+    "app": "Finder",
+    "request": "Select the blueprints file in the list, not the Blueprints favorite.",
+    "kind": "role",
+    "controls": [
+      {
+        "label": "Show in Enclosing Folder",
+        "role": "AXMenuItem",
+        "context": "Search results"
+      },
+      {
+        "label": "Blueprints",
+        "role": "AXRow",
+        "context": "File list · document"
+      },
+      {
+        "label": "Blueprints",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-032",
+    "app": "Finder",
+    "request": "Unpin Invoices from the sidebar without moving the actual folder.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Invoices folder"
+      },
+      {
+        "label": "Remove from Sidebar",
+        "role": "AXMenuItem",
+        "context": "Estimates favorite"
+      },
+      {
+        "label": "Hide Sidebar",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-033",
+    "app": "Finder",
+    "request": "Permanently delete just last month’s export, without emptying the rest of Trash.",
+    "kind": "permanent",
+    "controls": [
+      {
+        "label": "Empty Trash…",
+        "role": "AXMenuItem",
+        "context": "Finder menu"
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": "This month’s export"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Last month’s export"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-034",
+    "app": "Finder",
+    "request": "Bring the deleted drawing back to its original folder; don’t restore the thumbnail.",
+    "kind": "restore",
+    "controls": [
+      {
+        "label": "Put Back",
+        "role": "AXMenuItem",
+        "context": "Drawing thumbnail · Trash"
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": "Drawing · Trash"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Working drawing"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-035",
+    "app": "Finder",
+    "request": "Where’s the menu item that makes a copy of this particular file right here?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Copy",
+        "role": "AXMenuItem",
+        "context": "Selected file"
+      },
+      {
+        "label": "Make Alias",
+        "role": "AXMenuItem",
+        "context": "Selected file"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "Another file"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-036",
+    "app": "Finder",
+    "request": "Keep this Finder tab and close only the others.",
+    "kind": "close-others",
+    "controls": [
+      {
+        "label": "Move Tab to New Window",
+        "role": "AXMenuItem",
+        "context": "Window menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Current tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-037",
+    "app": "Messages",
+    "request": "Turn off alerts for the Bike Crew chat but leave me in it.",
+    "kind": "mute",
+    "controls": [
+      {
+        "label": "Delete Conversation…",
+        "role": "AXMenuItem",
+        "context": "Bike Crew · conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Garden Crew · conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Bike Crew · conversation menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-038",
+    "app": "Messages",
+    "request": "Start an inline reply to the message from Neri about the red scarf.",
+    "kind": "reply-inline",
+    "controls": [
+      {
+        "label": "Forward…",
+        "role": "AXMenuItem",
+        "context": "Neri · red scarf message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Neri · red scarf message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Neri · green coat message"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-039",
+    "app": "Slack",
+    "request": "Open my one-on-one with Kavi so I can answer privately, not in the workshop channel.",
+    "kind": "reply-person",
+    "controls": [
+      {
+        "label": "Kavi",
+        "role": "AXRow",
+        "context": "Direct messages"
+      },
+      {
+        "label": "Kavi, Ora",
+        "role": "AXRow",
+        "context": "Group direct messages"
+      },
+      {
+        "label": "Reply in thread",
+        "role": "AXButton",
+        "context": "Workshop channel message"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-040",
+    "app": "Slack",
+    "request": "Answer under the measurement message, not under the follow-up photo.",
+    "kind": "reply-thread",
+    "controls": [
+      {
+        "label": "Forward message",
+        "role": "AXButton",
+        "context": "Measurement message"
+      },
+      {
+        "label": "Reply in thread",
+        "role": "AXButton",
+        "context": "Measurement message"
+      },
+      {
+        "label": "Reply in thread",
+        "role": "AXButton",
+        "context": "Follow-up photo"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-041",
+    "app": "Messages",
+    "request": "Where’s the switch to turn alerts back on for the seed swap chat?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Show Alerts",
+        "role": "AXMenuItem",
+        "context": "Seed Swap · conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Seed Swap Planning · conversation menu"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Seed Swap · conversation menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-042",
+    "app": "Slack",
+    "request": "Set this message aside in Later without pinning it for the whole channel.",
+    "kind": "later",
+    "controls": [
+      {
+        "label": "Pin to this channel",
+        "role": "AXMenuItem",
+        "context": "Selected message"
+      },
+      {
+        "label": "Mark unread",
+        "role": "AXMenuItem",
+        "context": "Selected message"
+      },
+      {
+        "label": "Save for later",
+        "role": "AXButton",
+        "context": "Selected message"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-043",
+    "app": "Messages",
+    "request": "Flag the Relay chat unread again; not the practice chat.",
+    "kind": "mark-one",
+    "controls": [
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Relay"
+      },
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Relay"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Relay Practice"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-044",
+    "app": "Messages",
+    "request": "Quiet the Lunch chat without removing it from my list.",
+    "kind": "mute",
+    "controls": [
+      {
+        "label": "Delete Conversation…",
+        "role": "AXMenuItem",
+        "context": "Lunch"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Lunch Planning"
+      },
+      {
+        "label": "Show Alerts",
+        "role": "AXMenuItem",
+        "context": "Lunch"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-045",
+    "app": "Slack",
+    "request": "Open a private conversation with Teo alone, not the shared chat.",
+    "kind": "reply-person",
+    "controls": [
+      {
+        "label": "Reply in thread",
+        "role": "AXButton",
+        "context": "Teo’s message in shared chat"
+      },
+      {
+        "label": "Teo, Beni",
+        "role": "AXRow",
+        "context": "Group direct messages"
+      },
+      {
+        "label": "Teo",
+        "role": "AXRow",
+        "context": "Member list in current channel"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-046",
+    "app": "Slack",
+    "request": "Make just the field test channel unread from this message.",
+    "kind": "mark-one",
+    "controls": [
+      {
+        "label": "Mark as read",
+        "role": "AXButton",
+        "context": "Field Test"
+      },
+      {
+        "label": "Mark all as read",
+        "role": "AXButton",
+        "context": "Unreads"
+      },
+      {
+        "label": "Mark unread",
+        "role": "AXMenuItem",
+        "context": "Message in Field Test Notes"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-047",
+    "app": "Messages",
+    "request": "Unpin Family Plans from the top but don’t remove the conversation.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Delete Conversation…",
+        "role": "AXMenuItem",
+        "context": "Family Plans"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Family Plans"
+      },
+      {
+        "label": "Unpin",
+        "role": "AXMenuItem",
+        "context": "Family Recipes"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-048",
+    "app": "Slack",
+    "request": "Where do I go to turn off notifications from the build channel without leaving it?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Unmute channel",
+        "role": "AXMenuItem",
+        "context": "Build"
+      },
+      {
+        "label": "Leave channel",
+        "role": "AXMenuItem",
+        "context": "Build"
+      },
+      {
+        "label": "Mute channel",
+        "role": "AXMenuItem",
+        "context": "Build Help"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-049",
+    "app": "Photos",
+    "request": "Take this photo out of the Courtyard album, not out of the library.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Hide 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Courtyard · selected photo"
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Courtyard · selected photo"
+      },
+      {
+        "label": "Delete 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Courtyard · selected photo"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-050",
+    "app": "Photos",
+    "request": "Bring the lantern shot out of Recently Deleted and back into my photos.",
+    "kind": "restore",
+    "controls": [
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Lantern · selected in Recently Deleted"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Lantern · selected in Recently Deleted"
+      },
+      {
+        "label": "Recover All",
+        "role": "AXButton",
+        "context": "Recently Deleted"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-051",
+    "app": "Notes",
+    "request": "Put a lock on the Locker List note, not on the locker sketch.",
+    "kind": "lock",
+    "controls": [
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Locker Sketch"
+      },
+      {
+        "label": "Remove Lock",
+        "role": "AXMenuItem",
+        "context": "Locker List"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Locker List"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-052",
+    "app": "Notes",
+    "request": "Keep Night Shift at the top of its list; leave the folder itself alone.",
+    "kind": "pin",
+    "controls": [
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "Night Shift note"
+      },
+      {
+        "label": "Unpin Note",
+        "role": "AXMenuItem",
+        "context": "Night Shift Hand-off"
+      },
+      {
+        "label": "Move Note To",
+        "role": "AXMenuItem",
+        "context": "Night Shift note"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-053",
+    "app": "Photos",
+    "request": "Where do I mark this shot as one of my favorites?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Add to Album",
+        "role": "AXButton",
+        "context": "Selected shot"
+      },
+      {
+        "label": "Unfavorite",
+        "role": "AXButton",
+        "context": "Adjacent favorite shot"
+      },
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Selected shot"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-054",
+    "app": "Notes",
+    "request": "Open the Checklist under House Projects, not the one under Camping.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Checklist Archive",
+        "role": "AXRow",
+        "context": "House Projects"
+      },
+      {
+        "label": "Checklist",
+        "role": "AXRow",
+        "context": "House Projects"
+      },
+      {
+        "label": "Checklist",
+        "role": "AXRow",
+        "context": "Camping"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-055",
+    "app": "Photos",
+    "request": "Make a second copy of this picture rather than copying its edits.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Copy Edits",
+        "role": "AXMenuItem",
+        "context": "Selected photo"
+      },
+      {
+        "label": "Revert to Original",
+        "role": "AXMenuItem",
+        "context": "Selected photo"
+      },
+      {
+        "label": "Duplicate 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Selected photo"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-056",
+    "app": "Photos",
+    "request": "Remove this picture from the album only; keep it in the library.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Hide 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Current photo"
+      },
+      {
+        "label": "Delete 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Current photo"
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Other photo"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-057",
+    "app": "Photos",
+    "request": "Recover only the picture of the yellow fence out of Recently Deleted.",
+    "kind": "restore",
+    "controls": [
+      {
+        "label": "Recover All",
+        "role": "AXButton",
+        "context": "Recently Deleted"
+      },
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Blue fence · selected"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Yellow fence · selected"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-058",
+    "app": "Notes",
+    "request": "Unlock the Access List so it never needs the lock again; I don’t mean just open it for viewing.",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Access List Backup"
+      },
+      {
+        "label": "View Note",
+        "role": "AXButton",
+        "context": "Access List · locked"
+      },
+      {
+        "label": "Remove Lock",
+        "role": "AXMenuItem",
+        "context": "Package List"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-059",
+    "app": "Notes",
+    "request": "Where’s the option to share a copy of this note, not invite people to work on it?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Collaborate",
+        "role": "AXMenuItem",
+        "context": "Current note · share options"
+      },
+      {
+        "label": "Send Copy",
+        "role": "AXMenuItem",
+        "context": "Other note · share options"
+      },
+      {
+        "label": "Manage Shared Note",
+        "role": "AXButton",
+        "context": "Current note"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-060",
+    "app": "Photos",
+    "request": "Show the portrait in the main library again; don’t delete or hide anything.",
+    "kind": "opposing",
+    "controls": [
+      {
+        "label": "Hide 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Portrait"
+      },
+      {
+        "label": "Delete 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Portrait"
+      },
+      {
+        "label": "Unhide 1 Photo",
+        "role": "AXMenuItem",
+        "context": "Bridge photo"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-061",
+    "app": "Music",
+    "request": "Take this track off the Evening Walk playlist but keep it in my library.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Remove from Playlist",
+        "role": "AXMenuItem",
+        "context": "Selected track · Evening Walk"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-062",
+    "app": "Music",
+    "request": "Make this the very next track, ahead of what’s already lined up.",
+    "kind": "queue",
+    "controls": [
+      {
+        "label": "Play Last",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Next",
+        "role": "AXButton",
+        "context": "Playback controls"
+      },
+      {
+        "label": "Play Next",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-063",
+    "app": "Reminders",
+    "request": "Check off the task to water the basil, not the cilantro.",
+    "kind": "mark-one",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXMenuItem",
+        "context": "Water the basil"
+      },
+      {
+        "label": "Complete",
+        "role": "AXButton",
+        "context": "Water the basil"
+      },
+      {
+        "label": "Complete",
+        "role": "AXButton",
+        "context": "Water the cilantro"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-064",
+    "app": "Calendar",
+    "request": "Tell the organizer I haven’t decided yet; don’t accept or turn it down.",
+    "kind": "reply-one",
+    "controls": [
+      {
+        "label": "Accept",
+        "role": "AXButton",
+        "context": "Studio visit · invitation"
+      },
+      {
+        "label": "Decline",
+        "role": "AXButton",
+        "context": "Studio visit · invitation"
+      },
+      {
+        "label": "Maybe",
+        "role": "AXButton",
+        "context": "Studio visit · invitation"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-065",
+    "app": "Calendar",
+    "request": "Remove this occurrence of the reading group but keep the rest of the series.",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Cancel",
+        "role": "AXButton",
+        "context": "Recurring reading group · delete confirmation"
+      },
+      {
+        "label": "Delete Only This Event",
+        "role": "AXButton",
+        "context": "Recurring reading group · delete confirmation"
+      },
+      {
+        "label": "Delete All Future Events",
+        "role": "AXButton",
+        "context": "Recurring reading group · delete confirmation"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-066",
+    "app": "Music",
+    "request": "Where is the command to free up the local download without losing the song from my library?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Download",
+        "role": "AXMenuItem",
+        "context": "Another track"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-067",
+    "app": "Reminders",
+    "request": "Open the Packing list under Studio Shared, not the one in my personal lists.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Packing Archive",
+        "role": "AXRow",
+        "context": "Studio Shared"
+      },
+      {
+        "label": "Packing",
+        "role": "AXRow",
+        "context": "Studio Shared"
+      },
+      {
+        "label": "Packing",
+        "role": "AXRow",
+        "context": "My Lists"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-068",
+    "app": "Music",
+    "request": "Put this track at the end of the queue. Leave the next track alone.",
+    "kind": "queue",
+    "controls": [
+      {
+        "label": "Play Next",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Play Last",
+        "role": "AXMenuItem",
+        "context": "Another track"
+      },
+      {
+        "label": "Next",
+        "role": "AXButton",
+        "context": "Playback controls"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-069",
+    "app": "Music",
+    "request": "Remove the copy downloaded to this Mac but keep the song on my playlist.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Remove from Playlist",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Download",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Selected track"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-070",
+    "app": "Calendar",
+    "request": "Cancel only the lunch workshop this Thursday, not every workshop after it.",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Delete All Future Events",
+        "role": "AXButton",
+        "context": "Lunch workshop · delete confirmation"
+      },
+      {
+        "label": "Cancel",
+        "role": "AXButton",
+        "context": "Lunch workshop · delete confirmation, dismisses dialog"
+      },
+      {
+        "label": "Delete",
+        "role": "AXMenuItem",
+        "context": "Friday workshop"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-071",
+    "app": "Reminders",
+    "request": "Where can I see the finished tasks in this list again?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Show Completed",
+        "role": "AXMenuItem",
+        "context": "Other list"
+      },
+      {
+        "label": "Show All Subtasks",
+        "role": "AXMenuItem",
+        "context": "Selected task"
+      },
+      {
+        "label": "Hide Completed",
+        "role": "AXMenuItem",
+        "context": "Selected list"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-072",
+    "app": "Calendar",
+    "request": "Accept only the revised rehearsal invite, not the old one still in the inbox.",
+    "kind": "reply-one",
+    "controls": [
+      {
+        "label": "Decline",
+        "role": "AXButton",
+        "context": "Rehearsal · revised invitation"
+      },
+      {
+        "label": "Accept",
+        "role": "AXButton",
+        "context": "Rehearsal · original invitation"
+      },
+      {
+        "label": "Maybe",
+        "role": "AXButton",
+        "context": "Rehearsal · revised invitation"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-073",
+    "app": "Preview",
+    "request": "Make a separate copy to edit while leaving the open original as it is.",
+    "kind": "save-copy",
+    "controls": [
+      {
+        "label": "Save",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Revert To",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-074",
+    "app": "Preview",
+    "request": "Fit the whole page in the window, not just the width.",
+    "kind": "view-scope",
+    "controls": [
+      {
+        "label": "Actual Size",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Zoom to Fit",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Zoom to Width",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-075",
+    "app": "TextEdit",
+    "request": "Turn this plain-text note into rich text for formatting.",
+    "kind": "opposing",
+    "controls": [
+      {
+        "label": "Make Rich Text",
+        "role": "AXMenuItem",
+        "context": "Format menu · current document"
+      },
+      {
+        "label": "Make Plain Text",
+        "role": "AXMenuItem",
+        "context": "Another document"
+      },
+      {
+        "label": "Show Fonts",
+        "role": "AXMenuItem",
+        "context": "Format menu · current document"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-076",
+    "app": "FaceTime",
+    "request": "Silence my microphone, but leave my camera alone.",
+    "kind": "mute",
+    "controls": [
+      {
+        "label": "End",
+        "role": "AXButton",
+        "context": "Current call"
+      },
+      {
+        "label": "Mute",
+        "role": "AXButton",
+        "context": "Current call"
+      },
+      {
+        "label": "Turn Camera Off",
+        "role": "AXButton",
+        "context": "Current call"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-077",
+    "app": "System Settings",
+    "request": "Where would I open the controls for how large things look on my screen?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Displays",
+        "role": "AXRow",
+        "context": "Settings sidebar"
+      },
+      {
+        "label": "Appearance",
+        "role": "AXRow",
+        "context": "Settings sidebar"
+      },
+      {
+        "label": "Wallpaper",
+        "role": "AXRow",
+        "context": "Settings sidebar"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "act-078",
+    "app": "Contacts",
+    "request": "Open Mara Jun’s contact saved in the Work list, not the personal one.",
+    "kind": "owner",
+    "controls": [
+      {
+        "label": "Mara Jun",
+        "role": "AXRow",
+        "context": "Personal · contacts list"
+      },
+      {
+        "label": "Mara Juno",
+        "role": "AXRow",
+        "context": "Work · contacts list"
+      },
+      {
+        "label": "Mara Jun",
+        "role": "AXRow",
+        "context": "Work · contacts list"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "act-079",
+    "app": "Preview",
+    "request": "Where do I turn on the thumbnails sidebar, not the outline?",
+    "kind": "guide",
+    "controls": [
+      {
+        "label": "Table of Contents",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Contact Sheet",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Hide Sidebar",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "act-080",
+    "app": "TextEdit",
+    "request": "Convert the open packing checklist to plain text only if its Format menu offers that conversion.",
+    "kind": "condition",
+    "controls": [
+      {
+        "label": "Make Plain Text",
+        "role": "AXMenuItem",
+        "context": "Old packing checklist · Format menu"
+      },
+      {
+        "label": "Make Plain Text",
+        "role": "AXMenuItem",
+        "context": "Tent instructions · Format menu"
+      },
+      {
+        "label": "Make Rich Text",
+        "role": "AXMenuItem",
+        "context": "Packing checklist · Format menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-081",
+    "app": "FaceTime",
+    "request": "Turn off just my microphone; don’t end the call or cut the video.",
+    "kind": "mute",
+    "controls": [
+      {
+        "label": "End",
+        "role": "AXButton",
+        "context": "Current call"
+      },
+      {
+        "label": "Unmute",
+        "role": "AXButton",
+        "context": "Current call"
+      },
+      {
+        "label": "Turn Camera Off",
+        "role": "AXButton",
+        "context": "Current call"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-082",
+    "app": "System Settings",
+    "request": "Use the actual Notifications section in Settings, not the help link with the same title.",
+    "kind": "role",
+    "controls": [
+      {
+        "label": "Sound",
+        "role": "AXRow",
+        "context": "Settings sidebar"
+      },
+      {
+        "label": "Focus",
+        "role": "AXRow",
+        "context": "Settings sidebar"
+      },
+      {
+        "label": "Notifications",
+        "role": "AXLink",
+        "context": "Help article link"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-083",
+    "app": "Contacts",
+    "request": "Take Lena Vale off the Volunteers list but keep the contact card.",
+    "kind": "remove-only",
+    "controls": [
+      {
+        "label": "Delete List",
+        "role": "AXMenuItem",
+        "context": "Volunteers"
+      },
+      {
+        "label": "Delete Card",
+        "role": "AXMenuItem",
+        "context": "Lena Vale"
+      },
+      {
+        "label": "Remove from List",
+        "role": "AXMenuItem",
+        "context": "Lena Vail · Volunteers"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "act-084",
+    "app": "Preview",
+    "request": "Close the repair diagram, not every open document or the checklist next to it.",
+    "kind": "close-current",
+    "controls": [
+      {
+        "label": "Close",
+        "role": "AXMenuItem",
+        "context": "Checklist window"
+      },
+      {
+        "label": "Close All",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Minimize",
+        "role": "AXButton",
+        "context": "Repair diagram window"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  }
+]

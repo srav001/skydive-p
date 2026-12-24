@@ -1,0 +1,9762 @@
+[
+  {
+    "id": "independent-19-03",
+    "app": "GarageBand",
+    "task": "Browse loops.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXButton",
+        "label": "Count In"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Master Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to Beginning"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editor"
+      },
+      {
+        "role": "AXButton",
+        "label": "Cycle"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Tempo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Loop Browser"
+      },
+      {
+        "role": "AXButton",
+        "label": "Smart Controls"
+      },
+      {
+        "role": "AXButton",
+        "label": "Metronome"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-20-05",
+    "app": "iMovie",
+    "task": "Reverse the video clip.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Import Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stabilization"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Noise Reduction and Equalizer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Titles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Transitions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Correction"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create New Movie"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-02-05",
+    "app": "Pages",
+    "task": "Export this document to PDF.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-26-05",
+    "app": "Trello",
+    "task": "Copy this board.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Card"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter Cards"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Automation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Board Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Change Background"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Power-Ups"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-12-03",
+    "app": "Podcasts",
+    "task": "Download this episode.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Follow Show"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Played"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Episode"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Playback Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Back 15 Seconds"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Download Episode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Forward 30 Seconds"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-02-04",
+    "app": "Pages",
+    "task": "Invite someone to work on this with me.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-03-01",
+    "app": "Finder",
+    "task": "Show these files as a list.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Column View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Tags"
+      },
+      {
+        "role": "AXButton",
+        "label": "Group Items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Icon View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gallery View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-24-05",
+    "app": "Obsidian",
+    "task": "Export this note as a PDF.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Outgoing Links"
+      },
+      {
+        "role": "AXButton",
+        "label": "Graph View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Backlinks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Switch Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Toggle Left Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Command Palette"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-06-01",
+    "app": "Calendar",
+    "task": "Jump to today.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Calendar"
+      },
+      {
+        "role": "AXTab",
+        "label": "Day"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXTab",
+        "label": "Year"
+      },
+      {
+        "role": "AXTab",
+        "label": "Month"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Calendars"
+      },
+      {
+        "role": "AXTab",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-21-01",
+    "app": "QuickTime Player",
+    "task": "Fast forward the video.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Full Screen"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trim"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-32-03",
+    "app": "Bitwarden",
+    "task": "Move this item into a folder.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Copy Username"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy URI"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Vault"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move to Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Item"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-25-03",
+    "app": "Slack",
+    "task": "Find or add channels.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Mentions and Reactions"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Huddle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Profile Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Later"
+      },
+      {
+        "role": "AXButton",
+        "label": "Drafts and Sent"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Slack"
+      },
+      {
+        "role": "AXButton",
+        "label": "Threads"
+      },
+      {
+        "role": "AXButton",
+        "label": "Workspace Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Channels"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-06-03",
+    "app": "Calendar",
+    "task": "Create a new event.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Calendar"
+      },
+      {
+        "role": "AXTab",
+        "label": "Day"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXTab",
+        "label": "Year"
+      },
+      {
+        "role": "AXTab",
+        "label": "Month"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Calendars"
+      },
+      {
+        "role": "AXTab",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-10-05",
+    "app": "Keynote",
+    "task": "Record voiceover narration.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-21-05",
+    "app": "QuickTime Player",
+    "task": "Rotate the movie clockwise.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Full Screen"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trim"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-02-03",
+    "app": "Pages",
+    "task": "Leave a comment on this document.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-17-03",
+    "app": "Dictionary",
+    "task": "Make the dictionary text larger.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "All"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wikipedia"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Text Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Text Size"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple"
+      },
+      {
+        "role": "AXTab",
+        "label": "Thesaurus"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-35-03",
+    "app": "Audacity",
+    "task": "Zoom in.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fit Project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to Start"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to End"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pause"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Recording Level"
+      },
+      {
+        "role": "AXButton",
+        "label": "Envelope Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Draw Tool"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-15-02",
+    "app": "TextEdit",
+    "task": "Center this paragraph.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Justify"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "List Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Right"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Line Spacing"
+      },
+      {
+        "role": "AXButton",
+        "label": "Center"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Color"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Left"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Family"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-15-01",
+    "app": "TextEdit",
+    "task": "Italicize the selected text.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Justify"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "List Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Right"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Line Spacing"
+      },
+      {
+        "role": "AXButton",
+        "label": "Center"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Color"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Left"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Family"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-17-05",
+    "app": "Dictionary",
+    "task": "Hear the selected word pronounced aloud.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "All"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wikipedia"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Text Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Text Size"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple"
+      },
+      {
+        "role": "AXTab",
+        "label": "Thesaurus"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-11-05",
+    "app": "Music",
+    "task": "Add this song to a playlist.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Music"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-18-04",
+    "app": "Freeform",
+    "task": "Switch back to the list of my boards.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Sticky Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Photo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Grid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Board List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-13-02",
+    "app": "Disk Utility",
+    "task": "Open partition settings.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mount"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-23-05",
+    "app": "HandBrake",
+    "task": "Merge two source video files into a single clip.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Summary"
+      },
+      {
+        "role": "AXTab",
+        "label": "Audio"
+      },
+      {
+        "role": "AXTab",
+        "label": "Subtitles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Preview"
+      },
+      {
+        "role": "AXTab",
+        "label": "Video"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dimensions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Queue"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Preset"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Queue"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Save As"
+      },
+      {
+        "role": "AXTab",
+        "label": "Chapters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Source"
+      },
+      {
+        "role": "AXTab",
+        "label": "Filters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Browse Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Start Encode"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-27-03",
+    "app": "Google Docs",
+    "task": "Insert a hyperlink.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Editing Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Spelling and Grammar Check"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Paragraph Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Image"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-04-01",
+    "app": "Photos",
+    "task": "Automatically improve the photo.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Clockwise"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Photos"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Info"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-30-04",
+    "app": "Google Sheets",
+    "task": "Open the control for fitting long text onto multiple lines in a cell.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge Cells"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Wrapping"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More Number Formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create Filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-16-01",
+    "app": "Font Book",
+    "task": "Install another font.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "Disable Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Remove Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repertoire Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Font Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Validate Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Grid View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-27-05",
+    "app": "Google Docs",
+    "task": "Find and replace text.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Editing Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Spelling and Grammar Check"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Paragraph Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Image"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-10-02",
+    "app": "Keynote",
+    "task": "Start presenting the deck.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-33-04",
+    "app": "Affinity Photo",
+    "task": "Select the brush that automatically fills over unwanted objects using surrounding image content.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Inpainting Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gradient Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Picker"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-35-05",
+    "app": "Audacity",
+    "task": "Apply noise reduction.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fit Project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to Start"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to End"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pause"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Recording Level"
+      },
+      {
+        "role": "AXButton",
+        "label": "Envelope Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Draw Tool"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-25-05",
+    "app": "Slack",
+    "task": "Set a reminder for this message.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Mentions and Reactions"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Huddle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Profile Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Later"
+      },
+      {
+        "role": "AXButton",
+        "label": "Drafts and Sent"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Slack"
+      },
+      {
+        "role": "AXButton",
+        "label": "Threads"
+      },
+      {
+        "role": "AXButton",
+        "label": "Workspace Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Channels"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-14-04",
+    "app": "Activity Monitor",
+    "task": "Capture a short diagnostic snapshot of a running process’s call stacks.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Disk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop Process"
+      },
+      {
+        "role": "AXTab",
+        "label": "CPU"
+      },
+      {
+        "role": "AXTab",
+        "label": "Energy"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Processes"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "View Processes"
+      },
+      {
+        "role": "AXTab",
+        "label": "Memory"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect Process"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Process"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-15-05",
+    "app": "TextEdit",
+    "task": "Show word count.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Justify"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "List Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Right"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Line Spacing"
+      },
+      {
+        "role": "AXButton",
+        "label": "Center"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Color"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Left"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Family"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-09-03",
+    "app": "Numbers",
+    "task": "Filter the rows.",
+    "elements": [
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Formula"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "independent-13-05",
+    "app": "Disk Utility",
+    "task": "Eject the physical drive.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mount"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-20-03",
+    "app": "iMovie",
+    "task": "Browse titles.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Import Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stabilization"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Noise Reduction and Equalizer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Titles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Transitions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Correction"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create New Movie"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-36-01",
+    "app": "System Settings",
+    "task": "Open Wi-Fi settings.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Screen Time"
+      },
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Bluetooth"
+      },
+      {
+        "role": "AXTab",
+        "label": "General"
+      },
+      {
+        "role": "AXTab",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple Intelligence & Siri"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wallpaper"
+      },
+      {
+        "role": "AXTab",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Settings"
+      },
+      {
+        "role": "AXTab",
+        "label": "Keyboard"
+      },
+      {
+        "role": "AXTab",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXTab",
+        "label": "Trackpad"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wi-Fi"
+      },
+      {
+        "role": "AXTab",
+        "label": "Battery"
+      },
+      {
+        "role": "AXTab",
+        "label": "Notifications"
+      },
+      {
+        "role": "AXTab",
+        "label": "Sound"
+      },
+      {
+        "role": "AXTab",
+        "label": "Focus"
+      },
+      {
+        "role": "AXTab",
+        "label": "Displays"
+      }
+    ],
+    "expected": 13
+  },
+  {
+    "id": "independent-31-01",
+    "app": "GitHub",
+    "task": "Open pull requests.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Star"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wiki"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch"
+      },
+      {
+        "role": "AXTab",
+        "label": "Issues"
+      },
+      {
+        "role": "AXButton",
+        "label": "Code Download Menu"
+      },
+      {
+        "role": "AXTab",
+        "label": "Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Pull Requests"
+      },
+      {
+        "role": "AXTab",
+        "label": "Insights"
+      },
+      {
+        "role": "AXTab",
+        "label": "Code"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fork"
+      },
+      {
+        "role": "AXTab",
+        "label": "Projects"
+      },
+      {
+        "role": "AXTab",
+        "label": "Actions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to File"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-07-01",
+    "app": "Reminders",
+    "task": "Create a reminder.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sort By"
+      },
+      {
+        "role": "AXButton",
+        "label": "Make Section"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete List"
+      },
+      {
+        "role": "AXButton",
+        "label": "List Info"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Reminders"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-23-03",
+    "app": "HandBrake",
+    "task": "Open the cropping and resolution settings.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Summary"
+      },
+      {
+        "role": "AXTab",
+        "label": "Audio"
+      },
+      {
+        "role": "AXTab",
+        "label": "Subtitles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Preview"
+      },
+      {
+        "role": "AXTab",
+        "label": "Video"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dimensions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Queue"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Preset"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Queue"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Save As"
+      },
+      {
+        "role": "AXTab",
+        "label": "Chapters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Source"
+      },
+      {
+        "role": "AXTab",
+        "label": "Filters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Browse Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Start Encode"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-17-01",
+    "app": "Dictionary",
+    "task": "Look up synonyms instead of definitions.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "All"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wikipedia"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Text Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Text Size"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple"
+      },
+      {
+        "role": "AXTab",
+        "label": "Thesaurus"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-33-02",
+    "app": "Affinity Photo",
+    "task": "Use the gradient tool.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Inpainting Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gradient Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Picker"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-22-04",
+    "app": "Books",
+    "task": "Change the reading display theme and text sizing.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Bookmark"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reading Goals"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Book"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Notes and Highlights"
+      },
+      {
+        "role": "AXButton",
+        "label": "Library"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table of Contents"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-19-01",
+    "app": "GarageBand",
+    "task": "Start recording audio.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXButton",
+        "label": "Count In"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Master Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to Beginning"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editor"
+      },
+      {
+        "role": "AXButton",
+        "label": "Cycle"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Tempo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Loop Browser"
+      },
+      {
+        "role": "AXButton",
+        "label": "Smart Controls"
+      },
+      {
+        "role": "AXButton",
+        "label": "Metronome"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-28-01",
+    "app": "Notion",
+    "task": "Show earlier versions of this page.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Duplicate Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move To"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comments"
+      },
+      {
+        "role": "AXButton",
+        "label": "Page History"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Workspace"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Favorites"
+      },
+      {
+        "role": "AXButton",
+        "label": "Export"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-08-03",
+    "app": "Notes",
+    "task": "Lock this note.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Scan Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attach File"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-36-03",
+    "app": "System Settings",
+    "task": "Open trackpad settings.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Screen Time"
+      },
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Bluetooth"
+      },
+      {
+        "role": "AXTab",
+        "label": "General"
+      },
+      {
+        "role": "AXTab",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple Intelligence & Siri"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wallpaper"
+      },
+      {
+        "role": "AXTab",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Settings"
+      },
+      {
+        "role": "AXTab",
+        "label": "Keyboard"
+      },
+      {
+        "role": "AXTab",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXTab",
+        "label": "Trackpad"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wi-Fi"
+      },
+      {
+        "role": "AXTab",
+        "label": "Battery"
+      },
+      {
+        "role": "AXTab",
+        "label": "Notifications"
+      },
+      {
+        "role": "AXTab",
+        "label": "Sound"
+      },
+      {
+        "role": "AXTab",
+        "label": "Focus"
+      },
+      {
+        "role": "AXTab",
+        "label": "Displays"
+      }
+    ],
+    "expected": 12
+  },
+  {
+    "id": "independent-05-03",
+    "app": "Preview",
+    "task": "Print this PDF.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search PDF"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Thumbnails"
+      },
+      {
+        "role": "AXButton",
+        "label": "Actual Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-11-01",
+    "app": "Music",
+    "task": "Skip to the next track.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Music"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-12-04",
+    "app": "Podcasts",
+    "task": "Change how fast the host is speaking during playback.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Follow Show"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Played"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Episode"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Playback Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Back 15 Seconds"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Download Episode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Forward 30 Seconds"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-29-04",
+    "app": "Figma",
+    "task": "Switch to the tool for dragging the canvas itself without moving an object.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rectangle Tool"
+      },
+      {
+        "role": "AXTab",
+        "label": "Design"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "independent-05-05",
+    "app": "Preview",
+    "task": "Crop the current image.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search PDF"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Thumbnails"
+      },
+      {
+        "role": "AXButton",
+        "label": "Actual Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-30-05",
+    "app": "Google Sheets",
+    "task": "Insert a pivot table.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge Cells"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Wrapping"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More Number Formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create Filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-15-04",
+    "app": "TextEdit",
+    "task": "Make the text line up flush with both margins.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Justify"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "List Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Right"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Line Spacing"
+      },
+      {
+        "role": "AXButton",
+        "label": "Center"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Color"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Left"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Family"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-01-05",
+    "app": "Mail",
+    "task": "Print this email.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Move Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      },
+      {
+        "role": "AXButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose New Message"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-33-05",
+    "app": "Affinity Photo",
+    "task": "Convert the photo to black and white.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Inpainting Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gradient Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Picker"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-04-05",
+    "app": "Photos",
+    "task": "Duplicate the photo.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Clockwise"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Photos"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Info"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-16-02",
+    "app": "Font Book",
+    "task": "Check whether this font has problems.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "Disable Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Remove Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repertoire Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Font Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Validate Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Grid View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-05-02",
+    "app": "Preview",
+    "task": "Open the markup toolbar.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search PDF"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Thumbnails"
+      },
+      {
+        "role": "AXButton",
+        "label": "Actual Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-20-02",
+    "app": "iMovie",
+    "task": "Open the cropping controls.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Import Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stabilization"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Noise Reduction and Equalizer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Titles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Transitions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Correction"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create New Movie"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-19-04",
+    "app": "GarageBand",
+    "task": "Give me a beat or two to get ready before recording actually begins.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXButton",
+        "label": "Count In"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Master Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to Beginning"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editor"
+      },
+      {
+        "role": "AXButton",
+        "label": "Cycle"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Tempo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Loop Browser"
+      },
+      {
+        "role": "AXButton",
+        "label": "Smart Controls"
+      },
+      {
+        "role": "AXButton",
+        "label": "Metronome"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-12-05",
+    "app": "Podcasts",
+    "task": "Read the transcript of this episode.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Follow Show"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Played"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Episode"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Playback Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Back 15 Seconds"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Download Episode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Forward 30 Seconds"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-31-04",
+    "app": "GitHub",
+    "task": "Save this repository among my starred projects.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Star"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wiki"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch"
+      },
+      {
+        "role": "AXTab",
+        "label": "Issues"
+      },
+      {
+        "role": "AXButton",
+        "label": "Code Download Menu"
+      },
+      {
+        "role": "AXTab",
+        "label": "Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Pull Requests"
+      },
+      {
+        "role": "AXTab",
+        "label": "Insights"
+      },
+      {
+        "role": "AXTab",
+        "label": "Code"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fork"
+      },
+      {
+        "role": "AXTab",
+        "label": "Projects"
+      },
+      {
+        "role": "AXTab",
+        "label": "Actions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to File"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-29-03",
+    "app": "Figma",
+    "task": "Switch to prototype editing.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rectangle Tool"
+      },
+      {
+        "role": "AXTab",
+        "label": "Design"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-34-05",
+    "app": "DaVinci Resolve",
+    "task": "Add a subtitle track.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Effects Library"
+      },
+      {
+        "role": "AXTab",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Blade Edit Mode"
+      },
+      {
+        "role": "AXTab",
+        "label": "Color"
+      },
+      {
+        "role": "AXTab",
+        "label": "Cut"
+      },
+      {
+        "role": "AXTab",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Snapping"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fairlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Linked Selection"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fusion"
+      },
+      {
+        "role": "AXTab",
+        "label": "Deliver"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Mode"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-19-05",
+    "app": "GarageBand",
+    "task": "Export the project as an MP3.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXButton",
+        "label": "Count In"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Master Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to Beginning"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editor"
+      },
+      {
+        "role": "AXButton",
+        "label": "Cycle"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Tempo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Loop Browser"
+      },
+      {
+        "role": "AXButton",
+        "label": "Smart Controls"
+      },
+      {
+        "role": "AXButton",
+        "label": "Metronome"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-13-03",
+    "app": "Disk Utility",
+    "task": "Show details about the selected disk.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mount"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-14-05",
+    "app": "Activity Monitor",
+    "task": "Change the process priority.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Disk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop Process"
+      },
+      {
+        "role": "AXTab",
+        "label": "CPU"
+      },
+      {
+        "role": "AXTab",
+        "label": "Energy"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Processes"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "View Processes"
+      },
+      {
+        "role": "AXTab",
+        "label": "Memory"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect Process"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Process"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-10-01",
+    "app": "Keynote",
+    "task": "Add another slide.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-24-02",
+    "app": "Obsidian",
+    "task": "Make a new folder.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Outgoing Links"
+      },
+      {
+        "role": "AXButton",
+        "label": "Graph View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Backlinks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Switch Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Toggle Left Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Command Palette"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-31-03",
+    "app": "GitHub",
+    "task": "Jump to a file in this repository.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Star"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wiki"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch"
+      },
+      {
+        "role": "AXTab",
+        "label": "Issues"
+      },
+      {
+        "role": "AXButton",
+        "label": "Code Download Menu"
+      },
+      {
+        "role": "AXTab",
+        "label": "Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Pull Requests"
+      },
+      {
+        "role": "AXTab",
+        "label": "Insights"
+      },
+      {
+        "role": "AXTab",
+        "label": "Code"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fork"
+      },
+      {
+        "role": "AXTab",
+        "label": "Projects"
+      },
+      {
+        "role": "AXTab",
+        "label": "Actions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to File"
+      }
+    ],
+    "expected": 13
+  },
+  {
+    "id": "independent-35-01",
+    "app": "Audacity",
+    "task": "Stop playback.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fit Project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to Start"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to End"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pause"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Recording Level"
+      },
+      {
+        "role": "AXButton",
+        "label": "Envelope Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Draw Tool"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-32-05",
+    "app": "Bitwarden",
+    "task": "Generate a new random password.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Copy Username"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy URI"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Vault"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move to Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Item"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-06-02",
+    "app": "Calendar",
+    "task": "Show the calendar month.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Calendar"
+      },
+      {
+        "role": "AXTab",
+        "label": "Day"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXTab",
+        "label": "Year"
+      },
+      {
+        "role": "AXTab",
+        "label": "Month"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Calendars"
+      },
+      {
+        "role": "AXTab",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-04-03",
+    "app": "Photos",
+    "task": "Delete this picture.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Clockwise"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Photos"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Info"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-03-04",
+    "app": "Finder",
+    "task": "Show the folder hierarchy side by side in the classic multi-column layout.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Column View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Tags"
+      },
+      {
+        "role": "AXButton",
+        "label": "Group Items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Icon View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gallery View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-08-04",
+    "app": "Notes",
+    "task": "Capture a paper document using the scanning feature.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Scan Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attach File"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-29-02",
+    "app": "Figma",
+    "task": "Choose the text tool.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rectangle Tool"
+      },
+      {
+        "role": "AXTab",
+        "label": "Design"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      }
+    ],
+    "expected": 12
+  },
+  {
+    "id": "independent-14-03",
+    "app": "Activity Monitor",
+    "task": "Change which processes are displayed.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Disk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop Process"
+      },
+      {
+        "role": "AXTab",
+        "label": "CPU"
+      },
+      {
+        "role": "AXTab",
+        "label": "Energy"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Processes"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "View Processes"
+      },
+      {
+        "role": "AXTab",
+        "label": "Memory"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect Process"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Process"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-01-04",
+    "app": "Mail",
+    "task": "Get this out of the inbox without throwing it away.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Move Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      },
+      {
+        "role": "AXButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose New Message"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-11-04",
+    "app": "Music",
+    "task": "See what songs are lined up to play after this one.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Music"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-21-02",
+    "app": "QuickTime Player",
+    "task": "Open trimming.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Full Screen"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trim"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-17-02",
+    "app": "Dictionary",
+    "task": "Use Wikipedia.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "All"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wikipedia"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Text Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Text Size"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple"
+      },
+      {
+        "role": "AXTab",
+        "label": "Thesaurus"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-02-01",
+    "app": "Pages",
+    "task": "Insert a table.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-36-04",
+    "app": "System Settings",
+    "task": "Open the section that contains software updates and system information.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Screen Time"
+      },
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Bluetooth"
+      },
+      {
+        "role": "AXTab",
+        "label": "General"
+      },
+      {
+        "role": "AXTab",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple Intelligence & Siri"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wallpaper"
+      },
+      {
+        "role": "AXTab",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Settings"
+      },
+      {
+        "role": "AXTab",
+        "label": "Keyboard"
+      },
+      {
+        "role": "AXTab",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXTab",
+        "label": "Trackpad"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wi-Fi"
+      },
+      {
+        "role": "AXTab",
+        "label": "Battery"
+      },
+      {
+        "role": "AXTab",
+        "label": "Notifications"
+      },
+      {
+        "role": "AXTab",
+        "label": "Sound"
+      },
+      {
+        "role": "AXTab",
+        "label": "Focus"
+      },
+      {
+        "role": "AXTab",
+        "label": "Displays"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-30-03",
+    "app": "Google Sheets",
+    "task": "Merge these cells.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge Cells"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Wrapping"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More Number Formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create Filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-07-02",
+    "app": "Reminders",
+    "task": "Show the tasks I already ticked off.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sort By"
+      },
+      {
+        "role": "AXButton",
+        "label": "Make Section"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete List"
+      },
+      {
+        "role": "AXButton",
+        "label": "List Info"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Reminders"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-03-05",
+    "app": "Finder",
+    "task": "Open a new Finder tab.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Column View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Tags"
+      },
+      {
+        "role": "AXButton",
+        "label": "Group Items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Icon View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gallery View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-24-04",
+    "app": "Obsidian",
+    "task": "Show which other notes point to the one I have open.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Outgoing Links"
+      },
+      {
+        "role": "AXButton",
+        "label": "Graph View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Backlinks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Switch Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Toggle Left Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Command Palette"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-25-04",
+    "app": "Slack",
+    "task": "Show items I saved to deal with later.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Mentions and Reactions"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Huddle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Profile Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Later"
+      },
+      {
+        "role": "AXButton",
+        "label": "Drafts and Sent"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Slack"
+      },
+      {
+        "role": "AXButton",
+        "label": "Threads"
+      },
+      {
+        "role": "AXButton",
+        "label": "Workspace Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Channels"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-22-01",
+    "app": "Books",
+    "task": "Bookmark this page.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Bookmark"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reading Goals"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Book"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Notes and Highlights"
+      },
+      {
+        "role": "AXButton",
+        "label": "Library"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table of Contents"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-05-01",
+    "app": "Preview",
+    "task": "Rotate the page left.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search PDF"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Thumbnails"
+      },
+      {
+        "role": "AXButton",
+        "label": "Actual Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-08-05",
+    "app": "Notes",
+    "task": "Print the current note.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Scan Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attach File"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-19-02",
+    "app": "GarageBand",
+    "task": "Toggle the metronome.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXButton",
+        "label": "Count In"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Master Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to Beginning"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editor"
+      },
+      {
+        "role": "AXButton",
+        "label": "Cycle"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Tempo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Loop Browser"
+      },
+      {
+        "role": "AXButton",
+        "label": "Smart Controls"
+      },
+      {
+        "role": "AXButton",
+        "label": "Metronome"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-12-01",
+    "app": "Podcasts",
+    "task": "Skip forward thirty seconds.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Follow Show"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Played"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Episode"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Playback Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Back 15 Seconds"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Download Episode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Forward 30 Seconds"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-09-04",
+    "app": "Numbers",
+    "task": "Open the panel that manages categorization and sorting options.",
+    "elements": [
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Formula"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-27-01",
+    "app": "Google Docs",
+    "task": "Print this document.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Editing Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Spelling and Grammar Check"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Paragraph Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Image"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-29-01",
+    "app": "Figma",
+    "task": "Make a frame.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rectangle Tool"
+      },
+      {
+        "role": "AXTab",
+        "label": "Design"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      }
+    ],
+    "expected": 11
+  },
+  {
+    "id": "independent-27-04",
+    "app": "Google Docs",
+    "task": "Copy the formatting from this text so I can apply that style elsewhere.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Editing Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Spelling and Grammar Check"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Paragraph Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Image"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "independent-23-02",
+    "app": "HandBrake",
+    "task": "Preview the encoded video.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Summary"
+      },
+      {
+        "role": "AXTab",
+        "label": "Audio"
+      },
+      {
+        "role": "AXTab",
+        "label": "Subtitles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Preview"
+      },
+      {
+        "role": "AXTab",
+        "label": "Video"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dimensions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Queue"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Preset"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Queue"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Save As"
+      },
+      {
+        "role": "AXTab",
+        "label": "Chapters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Source"
+      },
+      {
+        "role": "AXTab",
+        "label": "Filters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Browse Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Start Encode"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-06-04",
+    "app": "Calendar",
+    "task": "Check my incoming event invitations.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Calendar"
+      },
+      {
+        "role": "AXTab",
+        "label": "Day"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXTab",
+        "label": "Year"
+      },
+      {
+        "role": "AXTab",
+        "label": "Month"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Calendars"
+      },
+      {
+        "role": "AXTab",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-25-02",
+    "app": "Slack",
+    "task": "Start a huddle.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Mentions and Reactions"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Huddle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Profile Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Later"
+      },
+      {
+        "role": "AXButton",
+        "label": "Drafts and Sent"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Slack"
+      },
+      {
+        "role": "AXButton",
+        "label": "Threads"
+      },
+      {
+        "role": "AXButton",
+        "label": "Workspace Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Channels"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-15-03",
+    "app": "TextEdit",
+    "task": "Switch to a numbered or bulleted list style.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Justify"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "List Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Right"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Line Spacing"
+      },
+      {
+        "role": "AXButton",
+        "label": "Center"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Color"
+      },
+      {
+        "role": "AXButton",
+        "label": "Align Left"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Family"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-08-02",
+    "app": "Notes",
+    "task": "Attach a file to this note.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Scan Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attach File"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-25-01",
+    "app": "Slack",
+    "task": "Open my threads.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Mentions and Reactions"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Huddle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Profile Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Later"
+      },
+      {
+        "role": "AXButton",
+        "label": "Drafts and Sent"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Slack"
+      },
+      {
+        "role": "AXButton",
+        "label": "Threads"
+      },
+      {
+        "role": "AXButton",
+        "label": "Workspace Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Channels"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-18-01",
+    "app": "Freeform",
+    "task": "Place a sticky note on the board.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Sticky Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Photo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Grid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Board List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-34-01",
+    "app": "DaVinci Resolve",
+    "task": "Switch to color grading.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Effects Library"
+      },
+      {
+        "role": "AXTab",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Blade Edit Mode"
+      },
+      {
+        "role": "AXTab",
+        "label": "Color"
+      },
+      {
+        "role": "AXTab",
+        "label": "Cut"
+      },
+      {
+        "role": "AXTab",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Snapping"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fairlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Linked Selection"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fusion"
+      },
+      {
+        "role": "AXTab",
+        "label": "Deliver"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Mode"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-35-04",
+    "app": "Audacity",
+    "task": "Select the tool for shaping the track’s volume curve over time.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fit Project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to Start"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to End"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pause"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Recording Level"
+      },
+      {
+        "role": "AXButton",
+        "label": "Envelope Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Draw Tool"
+      }
+    ],
+    "expected": 11
+  },
+  {
+    "id": "independent-18-03",
+    "app": "Freeform",
+    "task": "Show the board grid.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Sticky Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Photo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Grid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Board List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-24-03",
+    "app": "Obsidian",
+    "task": "Open the command palette.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Outgoing Links"
+      },
+      {
+        "role": "AXButton",
+        "label": "Graph View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Backlinks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Switch Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Toggle Left Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Command Palette"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "independent-36-02",
+    "app": "System Settings",
+    "task": "Change notification settings.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Screen Time"
+      },
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Bluetooth"
+      },
+      {
+        "role": "AXTab",
+        "label": "General"
+      },
+      {
+        "role": "AXTab",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple Intelligence & Siri"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wallpaper"
+      },
+      {
+        "role": "AXTab",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Settings"
+      },
+      {
+        "role": "AXTab",
+        "label": "Keyboard"
+      },
+      {
+        "role": "AXTab",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXTab",
+        "label": "Trackpad"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wi-Fi"
+      },
+      {
+        "role": "AXTab",
+        "label": "Battery"
+      },
+      {
+        "role": "AXTab",
+        "label": "Notifications"
+      },
+      {
+        "role": "AXTab",
+        "label": "Sound"
+      },
+      {
+        "role": "AXTab",
+        "label": "Focus"
+      },
+      {
+        "role": "AXTab",
+        "label": "Displays"
+      }
+    ],
+    "expected": 15
+  },
+  {
+    "id": "independent-22-05",
+    "app": "Books",
+    "task": "Print this chapter.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Bookmark"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reading Goals"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Book"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Notes and Highlights"
+      },
+      {
+        "role": "AXButton",
+        "label": "Library"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table of Contents"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-14-01",
+    "app": "Activity Monitor",
+    "task": "Switch to memory usage.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Disk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop Process"
+      },
+      {
+        "role": "AXTab",
+        "label": "CPU"
+      },
+      {
+        "role": "AXTab",
+        "label": "Energy"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Processes"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "View Processes"
+      },
+      {
+        "role": "AXTab",
+        "label": "Memory"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect Process"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Process"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-21-03",
+    "app": "QuickTime Player",
+    "task": "Make the player full screen.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Full Screen"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trim"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-14-02",
+    "app": "Activity Monitor",
+    "task": "Show the control to stop this process.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Disk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop Process"
+      },
+      {
+        "role": "AXTab",
+        "label": "CPU"
+      },
+      {
+        "role": "AXTab",
+        "label": "Energy"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Processes"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "View Processes"
+      },
+      {
+        "role": "AXTab",
+        "label": "Memory"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect Process"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Process"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-06-05",
+    "app": "Calendar",
+    "task": "Print this week’s calendar.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Calendar"
+      },
+      {
+        "role": "AXTab",
+        "label": "Day"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXTab",
+        "label": "Year"
+      },
+      {
+        "role": "AXTab",
+        "label": "Month"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Calendars"
+      },
+      {
+        "role": "AXTab",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-02-02",
+    "app": "Pages",
+    "task": "Add a text box.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-32-01",
+    "app": "Bitwarden",
+    "task": "Create a new vault item.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Copy Username"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy URI"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Vault"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move to Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Item"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-29-05",
+    "app": "Figma",
+    "task": "Export the selected layer as SVG.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rectangle Tool"
+      },
+      {
+        "role": "AXTab",
+        "label": "Design"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-31-05",
+    "app": "GitHub",
+    "task": "Create a new release.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Star"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wiki"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch"
+      },
+      {
+        "role": "AXTab",
+        "label": "Issues"
+      },
+      {
+        "role": "AXButton",
+        "label": "Code Download Menu"
+      },
+      {
+        "role": "AXTab",
+        "label": "Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Pull Requests"
+      },
+      {
+        "role": "AXTab",
+        "label": "Insights"
+      },
+      {
+        "role": "AXTab",
+        "label": "Code"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fork"
+      },
+      {
+        "role": "AXTab",
+        "label": "Projects"
+      },
+      {
+        "role": "AXTab",
+        "label": "Actions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to File"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-17-04",
+    "app": "Dictionary",
+    "task": "Go to the term I was looking at immediately before this one.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "All"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wikipedia"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Text Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dictionary"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Text Size"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple"
+      },
+      {
+        "role": "AXTab",
+        "label": "Thesaurus"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-28-05",
+    "app": "Notion",
+    "task": "Change the page icon.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Duplicate Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move To"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comments"
+      },
+      {
+        "role": "AXButton",
+        "label": "Page History"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Workspace"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Favorites"
+      },
+      {
+        "role": "AXButton",
+        "label": "Export"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-33-03",
+    "app": "Affinity Photo",
+    "task": "Pick a color from the image.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Inpainting Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gradient Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Picker"
+      }
+    ],
+    "expected": 11
+  },
+  {
+    "id": "independent-34-03",
+    "app": "DaVinci Resolve",
+    "task": "Toggle linked selection.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Effects Library"
+      },
+      {
+        "role": "AXTab",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Blade Edit Mode"
+      },
+      {
+        "role": "AXTab",
+        "label": "Color"
+      },
+      {
+        "role": "AXTab",
+        "label": "Cut"
+      },
+      {
+        "role": "AXTab",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Snapping"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fairlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Linked Selection"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fusion"
+      },
+      {
+        "role": "AXTab",
+        "label": "Deliver"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Mode"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-07-04",
+    "app": "Reminders",
+    "task": "Let another person access this list with me.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sort By"
+      },
+      {
+        "role": "AXButton",
+        "label": "Make Section"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete List"
+      },
+      {
+        "role": "AXButton",
+        "label": "List Info"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Reminders"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-34-02",
+    "app": "DaVinci Resolve",
+    "task": "Select the blade tool.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Effects Library"
+      },
+      {
+        "role": "AXTab",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Blade Edit Mode"
+      },
+      {
+        "role": "AXTab",
+        "label": "Color"
+      },
+      {
+        "role": "AXTab",
+        "label": "Cut"
+      },
+      {
+        "role": "AXTab",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Snapping"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fairlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Linked Selection"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fusion"
+      },
+      {
+        "role": "AXTab",
+        "label": "Deliver"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Mode"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-18-05",
+    "app": "Freeform",
+    "task": "Export this board as an image.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Sticky Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Photo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Grid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Board List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-10-03",
+    "app": "Keynote",
+    "task": "Open animation settings.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-04-02",
+    "app": "Photos",
+    "task": "Rotate this picture to the right.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Clockwise"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Photos"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Info"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-07-03",
+    "app": "Reminders",
+    "task": "Add a section here.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sort By"
+      },
+      {
+        "role": "AXButton",
+        "label": "Make Section"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete List"
+      },
+      {
+        "role": "AXButton",
+        "label": "List Info"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Reminders"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-26-01",
+    "app": "Trello",
+    "task": "Add a card.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Card"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter Cards"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Automation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Board Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Change Background"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Power-Ups"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-26-03",
+    "app": "Trello",
+    "task": "Change the board background.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Card"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter Cards"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Automation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Board Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Change Background"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Power-Ups"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-12-02",
+    "app": "Podcasts",
+    "task": "Follow this podcast.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Follow Show"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Played"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Episode"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Playback Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Back 15 Seconds"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Download Episode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip Forward 30 Seconds"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-03-02",
+    "app": "Finder",
+    "task": "Switch to gallery view.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Column View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Tags"
+      },
+      {
+        "role": "AXButton",
+        "label": "Group Items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Icon View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gallery View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-16-03",
+    "app": "Font Book",
+    "task": "Display fonts in list view.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "Disable Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Remove Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repertoire Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Font Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Validate Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Grid View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-30-01",
+    "app": "Google Sheets",
+    "task": "Format these cells as money.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge Cells"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Wrapping"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More Number Formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create Filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      }
+    ],
+    "expected": 13
+  },
+  {
+    "id": "independent-03-03",
+    "app": "Finder",
+    "task": "Assign a tag to these files.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Column View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Tags"
+      },
+      {
+        "role": "AXButton",
+        "label": "Group Items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Icon View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gallery View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-16-04",
+    "app": "Font Book",
+    "task": "View every character this font contains, not just a sample sentence.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "Disable Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Remove Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repertoire Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Font Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Validate Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Grid View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-28-03",
+    "app": "Notion",
+    "task": "Export this page.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Duplicate Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move To"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comments"
+      },
+      {
+        "role": "AXButton",
+        "label": "Page History"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Workspace"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Favorites"
+      },
+      {
+        "role": "AXButton",
+        "label": "Export"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-07-05",
+    "app": "Reminders",
+    "task": "Duplicate the entire reminder list.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sort By"
+      },
+      {
+        "role": "AXButton",
+        "label": "Make Section"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete List"
+      },
+      {
+        "role": "AXButton",
+        "label": "List Info"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Reminders"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-09-01",
+    "app": "Numbers",
+    "task": "Insert a formula.",
+    "elements": [
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Formula"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-13-01",
+    "app": "Disk Utility",
+    "task": "Run first aid on the selected disk.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mount"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-04-04",
+    "app": "Photos",
+    "task": "Find out the camera and capture details for this image.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Clockwise"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Photos"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Photo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Info"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-33-01",
+    "app": "Affinity Photo",
+    "task": "Use the crop tool.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Inpainting Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Gradient Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Brush"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Picker"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-26-04",
+    "app": "Trello",
+    "task": "Subscribe to updates to the whole board.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Card"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter Cards"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Automation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Board Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Change Background"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Power-Ups"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-10-04",
+    "app": "Keynote",
+    "task": "Open the pane for presentation-wide settings rather than object formatting.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "independent-11-03",
+    "app": "Music",
+    "task": "Adjust playback volume.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Music"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-09-05",
+    "app": "Numbers",
+    "task": "Freeze the header row.",
+    "elements": [
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Formula"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-32-04",
+    "app": "Bitwarden",
+    "task": "Create a separate copy of this entry carrying the same saved fields.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Copy Username"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy URI"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Vault"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move to Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Item"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-23-01",
+    "app": "HandBrake",
+    "task": "Select a new source video.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Summary"
+      },
+      {
+        "role": "AXTab",
+        "label": "Audio"
+      },
+      {
+        "role": "AXTab",
+        "label": "Subtitles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Preview"
+      },
+      {
+        "role": "AXTab",
+        "label": "Video"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dimensions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Queue"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Preset"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Queue"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Save As"
+      },
+      {
+        "role": "AXTab",
+        "label": "Chapters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Source"
+      },
+      {
+        "role": "AXTab",
+        "label": "Filters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Browse Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Start Encode"
+      }
+    ],
+    "expected": 11
+  },
+  {
+    "id": "independent-21-04",
+    "app": "QuickTime Player",
+    "task": "Float the movie in a small window above other apps.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Full Screen"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trim"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-28-02",
+    "app": "Notion",
+    "task": "Duplicate this page.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Duplicate Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move To"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comments"
+      },
+      {
+        "role": "AXButton",
+        "label": "Page History"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Workspace"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Favorites"
+      },
+      {
+        "role": "AXButton",
+        "label": "Export"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "independent-35-02",
+    "app": "Audacity",
+    "task": "Start recording.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Record"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fit Project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to Start"
+      },
+      {
+        "role": "AXButton",
+        "label": "Skip to End"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pause"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Recording Level"
+      },
+      {
+        "role": "AXButton",
+        "label": "Envelope Tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Draw Tool"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-22-03",
+    "app": "Books",
+    "task": "Open my notes and highlights.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Bookmark"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reading Goals"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Book"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Notes and Highlights"
+      },
+      {
+        "role": "AXButton",
+        "label": "Library"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table of Contents"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-01-02",
+    "app": "Mail",
+    "task": "Forward this email.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Move Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      },
+      {
+        "role": "AXButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose New Message"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-26-02",
+    "app": "Trello",
+    "task": "Filter cards on this board.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Card"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter Cards"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Automation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Board Menu"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Change Background"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Power-Ups"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-28-04",
+    "app": "Notion",
+    "task": "Prevent accidental edits to this page by making it read-only.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Duplicate Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move To"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comments"
+      },
+      {
+        "role": "AXButton",
+        "label": "Page History"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Workspace"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Favorites"
+      },
+      {
+        "role": "AXButton",
+        "label": "Export"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-31-02",
+    "app": "GitHub",
+    "task": "Show the wiki.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Star"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wiki"
+      },
+      {
+        "role": "AXButton",
+        "label": "Watch"
+      },
+      {
+        "role": "AXTab",
+        "label": "Issues"
+      },
+      {
+        "role": "AXButton",
+        "label": "Code Download Menu"
+      },
+      {
+        "role": "AXTab",
+        "label": "Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Pull Requests"
+      },
+      {
+        "role": "AXTab",
+        "label": "Insights"
+      },
+      {
+        "role": "AXTab",
+        "label": "Code"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fork"
+      },
+      {
+        "role": "AXTab",
+        "label": "Projects"
+      },
+      {
+        "role": "AXTab",
+        "label": "Actions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Go to File"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-30-02",
+    "app": "Google Sheets",
+    "task": "Show one more digit after the decimal point.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge Cells"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase Decimal Places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text Wrapping"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More Number Formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create Filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as Currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "independent-23-04",
+    "app": "HandBrake",
+    "task": "Save these encoding settings as a pending job without starting the conversion yet.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Summary"
+      },
+      {
+        "role": "AXTab",
+        "label": "Audio"
+      },
+      {
+        "role": "AXTab",
+        "label": "Subtitles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Preview"
+      },
+      {
+        "role": "AXTab",
+        "label": "Video"
+      },
+      {
+        "role": "AXTab",
+        "label": "Dimensions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Queue"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Preset"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add to Queue"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Save As"
+      },
+      {
+        "role": "AXTab",
+        "label": "Chapters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Source"
+      },
+      {
+        "role": "AXTab",
+        "label": "Filters"
+      },
+      {
+        "role": "AXButton",
+        "label": "Browse Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Start Encode"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-05-04",
+    "app": "Preview",
+    "task": "Bring the display back to its original one-to-one size.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search PDF"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Thumbnails"
+      },
+      {
+        "role": "AXButton",
+        "label": "Actual Size"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-36-05",
+    "app": "System Settings",
+    "task": "Open printer and scanner settings.",
+    "elements": [
+      {
+        "role": "AXTab",
+        "label": "Screen Time"
+      },
+      {
+        "role": "AXTab",
+        "label": "Network"
+      },
+      {
+        "role": "AXTab",
+        "label": "Bluetooth"
+      },
+      {
+        "role": "AXTab",
+        "label": "General"
+      },
+      {
+        "role": "AXTab",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTab",
+        "label": "Apple Intelligence & Siri"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wallpaper"
+      },
+      {
+        "role": "AXTab",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXTab",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Settings"
+      },
+      {
+        "role": "AXTab",
+        "label": "Keyboard"
+      },
+      {
+        "role": "AXTab",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXTab",
+        "label": "Trackpad"
+      },
+      {
+        "role": "AXTab",
+        "label": "Wi-Fi"
+      },
+      {
+        "role": "AXTab",
+        "label": "Battery"
+      },
+      {
+        "role": "AXTab",
+        "label": "Notifications"
+      },
+      {
+        "role": "AXTab",
+        "label": "Sound"
+      },
+      {
+        "role": "AXTab",
+        "label": "Focus"
+      },
+      {
+        "role": "AXTab",
+        "label": "Displays"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-18-02",
+    "app": "Freeform",
+    "task": "Insert a web link.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Share Board"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Sticky Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Photo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Grid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Board List"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Text Box"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "independent-01-03",
+    "app": "Mail",
+    "task": "Delete this message.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Move Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      },
+      {
+        "role": "AXButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose New Message"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-24-01",
+    "app": "Obsidian",
+    "task": "Open the graph view.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Outgoing Links"
+      },
+      {
+        "role": "AXButton",
+        "label": "Graph View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Open Settings"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Backlinks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Switch Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Toggle Left Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Command Palette"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-08-01",
+    "app": "Notes",
+    "task": "Start a checklist.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Scan Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attach File"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "independent-16-05",
+    "app": "Font Book",
+    "task": "Create a duplicate copy of this font file.",
+    "elements": [
+      {
+        "role": "AXTextField",
+        "label": "Search Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "Disable Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Remove Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repertoire Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sample Preview"
+      },
+      {
+        "role": "AXButton",
+        "label": "Font Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Validate Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Grid View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Fonts"
+      },
+      {
+        "role": "AXButton",
+        "label": "List View"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "independent-20-04",
+    "app": "iMovie",
+    "task": "Open the tool that reduces wobble in shaky footage.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Import Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stabilization"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Noise Reduction and Equalizer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Titles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Transitions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Correction"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create New Movie"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "independent-09-02",
+    "app": "Numbers",
+    "task": "Create another sheet.",
+    "elements": [
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Formula"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Filter"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-22-02",
+    "app": "Books",
+    "task": "Go forward one page.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Add Bookmark"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reading Goals"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search Book"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bookmarks"
+      },
+      {
+        "role": "AXButton",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Notes and Highlights"
+      },
+      {
+        "role": "AXButton",
+        "label": "Library"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table of Contents"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-32-02",
+    "app": "Bitwarden",
+    "task": "Edit the selected item.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Copy Username"
+      },
+      {
+        "role": "AXButton",
+        "label": "Clone Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy URI"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lock Vault"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Vault"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move to Folder"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Item"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy Password"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit Item"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "independent-34-04",
+    "app": "DaVinci Resolve",
+    "task": "Open the workspace dedicated to audio post-production.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Effects Library"
+      },
+      {
+        "role": "AXTab",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Blade Edit Mode"
+      },
+      {
+        "role": "AXTab",
+        "label": "Color"
+      },
+      {
+        "role": "AXTab",
+        "label": "Cut"
+      },
+      {
+        "role": "AXTab",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Snapping"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fairlight"
+      },
+      {
+        "role": "AXButton",
+        "label": "Linked Selection"
+      },
+      {
+        "role": "AXTab",
+        "label": "Fusion"
+      },
+      {
+        "role": "AXTab",
+        "label": "Deliver"
+      },
+      {
+        "role": "AXButton",
+        "label": "Selection Mode"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-20-01",
+    "app": "iMovie",
+    "task": "Bring media into the project.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Import Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stabilization"
+      },
+      {
+        "role": "AXButton",
+        "label": "Auto Enhance"
+      },
+      {
+        "role": "AXButton",
+        "label": "Noise Reduction and Equalizer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Titles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Transitions"
+      },
+      {
+        "role": "AXButton",
+        "label": "Color Correction"
+      },
+      {
+        "role": "AXButton",
+        "label": "Crop"
+      },
+      {
+        "role": "AXButton",
+        "label": "Speed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create New Movie"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "independent-27-02",
+    "app": "Google Docs",
+    "task": "Add a comment.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Link"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Editing Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Spelling and Grammar Check"
+      },
+      {
+        "role": "AXButton",
+        "label": "Paint Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Paragraph Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert Image"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Font Size"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "independent-13-04",
+    "app": "Disk Utility",
+    "task": "Take this mounted volume offline without deleting it.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mount"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "independent-01-01",
+    "app": "Mail",
+    "task": "Respond just to the sender.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Move Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      },
+      {
+        "role": "AXButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "Mark as Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose New Message"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "independent-11-02",
+    "app": "Music",
+    "task": "Show song lyrics.",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "AirPlay"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Music"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXButton",
+        "label": "Queue"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      }
+    ],
+    "expected": 8
+  }
+]

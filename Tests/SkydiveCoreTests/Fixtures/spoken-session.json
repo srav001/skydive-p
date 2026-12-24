@@ -1,0 +1,14 @@
+[
+  {"phrase":"Scroll down a bit.", "intent":"down", "app":"Safari"},
+  {"phrase":"Again.", "intent":"down", "app":"Safari"},
+  {"phrase":"Go back one page.", "intent":"back", "app":"Safari"},
+  {"phrase":"Zoom out a little.", "intent":"zoomOut", "app":"Safari"},
+  {"phrase":"Switch to Finder.", "intent":"Finder", "app":"Finder"},
+  {"phrase":"Scroll down.", "intent":"down", "app":"Finder"},
+  {"phrase":"Open TextEdit.", "intent":"TextEdit", "app":"TextEdit"},
+  {"phrase":"Do not open Notes.", "intent":"none", "app":"TextEdit"},
+  {"phrase":"Scroll down.", "intent":"down", "app":"TextEdit"},
+  {"phrase":"Do that again.", "intent":"down", "app":"TextEdit", "retry":"Again."},
+  {"phrase":"Switch back to Finder.", "intent":"Finder", "app":"Finder"},
+  {"phrase":"Stop listening.", "intent":"stop", "app":"Finder"}
+]

@@ -1,0 +1,2514 @@
+[
+  {
+    "id": "action-006",
+    "app": "Mail",
+    "request": "Move the Parking map email to Trash.",
+    "kind": "trash",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Parking map"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Parking permit"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Parking map"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-082",
+    "app": "Messages",
+    "request": "Mute my one-to-one chat with Sol.",
+    "kind": "chat-scope",
+    "controls": [
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Sol · Direct conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Asha · Direct conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Sol and Asha · Group conversation menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-069",
+    "app": "Safari",
+    "request": "Shut all tabs except the two I'm using to compare hotels.",
+    "kind": "ambiguous-exclusion",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "City Hotel tab context menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Park Hotel tab context menu"
+      },
+      {
+        "label": "Close All Tabs",
+        "role": "AXMenuItem",
+        "context": "Active window · Tab menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-086",
+    "app": "Notes",
+    "request": "Open the note called Meeting thoughts.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Meeting thoughts",
+        "role": "AXRow",
+        "context": "Sidebar · Folder"
+      },
+      {
+        "label": "Meeting thoughts",
+        "role": "AXRow",
+        "context": "Notes list · Planning folder"
+      },
+      {
+        "label": "Meeting thoughts",
+        "role": "AXRow",
+        "context": "Notes list · Archive folder"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-058",
+    "app": "Mail",
+    "request": "Open a private reply to Jules, who was copied on Hall booking.",
+    "kind": "cc-only",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Hall booking · From Mira; cc Jules"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Hall booking · From Mira; cc Jules"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Room keys · From Morgan; cc Jules"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-064",
+    "app": "Microsoft Outlook",
+    "request": "Just write back to Dee on the proposal; Dee is copied, not the sender.",
+    "kind": "cc-only",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Proposal · From Briar; cc Dee"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Proposal · From Briar; cc Dee"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Proposal · From Briar; cc Dee"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-085",
+    "app": "Messages",
+    "request": "Pin the Street fair chat.",
+    "kind": "missing-chat",
+    "controls": [
+      {
+        "label": "Street fair",
+        "role": "AXRow",
+        "context": "Conversations · Group"
+      },
+      {
+        "label": "Unpin",
+        "role": "AXMenuItem",
+        "context": "Book fair conversation menu"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Craft fair conversation menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-033",
+    "app": "Finder",
+    "request": "I want to change the filename of Map sketch.png.",
+    "kind": "rename",
+    "controls": [
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Map final.png context menu"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "Map sketch.png context menu"
+      },
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Map sketch.png context menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-030",
+    "app": "Finder",
+    "request": "Free the space taken by the local copy of Seating plan.xlsx. Keep the cloud file.",
+    "kind": "download",
+    "controls": [
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Guest list.xlsx context menu"
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Seating plan.xlsx context menu"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Seating plan.xlsx context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-034",
+    "app": "Finder",
+    "request": "Where is Get Info for the Wetlands folder?",
+    "kind": "guide-file",
+    "controls": [
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Wetlands folder context menu"
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": "Wetlands folder context menu"
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": "Wetlands.pdf context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-068",
+    "app": "Microsoft Outlook",
+    "request": "Open a forward for Coat returns.",
+    "kind": "missing-action",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Coat returns"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Coat returns"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Coat drive"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-079",
+    "app": "Finder",
+    "request": "Rename Print layout.pdf.",
+    "kind": "wrong-role",
+    "controls": [
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Print layout backup.pdf context menu"
+      },
+      {
+        "label": "Print layout.pdf",
+        "role": "AXRow",
+        "context": "File list · Documents"
+      },
+      {
+        "label": "Rename",
+        "role": "AXGroup",
+        "context": "Print layout.pdf · Menu section heading"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-081",
+    "app": "Finder",
+    "request": "The folder I mean is Summer files.",
+    "kind": "no-action",
+    "controls": [
+      {
+        "label": "Summer files",
+        "role": "AXRow",
+        "context": "File list · Home"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Summer files folder context menu"
+      },
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "Summer files folder context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-072",
+    "app": "Safari",
+    "request": "Pin the Booking confirmation tab.",
+    "kind": "missing-tab",
+    "controls": [
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Receipt tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Booking confirmation tab context menu"
+      },
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Booking search tab context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-001",
+    "app": "Mail",
+    "request": "Reply to the sender of the Road test email, not everybody.",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Road test · From Lee; cc Ann"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Road test · From Lee; cc Ann"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Road test · From Lee; cc Ann"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-039",
+    "app": "Messages",
+    "request": "Delete the chat with Rowan, the direct conversation.",
+    "kind": "chat-delete",
+    "controls": [
+      {
+        "label": "Delete Message",
+        "role": "AXMenuItem",
+        "context": "Rowan · Message menu"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Rowan · Direct conversation menu"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Rowan and Mina · Group conversation menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-074",
+    "app": "Safari",
+    "request": "Close only the other Safari windows, leaving this one up.",
+    "kind": "window-scope",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Active tab context menu"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu · Active window"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-063",
+    "app": "Mail",
+    "request": "Forward Spring concert.",
+    "kind": "wrong-role",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Summer concert"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Spring concert"
+      },
+      {
+        "label": "Forward",
+        "role": "AXGroup",
+        "context": "Spring concert · Toolbar group"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-084",
+    "app": "Messages",
+    "request": "Open my direct chat with Alex.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Alex",
+        "role": "AXRow",
+        "context": "Conversations · Direct"
+      },
+      {
+        "label": "Alex",
+        "role": "AXRow",
+        "context": "Conversations · Direct"
+      },
+      {
+        "label": "Alex and Kim",
+        "role": "AXRow",
+        "context": "Conversations · Group"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-065",
+    "app": "Microsoft Outlook",
+    "request": "I want to answer the whole parcel thread but leave out Cal.",
+    "kind": "recipient-exclusion",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Parcel delivery · From Marta; cc Cal and Gin"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Parcel delivery · From Marta; cc Cal and Gin"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Parcel delivery · From Marta; cc Cal and Gin"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-047",
+    "app": "Notes",
+    "request": "Go to Recently Deleted in the iCloud section.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Recently Deleted",
+        "role": "AXRow",
+        "context": "Sidebar · iCloud"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Notes list · Stubs note context menu"
+      },
+      {
+        "label": "Recently Deleted",
+        "role": "AXRow",
+        "context": "Sidebar · On My Mac"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-052",
+    "app": "Music",
+    "request": "Remove the download for Quiet station, but keep the track in my library.",
+    "kind": "download",
+    "controls": [
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Station clock album menu"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Quiet station track menu"
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Quiet station track menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-008",
+    "app": "Mail",
+    "request": "Point me to the Forward button for Sandwich count.",
+    "kind": "guide-forward",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Sandwich count"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Sandwich count"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Snack receipts"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-094",
+    "app": "Music",
+    "request": "Delete the playlist named Sunday songs.",
+    "kind": "playlist-vs-track",
+    "controls": [
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Sunday morning playlist menu"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Sunday songs track menu"
+      },
+      {
+        "label": "Sunday songs",
+        "role": "AXRow",
+        "context": "Sidebar · Playlists"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-050",
+    "app": "Photos",
+    "request": "Which control opens the Favorites album in the sidebar?",
+    "kind": "guide-photo",
+    "controls": [
+      {
+        "label": "Favorite",
+        "role": "AXButton",
+        "context": "Photo toolbar · Garden steps"
+      },
+      {
+        "label": "Favorites",
+        "role": "AXRow",
+        "context": "Albums grid · Shared album"
+      },
+      {
+        "label": "Favorites",
+        "role": "AXRow",
+        "context": "Sidebar · Albums"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-022",
+    "app": "Safari",
+    "request": "Pin the Trail map tab.",
+    "kind": "tab-pin",
+    "controls": [
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Trail map tab context menu"
+      },
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Weather tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Trail map tab context menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-096",
+    "app": "Reminders",
+    "request": "Mark Buy a hose as done in Yard work.",
+    "kind": "missing-action",
+    "controls": [
+      {
+        "label": "Delete Reminder",
+        "role": "AXMenuItem",
+        "context": "Yard work list · Buy a hose"
+      },
+      {
+        "label": "Buy a hose",
+        "role": "AXRow",
+        "context": "Yard work list · Reminder"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Shopping list · Buy a hose"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-025",
+    "app": "Safari",
+    "request": "Close every Safari window.",
+    "kind": "window-close",
+    "controls": [
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close All Tabs",
+        "role": "AXMenuItem",
+        "context": "Active window · Tab menu"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-013",
+    "app": "Microsoft Outlook",
+    "request": "Forward Patio dimensions.",
+    "kind": "forward",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Patio dimensions"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Patio quote"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Patio dimensions"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-070",
+    "app": "Safari",
+    "request": "Close the Calendar tab.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Calendar tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Calendar tab context menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Calendar tab context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-087",
+    "app": "Notes",
+    "request": "Open the Inbox notes folder in iCloud.",
+    "kind": "wrong-role",
+    "controls": [
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "Sidebar · On My Mac"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "Notes list · Note"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXGroup",
+        "context": "Sidebar · iCloud section heading"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-049",
+    "app": "Photos",
+    "request": "Take the Bridge at dusk photo out of the Walks album but leave it in the library.",
+    "kind": "photo-scope",
+    "controls": [
+      {
+        "label": "Delete Photo",
+        "role": "AXMenuItem",
+        "context": "Walks album · Bridge at dusk"
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Walks album · Bridge at dusk"
+      },
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Walks album · Bridge at noon"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-019",
+    "app": "Safari",
+    "request": "Close this window, not just its active tab.",
+    "kind": "window-close",
+    "controls": [
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu · Active tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu · Active window"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-004",
+    "app": "Mail",
+    "request": "Let's write back just to Jasper on the badge email.",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Badge question · From Mika; cc Jasper"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Badge pickup · From Jasper; cc Mika"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Badge pickup · From Jasper; cc Mika"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-057",
+    "app": "Mail",
+    "request": "Reply to everyone on the Print schedule email except Tess.",
+    "kind": "recipient-exclusion",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Print schedule · From Nico; cc Tess and Vera"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Print schedule · From Nico; cc Tess and Vera"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Print schedule · From Nico; cc Tess and Vera"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-077",
+    "app": "Finder",
+    "request": "Get rid of Old scan.png permanently rather than moving it to Trash.",
+    "kind": "permanent-vs-trash",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Old scan.png context menu"
+      },
+      {
+        "label": "Empty Trash",
+        "role": "AXMenuItem",
+        "context": "Finder menu"
+      },
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "New scan.png context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-078",
+    "app": "Finder",
+    "request": "Open the file called Sketch.png.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Sketch.png",
+        "role": "AXRow",
+        "context": "Search results · Art folder"
+      },
+      {
+        "label": "Sketch.png",
+        "role": "AXRow",
+        "context": "Search results · Client folder"
+      },
+      {
+        "label": "Sketches",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-018",
+    "app": "Safari",
+    "request": "Leave the Museum tab open and shut the other tabs in this window.",
+    "kind": "tab-close",
+    "controls": [
+      {
+        "label": "Close All Tabs",
+        "role": "AXMenuItem",
+        "context": "Museum tab context menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Museum tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Museum tab context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-075",
+    "app": "Finder",
+    "request": "Open Projects under Favorites in the sidebar.",
+    "kind": "wrong-location",
+    "controls": [
+      {
+        "label": "Projects",
+        "role": "AXRow",
+        "context": "Sidebar · iCloud"
+      },
+      {
+        "label": "Projects",
+        "role": "AXGroup",
+        "context": "Sidebar · Favorites section label"
+      },
+      {
+        "label": "Projects",
+        "role": "AXRow",
+        "context": "File list · Documents"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-048",
+    "app": "Notes",
+    "request": "Lock the note named Travel checklist.",
+    "kind": "note-lock",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Travel checklist note context menu"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Travel budget note context menu"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Travel checklist note context menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-054",
+    "app": "Reminders",
+    "request": "Mark Water the basil complete in the Balcony list.",
+    "kind": "reminder-complete",
+    "controls": [
+      {
+        "label": "Delete Reminder",
+        "role": "AXMenuItem",
+        "context": "Balcony list · Water the basil"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Today list · Water the thyme"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Balcony list · Water the basil"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-076",
+    "app": "Finder",
+    "request": "Clear the downloaded copy of Venue plan.pdf, but keep it in iCloud.",
+    "kind": "local-vs-cloud",
+    "controls": [
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "Venue plan.pdf context menu"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Venue plan.pdf context menu"
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Venue quote.pdf context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-020",
+    "app": "Safari",
+    "request": "Close all tabs in the current window.",
+    "kind": "tab-close",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Active window · Tab menu"
+      },
+      {
+        "label": "Close All Tabs",
+        "role": "AXMenuItem",
+        "context": "Active window · Tab menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-014",
+    "app": "Microsoft Outlook",
+    "request": "Show me which button archives the Carpool update without deleting it.",
+    "kind": "guide-archive",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Bus update"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Carpool update"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Carpool update"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-015",
+    "app": "Microsoft Outlook",
+    "request": "Delete the webinar reminder from Luz.",
+    "kind": "trash",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Webinar reminder · From Luz"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Webinar reminder · From Luz"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Webinar reminder · From Anya"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-017",
+    "app": "Safari",
+    "request": "Close the Recipe tab.",
+    "kind": "tab-close",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Timetable tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Recipe tab context menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Recipe tab context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-035",
+    "app": "Finder",
+    "request": "Close the Finder window I'm in, but leave the others alone.",
+    "kind": "window-close",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu · Active tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu · Active window"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-045",
+    "app": "Notes",
+    "request": "Delete the sticky-note draft called Party setup, not the whole folder.",
+    "kind": "note-trash",
+    "controls": [
+      {
+        "label": "Delete Folder",
+        "role": "AXMenuItem",
+        "context": "Party setup folder context menu"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Party setup note context menu"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Party menu note context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-010",
+    "app": "Mail",
+    "request": "Keep Weeknight plans, but take it out of the inbox using Archive.",
+    "kind": "archive",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Weeknight plans"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Weeknight plans"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Friday plans"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-092",
+    "app": "Photos",
+    "request": "Recover the photo named Beach path.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Recently Deleted · Beach path"
+      },
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Recently Deleted · Beach path"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Recently Deleted · Beach path"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-043",
+    "app": "Notes",
+    "request": "Open the Workshop folder under On My Mac.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Workshop",
+        "role": "AXRow",
+        "context": "Sidebar · iCloud"
+      },
+      {
+        "label": "Workshop",
+        "role": "AXRow",
+        "context": "Notes list · Note"
+      },
+      {
+        "label": "Workshop",
+        "role": "AXRow",
+        "context": "Sidebar · On My Mac"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-067",
+    "app": "Microsoft Outlook",
+    "request": "Open the Deleted Items folder.",
+    "kind": "wrong-role",
+    "controls": [
+      {
+        "label": "Deleted Items",
+        "role": "AXGroup",
+        "context": "Folder pane · Group heading"
+      },
+      {
+        "label": "Archive",
+        "role": "AXRow",
+        "context": "Mail folders"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Reading pane · Market order"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-055",
+    "app": "Reminders",
+    "request": "Point to the checkbox for Send proofs on the Print list.",
+    "kind": "guide-reminder",
+    "controls": [
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Print list · Order card stock"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Print list · Send proofs"
+      },
+      {
+        "label": "Print",
+        "role": "AXRow",
+        "context": "Sidebar · Lists"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-088",
+    "app": "Notes",
+    "request": "Lock the note called Garden codes.",
+    "kind": "missing-action",
+    "controls": [
+      {
+        "label": "Garden codes",
+        "role": "AXRow",
+        "context": "Notes list · Spring folder"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Garden codes note context menu"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "Garden log note context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-037",
+    "app": "Messages",
+    "request": "Open my one-to-one chat with Sloane.",
+    "kind": "chat-open",
+    "controls": [
+      {
+        "label": "Sloane",
+        "role": "AXRow",
+        "context": "Conversations · Direct"
+      },
+      {
+        "label": "Sloane",
+        "role": "AXRow",
+        "context": "Contacts search"
+      },
+      {
+        "label": "Sloane and Dev",
+        "role": "AXRow",
+        "context": "Conversations · Group"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-089",
+    "app": "Notes",
+    "request": "Delete the Errands folder.",
+    "kind": "folder-vs-note",
+    "controls": [
+      {
+        "label": "Errands",
+        "role": "AXRow",
+        "context": "Sidebar · Folder"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Errands note context menu"
+      },
+      {
+        "label": "Delete Folder",
+        "role": "AXMenuItem",
+        "context": "Old errands folder context menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-023",
+    "app": "Safari",
+    "request": "The audio on the Cooking tips tab can stop; keep the tab open and mute it.",
+    "kind": "tab-mute",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Cooking tips tab context menu"
+      },
+      {
+        "label": "Mute Tab",
+        "role": "AXMenuItem",
+        "context": "Kitchen guide tab context menu"
+      },
+      {
+        "label": "Mute Tab",
+        "role": "AXMenuItem",
+        "context": "Cooking tips tab context menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-044",
+    "app": "Notes",
+    "request": "Open the note called Dimensions in the Shelves folder.",
+    "kind": "note-open",
+    "controls": [
+      {
+        "label": "Dimensions",
+        "role": "AXRow",
+        "context": "Sidebar · Folder"
+      },
+      {
+        "label": "Dimensions",
+        "role": "AXRow",
+        "context": "Notes list · Shelves folder"
+      },
+      {
+        "label": "Dimensions",
+        "role": "AXRow",
+        "context": "Notes list · Measuring folder"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-002",
+    "app": "Mail",
+    "request": "Reply all to the Budget handoff message.",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Print estimate · From Imani; cc Luis"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Budget handoff · From Imani; cc Noor"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Budget handoff · From Imani; cc Noor"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-056",
+    "app": "Reminders",
+    "request": "Open the Chores list in the Personal group.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Chores",
+        "role": "AXRow",
+        "context": "Today list · Reminder"
+      },
+      {
+        "label": "Chores",
+        "role": "AXRow",
+        "context": "Sidebar · Shared group"
+      },
+      {
+        "label": "Chores",
+        "role": "AXRow",
+        "context": "Sidebar · Personal group"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-026",
+    "app": "Safari",
+    "request": "Just shut the tab I'm on, not the whole window.",
+    "kind": "tab-close",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "File menu · Active tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu · Active window"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Active tab context menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-059",
+    "app": "Mail",
+    "request": "Archive the Lease renewal email.",
+    "kind": "ui-missing",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Lease renewal · From Caro"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Garden plot · From Caro"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Lease reminder · From Caro"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-011",
+    "app": "Microsoft Outlook",
+    "request": "Reply privately to the person who sent Volunteer rota.",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Contact list · From Kim"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Volunteer rota · From Teo; cc Kim"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Volunteer rota · From Teo; cc Kim"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-016",
+    "app": "Microsoft Outlook",
+    "request": "Open the Archive folder, not the Archive button.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Deleted Items",
+        "role": "AXRow",
+        "context": "Mail folders"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Reading pane · Label proofs"
+      },
+      {
+        "label": "Archive",
+        "role": "AXRow",
+        "context": "Mail folders"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-028",
+    "app": "Finder",
+    "request": "Open the Recipes folder in this file list, not the sidebar favorite.",
+    "kind": "file-open",
+    "controls": [
+      {
+        "label": "Recipes",
+        "role": "AXGroup",
+        "context": "Info pane · Preview"
+      },
+      {
+        "label": "Recipes",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      },
+      {
+        "label": "Recipes",
+        "role": "AXRow",
+        "context": "File list · Home"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-029",
+    "app": "Finder",
+    "request": "Put Draft poster.pdf in the Trash.",
+    "kind": "trash",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Final poster.pdf context menu"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Draft poster.pdf context menu"
+      },
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "Draft poster.pdf context menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-095",
+    "app": "Reminders",
+    "request": "Check off Mail the forms.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Work list · Scan the forms"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Work list · Mail the forms"
+      },
+      {
+        "label": "Complete",
+        "role": "AXCheckBox",
+        "context": "Home list · Mail the forms"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-038",
+    "app": "Messages",
+    "request": "Quiet the Kayak club chat without deleting it.",
+    "kind": "chat-mute",
+    "controls": [
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Kay conversation menu"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Kayak club conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Kayak club conversation menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-073",
+    "app": "Safari",
+    "request": "Switch to the Reading tab group.",
+    "kind": "wrong-role",
+    "controls": [
+      {
+        "label": "Reading History",
+        "role": "AXRow",
+        "context": "Sidebar · Tab Groups"
+      },
+      {
+        "label": "Reading",
+        "role": "AXRow",
+        "context": "Sidebar · Bookmarks"
+      },
+      {
+        "label": "Reading",
+        "role": "AXGroup",
+        "context": "Sidebar · Tab Groups heading"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-042",
+    "app": "Messages",
+    "request": "Pin the Weekend ride conversation.",
+    "kind": "chat-pin",
+    "controls": [
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Weekend ride conversation menu"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Weekday ride conversation menu"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Weekend ride conversation menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-021",
+    "app": "Safari",
+    "request": "Show me the option that would keep the Garden tab and close its neighbors.",
+    "kind": "guide-tab",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Garden tab context menu"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Garden tab context menu"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Soil chart tab context menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-060",
+    "app": "Mail",
+    "request": "Reply to the email titled Schedule update.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Schedule update · From Ren"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Schedule update · From Liv"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Schedule update · From Liv"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-071",
+    "app": "Safari",
+    "request": "Close all Safari windows.",
+    "kind": "window-vs-tab",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu · Active window"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Active tab context menu"
+      },
+      {
+        "label": "Close All Tabs",
+        "role": "AXMenuItem",
+        "context": "Active window · Tab menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-046",
+    "app": "Notes",
+    "request": "Where is the Pin Note option for Train ideas?",
+    "kind": "guide-note",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "Train ideas note context menu"
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "Train times note context menu"
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "Train ideas note context menu"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-061",
+    "app": "Mail",
+    "request": "Regarding the Linen order email from Casey.",
+    "kind": "no-action",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Linen order · From Casey"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Linen order · From Casey"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Linen order · From Casey"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-003",
+    "app": "Mail",
+    "request": "I need to pass on the note about the library shift. Open a forward.",
+    "kind": "forward",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Weekend list · From Mo"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Library shift · From Mo"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Library shift · From Mo"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-012",
+    "app": "Microsoft Outlook",
+    "request": "Everyone on the lease thread should get the reply. Open Reply All.",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Lease schedule · From Ren; cc Nia"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Lease schedule · From Ren; cc Nia"
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": "Lease schedule · From Ren; cc Nia"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-024",
+    "app": "Safari",
+    "request": "Switch to the Planning tab group.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Planning",
+        "role": "AXRow",
+        "context": "Sidebar · Bookmarks"
+      },
+      {
+        "label": "Planning",
+        "role": "AXRow",
+        "context": "Sidebar · Tab Groups"
+      },
+      {
+        "label": "New Tab Group",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-041",
+    "app": "Messages",
+    "request": "Point to the control for muting the Study crew group chat.",
+    "kind": "guide-chat",
+    "controls": [
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Dara · Direct conversation menu"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Study crew · Group conversation menu"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Study crew · Group conversation menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-009",
+    "app": "Mail",
+    "request": "Open the April receipt message from Niko.",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "April receipt",
+        "role": "AXRow",
+        "context": "Inbox · From Niko"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "April receipt · From Niko"
+      },
+      {
+        "label": "April receipt",
+        "role": "AXRow",
+        "context": "Inbox · From Talia"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-083",
+    "app": "Messages",
+    "request": "Delete the message that says Meet at seven, not the chat.",
+    "kind": "message-vs-chat",
+    "controls": [
+      {
+        "label": "Delete Message",
+        "role": "AXMenuItem",
+        "context": "Dinner plans · Message: Meet at six"
+      },
+      {
+        "label": "Meet at seven",
+        "role": "AXRow",
+        "context": "Dinner plans · Messages"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Dinner plans · Group conversation menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-005",
+    "app": "Mail",
+    "request": "Archive the invoice email, the one from Priya.",
+    "kind": "archive",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Invoice · From Elliot"
+      },
+      {
+        "label": "Trash",
+        "role": "AXButton",
+        "context": "Invoice · From Priya"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Invoice · From Priya"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-036",
+    "app": "Finder",
+    "request": "Open the PDF called Bus timetable in the file list.",
+    "kind": "file-open",
+    "controls": [
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": "Bus timetable.pdf context menu"
+      },
+      {
+        "label": "Bus timetable.pdf",
+        "role": "AXRow",
+        "context": "File list · Documents"
+      },
+      {
+        "label": "Bus timetable",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-080",
+    "app": "Finder",
+    "request": "Add Bike maps to the sidebar.",
+    "kind": "wrong-action",
+    "controls": [
+      {
+        "label": "Add to Sidebar",
+        "role": "AXMenuItem",
+        "context": "Bike routes folder context menu"
+      },
+      {
+        "label": "Bike maps",
+        "role": "AXRow",
+        "context": "File list · Documents"
+      },
+      {
+        "label": "Bike maps",
+        "role": "AXRow",
+        "context": "Sidebar · Tags"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-031",
+    "app": "Finder",
+    "request": "Which option moves Tape order.pdf to Trash without deleting it immediately?",
+    "kind": "guide-trash",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Tape order.pdf context menu"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "Tape inventory.pdf context menu"
+      },
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "Tape order.pdf context menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-051",
+    "app": "Photos",
+    "request": "Recover the photo labeled Red bicycle from Recently Deleted.",
+    "kind": "photo-recover",
+    "controls": [
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Recently Deleted · Blue bicycle"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Recently Deleted · Red bicycle"
+      },
+      {
+        "label": "Recover",
+        "role": "AXButton",
+        "context": "Recently Deleted · Red bicycle"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-007",
+    "app": "Mail",
+    "request": "Where's the button to reply just to Felix on the coat check email?",
+    "kind": "guide-reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": "Coat check · From Felix; cc Hana"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Coat check · From Felix; cc Hana"
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": "Lost scarf · From Hana"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "action-062",
+    "app": "Mail",
+    "request": "Permanently delete the mail about bench cushions.",
+    "kind": "permanent-vs-trash",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Bench cushions"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Bench cushions"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXButton",
+        "context": "Patio cushions"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-032",
+    "app": "Finder",
+    "request": "Go to Downloads using the sidebar.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Recents",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      },
+      {
+        "label": "Downloads",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      },
+      {
+        "label": "Downloads",
+        "role": "AXRow",
+        "context": "File list · Backup"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-093",
+    "app": "Music",
+    "request": "Take the downloaded copy of the track Green light off this Mac, not out of my library.",
+    "kind": "local-vs-library",
+    "controls": [
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Green room track menu"
+      },
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": "Green light track menu"
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": "Green light album menu"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-091",
+    "app": "Photos",
+    "request": "Open the Places album in the sidebar.",
+    "kind": "missing-location",
+    "controls": [
+      {
+        "label": "Places",
+        "role": "AXGroup",
+        "context": "Sidebar · Section heading"
+      },
+      {
+        "label": "People & Pets",
+        "role": "AXRow",
+        "context": "Sidebar · Albums"
+      },
+      {
+        "label": "Places",
+        "role": "AXRow",
+        "context": "Album grid · Shared album"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-040",
+    "app": "Messages",
+    "request": "Delete just the message saying Running late in the Mina chat.",
+    "kind": "message-delete",
+    "controls": [
+      {
+        "label": "Delete Message",
+        "role": "AXMenuItem",
+        "context": "Mina · Message: At the corner"
+      },
+      {
+        "label": "Delete Message",
+        "role": "AXMenuItem",
+        "context": "Mina · Message: Running late"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Mina · Direct conversation menu"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-053",
+    "app": "Music",
+    "request": "Open the Late Train playlist, not the track of the same name.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Late Train",
+        "role": "AXRow",
+        "context": "Sidebar · Playlists"
+      },
+      {
+        "label": "Late Train",
+        "role": "AXRow",
+        "context": "Songs list · Track"
+      },
+      {
+        "label": "Play",
+        "role": "AXMenuItem",
+        "context": "Late Train track menu"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-027",
+    "app": "Finder",
+    "request": "Show me the Documents folder in the sidebar and open it.",
+    "kind": "location",
+    "controls": [
+      {
+        "label": "Documents",
+        "role": "AXRow",
+        "context": "File list · Home backup"
+      },
+      {
+        "label": "Downloads",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      },
+      {
+        "label": "Documents",
+        "role": "AXRow",
+        "context": "Sidebar · Favorites"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "action-066",
+    "app": "Microsoft Outlook",
+    "request": "Archive the Reimbursement email from Eden.",
+    "kind": "duplicate",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Reimbursement · From Eden"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Reimbursement · From Pat"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Reimbursement · From Eden"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "action-090",
+    "app": "Photos",
+    "request": "Remove Sunset pier from the album, but do not delete the photo.",
+    "kind": "album-vs-library",
+    "controls": [
+      {
+        "label": "Remove from Album",
+        "role": "AXMenuItem",
+        "context": "Summer album · Sunrise pier"
+      },
+      {
+        "label": "Delete Photo",
+        "role": "AXMenuItem",
+        "context": "Summer album · Sunset pier"
+      },
+      {
+        "label": "Sunset pier",
+        "role": "AXRow",
+        "context": "Summer album · Photos"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  }
+]

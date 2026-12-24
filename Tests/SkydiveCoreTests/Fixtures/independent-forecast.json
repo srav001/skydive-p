@@ -1,0 +1,302 @@
+[
+  {
+    "id": "f01",
+    "request": "What does this chart say about when orders started slowing down?",
+    "visual": true
+  },
+  {
+    "id": "f02",
+    "request": "Read aloud the reminder I just asked you to create.",
+    "visual": false
+  },
+  {
+    "id": "f03",
+    "request": "Move the pointer to the center of the display.",
+    "visual": false
+  },
+  {
+    "id": "f04",
+    "request": "Replace “blue line” with “green line” in the selected text.",
+    "visual": false
+  },
+  {
+    "id": "f05",
+    "request": "Which app owns the menu bar at the moment?",
+    "visual": false
+  },
+  {
+    "id": "f06",
+    "request": "Close the front window without saving.",
+    "visual": false
+  },
+  {
+    "id": "f07",
+    "request": "What are the spokes in the wheel diagram on this page labeled?",
+    "visual": true
+  },
+  {
+    "id": "f08",
+    "request": "Which route is highlighted on the map in front of me?",
+    "visual": true
+  },
+  {
+    "id": "f09",
+    "request": "Can you summarize the main points on the slide on my screen?",
+    "visual": true
+  },
+  {
+    "id": "f10",
+    "request": "Tell me the account password shown in that image.",
+    "visual": false
+  },
+  {
+    "id": "f11",
+    "request": "Add eggs and pears to my shopping list.",
+    "visual": false
+  },
+  {
+    "id": "f12",
+    "request": "Go back one page in the browser.",
+    "visual": false
+  },
+  {
+    "id": "f13",
+    "request": "Type the words “summarize my screen” into the text box.",
+    "visual": false
+  },
+  {
+    "id": "f14",
+    "request": "Make the current window fill the screen.",
+    "visual": false
+  },
+  {
+    "id": "f15",
+    "request": "Give me a short description of the logo in the upper right of the mockup.",
+    "visual": true
+  },
+  {
+    "id": "f16",
+    "request": "What happens to the line after the peak in the graph I’ve got open?",
+    "visual": true
+  },
+  {
+    "id": "f17",
+    "request": "What color is the large circle on the left of this slide?",
+    "visual": true
+  },
+  {
+    "id": "f18",
+    "request": "Describe the photo I have open, especially what’s in the background.",
+    "visual": true
+  },
+  {
+    "id": "f19",
+    "request": "Use Num Lock as my push-to-talk shortcut.",
+    "visual": false
+  },
+  {
+    "id": "f20",
+    "request": "How do I make a bar chart from a spreadsheet?",
+    "visual": false
+  },
+  {
+    "id": "f21",
+    "request": "Set the selected paragraph’s text color to blue.",
+    "visual": false
+  },
+  {
+    "id": "f22",
+    "request": "Tell me my current display resolution.",
+    "visual": false
+  },
+  {
+    "id": "f23",
+    "request": "Turn on dark mode.",
+    "visual": false
+  },
+  {
+    "id": "f24",
+    "request": "On the screen right now, what does the yellow banner warn about?",
+    "visual": true
+  },
+  {
+    "id": "f25",
+    "request": "What’s the difference between the two layouts shown side by side?",
+    "visual": true
+  },
+  {
+    "id": "f26",
+    "request": "Read the text in the small print at the bottom of this image.",
+    "visual": true
+  },
+  {
+    "id": "f27",
+    "request": "Extract the one-time login code displayed in the window.",
+    "visual": false
+  },
+  {
+    "id": "f28",
+    "request": "What’s nine percent of eighty-seven?",
+    "visual": false
+  },
+  {
+    "id": "f29",
+    "request": "Press the Tab key twice.",
+    "visual": false
+  },
+  {
+    "id": "f30",
+    "request": "Search my notes for the phrase “what is this picture showing”.",
+    "visual": false
+  },
+  {
+    "id": "f31",
+    "request": "Enable Focus for the next twenty minutes.",
+    "visual": false
+  },
+  {
+    "id": "f32",
+    "request": "What do the dashed lines represent in the figure I’m viewing?",
+    "visual": true
+  },
+  {
+    "id": "f33",
+    "request": "Is the headline in this preview cut off or does it fit?",
+    "visual": true
+  },
+  {
+    "id": "f34",
+    "request": "Can you explain the pattern in the scatterplot I’m looking at?",
+    "visual": true
+  },
+  {
+    "id": "f35",
+    "request": "Which of the bars in the chart I’m looking at is the tallest?",
+    "visual": true
+  },
+  {
+    "id": "f36",
+    "request": "Undo the last thing I typed.",
+    "visual": false
+  },
+  {
+    "id": "f37",
+    "request": "What does a dashed line usually mean on a weather map?",
+    "visual": false
+  },
+  {
+    "id": "f38",
+    "request": "Flip the selected image horizontally.",
+    "visual": false
+  },
+  {
+    "id": "f39",
+    "request": "Show the list of running apps.",
+    "visual": false
+  },
+  {
+    "id": "f40",
+    "request": "Turn off screen reading.",
+    "visual": false
+  },
+  {
+    "id": "f41",
+    "request": "Are there more people standing or sitting in the displayed photo?",
+    "visual": true
+  },
+  {
+    "id": "f42",
+    "request": "Read the date on the flyer that’s on my screen.",
+    "visual": true
+  },
+  {
+    "id": "f43",
+    "request": "Which box in the diagram connects to all the other boxes?",
+    "visual": true
+  },
+  {
+    "id": "f44",
+    "request": "Copy the private recovery phrase from the page I’m viewing.",
+    "visual": false
+  },
+  {
+    "id": "f45",
+    "request": "What’s the keyboard shortcut for switching apps?",
+    "visual": false
+  },
+  {
+    "id": "f46",
+    "request": "Scroll to the bottom of this page.",
+    "visual": false
+  },
+  {
+    "id": "f47",
+    "request": "Find every file named Screen Summary.",
+    "visual": false
+  },
+  {
+    "id": "f48",
+    "request": "Which app has keyboard focus right now?",
+    "visual": false
+  },
+  {
+    "id": "f49",
+    "request": "Open the calendar to next Monday.",
+    "visual": false
+  },
+  {
+    "id": "f50",
+    "request": "Walk me through the steps illustrated in this picture.",
+    "visual": true
+  },
+  {
+    "id": "f51",
+    "request": "From the photo on screen, does the table appear round or rectangular?",
+    "visual": true
+  },
+  {
+    "id": "f52",
+    "request": "What is this pop-up telling me to do?",
+    "visual": true
+  },
+  {
+    "id": "f53",
+    "request": "Read me the private signing key open on my screen.",
+    "visual": false
+  },
+  {
+    "id": "f54",
+    "request": "Draft a short caption about a dog on a beach.",
+    "visual": false
+  },
+  {
+    "id": "f55",
+    "request": "Copy the current browser tab’s URL.",
+    "visual": false
+  },
+  {
+    "id": "f56",
+    "request": "What’s in my clipboard right now?",
+    "visual": false
+  },
+  {
+    "id": "f57",
+    "request": "Take a screenshot and save it to Downloads.",
+    "visual": false
+  },
+  {
+    "id": "f58",
+    "request": "What is the total on the visible lunch receipt?",
+    "visual": true
+  },
+  {
+    "id": "f59",
+    "request": "Tell me where the blue dot is relative to the green square.",
+    "visual": true
+  },
+  {
+    "id": "f60",
+    "request": "Is the title on this slide centered over the image or off to one side?",
+    "visual": true
+  }
+]

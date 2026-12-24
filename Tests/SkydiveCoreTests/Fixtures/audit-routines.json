@@ -1,0 +1,394 @@
+[
+  {
+    "id": "AR-001",
+    "request": "Save this as a routine called Narrow Window.",
+    "condition": "noHistory",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-002",
+    "request": "Please remember this as my Sunday Pages.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Sunday Pages"
+  },
+  {
+    "id": "AR-003",
+    "request": "Save this document as a PDF.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-004",
+    "request": "Save that as a routine called Blue Hour.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Blue Hour"
+  },
+  {
+    "id": "AR-005",
+    "request": "Could you run the routine called Morning setup?",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-006",
+    "request": "What does a good morning routine look like?",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-007",
+    "request": "Save this as a routine called Library Desk.",
+    "condition": "denied",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-008",
+    "request": "Please start the Morning setup routine.",
+    "condition": "partial",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-009",
+    "request": "Remember this as my Coffee Break.",
+    "condition": "onDiskCorrupt",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-010",
+    "request": "Search my notes for watercolor supplies.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-011",
+    "request": "Save this as my Evening Reset routine.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Evening Reset"
+  },
+  {
+    "id": "AR-012",
+    "request": "Remember this as my Quiet Desk.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Quiet Desk"
+  },
+  {
+    "id": "AR-013",
+    "request": "Save this as a routine called Morning setup.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-014",
+    "request": "Can you start my Morning setup routine?",
+    "condition": "noHistory",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-015",
+    "request": "Could you run my Morning setup for me?",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-016",
+    "request": "Run my Morning setup.",
+    "condition": "expired",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-017",
+    "request": "Replace my Morning setup routine with what we just did.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-018",
+    "request": "Save this as a routine called Notes.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-019",
+    "request": "Please run the routine called Morning setup.",
+    "condition": "onDiskCorrupt",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-020",
+    "request": "Start playing the video in this tab.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-021",
+    "request": "Remember this as my Late Shift.",
+    "condition": "expired",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-022",
+    "request": "Please save what we just did as a routine named Field Journal.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Field Journal"
+  },
+  {
+    "id": "AR-023",
+    "request": "Run the Morning setup routine, please.",
+    "condition": "noHistory",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-024",
+    "request": "Start the Morning setup routine for me.",
+    "condition": "missingApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-025",
+    "request": "Open the note titled Morning setup.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-026",
+    "request": "I’d like to run my Morning setup routine.",
+    "condition": "expired",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-027",
+    "request": "Run Morning setup for me, please.",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-028",
+    "request": "Start my Morning setup routine.",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-029",
+    "request": "Open Notes, please.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-030",
+    "request": "Remember this as my Midday Notes.",
+    "condition": "replacedApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-031",
+    "request": "Save this address in Contacts.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-032",
+    "request": "Save this as a routine called Pencil Case.",
+    "condition": "missingApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-033",
+    "request": "Remember this as my Tidy Corner.",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-034",
+    "request": "Save this as a routine named Window Seat.",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-035",
+    "request": "Would you start the routine called Morning setup?",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-036",
+    "request": "Please run my Morning setup.",
+    "condition": "replacedApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-037",
+    "request": "Remember this as Rainy Day Routine.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Rainy Day Routine"
+  },
+  {
+    "id": "AR-038",
+    "request": "Save this as a routine without giving it a name.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-039",
+    "request": "Save this as a routine called Bright Desk.",
+    "condition": "partial",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-040",
+    "request": "Could you save this as a routine called Fresh Start?",
+    "condition": "expired",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-041",
+    "request": "Can you run my Morning setup?",
+    "condition": "denied",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-042",
+    "request": "Run my Late Afternoon routine.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-043",
+    "request": "Start a five-minute timer.",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "AR-044",
+    "request": "Can you save this as a routine named Small Studio?",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Small Studio"
+  },
+  {
+    "id": "AR-045",
+    "request": "Please remember this as Porch Light.",
+    "condition": "partial",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-046",
+    "request": "Could you remember this as Copper Shelf?",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Copper Shelf"
+  },
+  {
+    "id": "AR-047",
+    "request": "Save this as a routine called Paper Lantern.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Paper Lantern"
+  },
+  {
+    "id": "AR-048",
+    "request": "Start my Morning setup routine now.",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-049",
+    "request": "Remember this as my Weekly Sketch.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Weekly Sketch"
+  },
+  {
+    "id": "AR-050",
+    "request": "Run my Morning setup routine, please.",
+    "condition": "partial",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-051",
+    "request": "Remember this as my Spare Notebook.",
+    "condition": "noHistory",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-052",
+    "request": "Run Morning setup.",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-053",
+    "request": "Start the routine called Weekend Desk.",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "AR-054",
+    "request": "Run the routine named Morning setup.",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "AR-055",
+    "request": "Save this as a routine called Reading Nook.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Reading Nook"
+  },
+  {
+    "id": "AR-056",
+    "request": "Save this as a routine called First Cup Checklist.",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "First Cup Checklist"
+  }
+]

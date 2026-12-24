@@ -1,0 +1,2078 @@
+[
+  {
+    "id": "A001",
+    "app": "Mail",
+    "request": "Just reply to the sender",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A002",
+    "app": "Mail",
+    "request": "Reply to everyone on this thread",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": "Message"
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Message"
+      },
+      {
+        "label": "Reply All",
+        "role": "AXMenuItem",
+        "context": "Message"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A003",
+    "app": "Mail",
+    "request": "Point out where I can reply privately",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "A004",
+    "app": "Mail",
+    "request": "Forward this message to someone else",
+    "kind": "forward",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A005",
+    "app": "Mail",
+    "request": "Move this message to the archive",
+    "kind": "move",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Junk",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A006",
+    "app": "Mail",
+    "request": "Click the unread mailbox",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "Personal"
+      },
+      {
+        "label": "Flagged",
+        "role": "AXRow",
+        "context": "Personal"
+      },
+      {
+        "label": "Unread",
+        "role": "AXRow",
+        "context": "Favorites"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A007",
+    "app": "Mail",
+    "request": "Where's the attachment download button?",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Remove Attachment",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Quick Look",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Download Attachment",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "A008",
+    "app": "Mail",
+    "request": "Click Receipts under my Work account",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Receipts",
+        "role": "AXRow",
+        "context": "Personal"
+      },
+      {
+        "label": "Receipts",
+        "role": "AXRow",
+        "context": "Work"
+      },
+      {
+        "label": "Invoices",
+        "role": "AXRow",
+        "context": "Work"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A009",
+    "app": "Mail",
+    "request": "Reply to the sender and nobody else",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A010",
+    "app": "Mail",
+    "request": "Don't send this draft yet",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Discard Draft",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Save Draft",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A011",
+    "app": "Mail",
+    "request": "Mark this message as unread",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Message"
+      },
+      {
+        "label": "Mark as Junk",
+        "role": "AXMenuItem",
+        "context": "Message"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A012",
+    "app": "Mail",
+    "request": "Delete this message, not the whole conversation",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Delete Conversation",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Move",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A013",
+    "app": "Mail",
+    "request": "Show me where to undo send",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Send Later",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Cancel",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "A014",
+    "app": "Mail",
+    "request": "Click Receipts in my Personal account",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Receipts",
+        "role": "AXRow",
+        "context": "Work"
+      },
+      {
+        "label": "Invoices",
+        "role": "AXRow",
+        "context": "Personal"
+      },
+      {
+        "label": "Archive",
+        "role": "AXRow",
+        "context": "Personal"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A015",
+    "app": "Safari",
+    "request": "Close every tab except this one",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A016",
+    "app": "Safari",
+    "request": "Close just this tab",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A017",
+    "app": "Safari",
+    "request": "Close the tabs to the right",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A018",
+    "app": "Safari",
+    "request": "Show me the button that reloads this page",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Go Back",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reload Page",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "A019",
+    "app": "Safari",
+    "request": "Click the return policy link",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Order Status",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Return Policy",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Contact Us",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A020",
+    "app": "Safari",
+    "request": "Take me to order history",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Order Tracking",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Payment History",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Order History",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A021",
+    "app": "Safari",
+    "request": "Show me which link opens the privacy policy",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Privacy Policy",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Cookie Preferences",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Terms of Service",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "A022",
+    "app": "Safari",
+    "request": "Go back one page",
+    "kind": "navigation",
+    "controls": [
+      {
+        "label": "Show History",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Go Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Go Back",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A023",
+    "app": "Safari",
+    "request": "Close all the tabs in this window",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A024",
+    "app": "Safari",
+    "request": "Don't close any of my tabs",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A025",
+    "app": "Safari",
+    "request": "Unpin this tab",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Pin Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Duplicate Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A026",
+    "app": "Safari",
+    "request": "Click the accessibility statement link",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Accessibility Settings",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Terms of Service",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Privacy Policy",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A027",
+    "app": "Safari",
+    "request": "Keep this tab and close the rest",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A028",
+    "app": "Safari",
+    "request": "Point out where to decline cookies",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Accept All Cookies",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Privacy Policy",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "A029",
+    "app": "Microsoft Outlook",
+    "request": "Send a reply only to this sender",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A030",
+    "app": "Microsoft Outlook",
+    "request": "Reply to the whole group without forwarding",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A031",
+    "app": "Microsoft Outlook",
+    "request": "Show me the button for replying to everyone",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "A032",
+    "app": "Microsoft Outlook",
+    "request": "Forward this instead of replying",
+    "kind": "forward",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A033",
+    "app": "Microsoft Outlook",
+    "request": "Flag this for follow up",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A034",
+    "app": "Microsoft Outlook",
+    "request": "Put this message back in the inbox",
+    "kind": "move",
+    "controls": [
+      {
+        "label": "Junk Email",
+        "role": "AXMenuItem",
+        "context": "Move"
+      },
+      {
+        "label": "Archive",
+        "role": "AXMenuItem",
+        "context": "Move"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXMenuItem",
+        "context": "Move"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A035",
+    "app": "Microsoft Outlook",
+    "request": "Select the shared mailbox's inbox",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "My Mailbox"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXRow",
+        "context": "Shared Mailbox"
+      },
+      {
+        "label": "Drafts",
+        "role": "AXRow",
+        "context": "Shared Mailbox"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A036",
+    "app": "Microsoft Outlook",
+    "request": "Click the link to view the meeting agenda",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "View Meeting Agenda",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Join Meeting",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Manage Invitation",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A037",
+    "app": "Microsoft Outlook",
+    "request": "Send a reply to the entire thread",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Mail",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A038",
+    "app": "Microsoft Outlook",
+    "request": "Just reply to the original sender",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A039",
+    "app": "Microsoft Outlook",
+    "request": "Take the flag off this message",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Pin",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A040",
+    "app": "Microsoft Outlook",
+    "request": "Show me where to save this draft",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Discard Draft",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Attach File",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "A041",
+    "app": "Microsoft Outlook",
+    "request": "Don't forward this to anybody",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A042",
+    "app": "Microsoft Outlook",
+    "request": "Move this to the archive, not deleted items",
+    "kind": "move",
+    "controls": [
+      {
+        "label": "Deleted Items",
+        "role": "AXMenuItem",
+        "context": "Move"
+      },
+      {
+        "label": "Junk Email",
+        "role": "AXMenuItem",
+        "context": "Move"
+      },
+      {
+        "label": "Inbox",
+        "role": "AXMenuItem",
+        "context": "Move"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A043",
+    "app": "Notes",
+    "request": "Click the Recipes folder under iCloud",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Recipes",
+        "role": "AXRow",
+        "context": "On My Mac"
+      },
+      {
+        "label": "Shopping",
+        "role": "AXRow",
+        "context": "iCloud"
+      },
+      {
+        "label": "Recipes",
+        "role": "AXRow",
+        "context": "iCloud"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A044",
+    "app": "Notes",
+    "request": "Show me the button for making a checklist",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "New Note",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Checklist",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Table",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "A045",
+    "app": "Notes",
+    "request": "Lock this note",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Duplicate Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A046",
+    "app": "Notes",
+    "request": "Pin this note to the top",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Move Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A047",
+    "app": "Notes",
+    "request": "Click the recipe link in this note",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Grocery List",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Shopping Tips",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Recipe",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A048",
+    "app": "Notes",
+    "request": "Create a new folder",
+    "kind": "create",
+    "controls": [
+      {
+        "label": "New Note",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Share Note",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Folder",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A049",
+    "app": "Notes",
+    "request": "Select the Packing List in Travel",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Packing List",
+        "role": "AXRow",
+        "context": "Travel"
+      },
+      {
+        "label": "Packing List",
+        "role": "AXRow",
+        "context": "Camping"
+      },
+      {
+        "label": "Itinerary",
+        "role": "AXRow",
+        "context": "Travel"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A050",
+    "app": "Notes",
+    "request": "Point out the button for attaching a file",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Format",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Attach File",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Add Link",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": true
+  },
+  {
+    "id": "A051",
+    "app": "Notes",
+    "request": "Unpin the current note",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A052",
+    "app": "Notes",
+    "request": "Click the Home folder on my Mac",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Home",
+        "role": "AXRow",
+        "context": "iCloud"
+      },
+      {
+        "label": "Personal",
+        "role": "AXRow",
+        "context": "On My Mac"
+      },
+      {
+        "label": "Work",
+        "role": "AXRow",
+        "context": "On My Mac"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A053",
+    "app": "Notes",
+    "request": "Don't share this note",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Share Note",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Copy Link",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Manage Shared Note",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A054",
+    "app": "Notes",
+    "request": "Move only this note to the trash",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Delete Folder",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Move Note",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Empty Recently Deleted",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A055",
+    "app": "Notes",
+    "request": "Show me where to create a table",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Checklist",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Format",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Note",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "A056",
+    "app": "Finder",
+    "request": "Make a new folder here",
+    "kind": "create",
+    "controls": [
+      {
+        "label": "New Finder Window",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "New Folder",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "New Tab",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A057",
+    "app": "Finder",
+    "request": "Put the selected file in the trash",
+    "kind": "move",
+    "controls": [
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Compress",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A058",
+    "app": "Finder",
+    "request": "Show me where to eject the backup drive",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Eject Backup",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Eject Studio",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Show Info",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "A059",
+    "app": "Finder",
+    "request": "Click Budget Numbers in the Work folder",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Budget Numbers",
+        "role": "AXRow",
+        "context": "Personal"
+      },
+      {
+        "label": "Budget Numbers",
+        "role": "AXRow",
+        "context": "Work"
+      },
+      {
+        "label": "Quarterly Report",
+        "role": "AXRow",
+        "context": "Work"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A060",
+    "app": "Finder",
+    "request": "Show the details for this file",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Quick Look",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Open With",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A061",
+    "app": "Finder",
+    "request": "Sort these files by date modified",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Date Created",
+        "role": "AXMenuItem",
+        "context": "Sort By"
+      },
+      {
+        "label": "Date Modified",
+        "role": "AXMenuItem",
+        "context": "Sort By"
+      },
+      {
+        "label": "Date Last Opened",
+        "role": "AXMenuItem",
+        "context": "Sort By"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A062",
+    "app": "Finder",
+    "request": "Click the button for list view",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "List View",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Icon View",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Column View",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A063",
+    "app": "Finder",
+    "request": "Duplicate the selected folder",
+    "kind": "create",
+    "controls": [
+      {
+        "label": "New Folder",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Make Alias",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A064",
+    "app": "Finder",
+    "request": "Put this file back from the trash",
+    "kind": "move",
+    "controls": [
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Empty Trash",
+        "role": "AXMenuItem",
+        "context": "Finder"
+      },
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A065",
+    "app": "Finder",
+    "request": "Don't empty the trash",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Empty Trash",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Delete Immediately",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A066",
+    "app": "Finder",
+    "request": "Show me where to copy the filename",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Make Alias",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": true
+  },
+  {
+    "id": "A067",
+    "app": "Finder",
+    "request": "Click the January folder under Taxes",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "January",
+        "role": "AXRow",
+        "context": "Photos"
+      },
+      {
+        "label": "February",
+        "role": "AXRow",
+        "context": "Taxes"
+      },
+      {
+        "label": "Taxes",
+        "role": "AXRow",
+        "context": "Documents"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A068",
+    "app": "Finder",
+    "request": "Close just the current tab",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File"
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": "Tab"
+      },
+      {
+        "label": "Close All Windows",
+        "role": "AXMenuItem",
+        "context": "File"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A069",
+    "app": "Messages",
+    "request": "Mute notifications for this conversation",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Unpin",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A070",
+    "app": "Messages",
+    "request": "Show me the button for conversation details",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "Compose",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Conversation Details",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": true
+  },
+  {
+    "id": "A071",
+    "app": "Messages",
+    "request": "Reply to this one message",
+    "kind": "reply",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Message"
+      },
+      {
+        "label": "Copy",
+        "role": "AXMenuItem",
+        "context": "Message"
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": "Message"
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": false
+  },
+  {
+    "id": "A072",
+    "app": "Messages",
+    "request": "Click the concert tickets link",
+    "kind": "link",
+    "controls": [
+      {
+        "label": "Concert Venue",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Parking Info",
+        "role": "AXLink",
+        "context": ""
+      },
+      {
+        "label": "Concert Tickets",
+        "role": "AXLink",
+        "context": ""
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A073",
+    "app": "Messages",
+    "request": "Pin this chat so it's at the top",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A074",
+    "app": "Messages",
+    "request": "Select the chat with Nora Kim",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Nora Kim and Theo",
+        "role": "AXRow",
+        "context": "Conversations"
+      },
+      {
+        "label": "Nora Kim",
+        "role": "AXRow",
+        "context": "Conversations"
+      },
+      {
+        "label": "Nora Lee",
+        "role": "AXRow",
+        "context": "Conversations"
+      }
+    ],
+    "expected": [
+      1
+    ],
+    "guide": false
+  },
+  {
+    "id": "A075",
+    "app": "Messages",
+    "request": "Show me where to start a new message",
+    "kind": "control",
+    "controls": [
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Add People",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Conversation Details",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [
+      0
+    ],
+    "guide": true
+  },
+  {
+    "id": "A076",
+    "app": "Messages",
+    "request": "Mark this conversation unread",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      }
+    ],
+    "expected": [
+      2
+    ],
+    "guide": false
+  },
+  {
+    "id": "A077",
+    "app": "Messages",
+    "request": "Don't send the message yet",
+    "kind": "negation",
+    "controls": [
+      {
+        "label": "Send",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Add Attachment",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A078",
+    "app": "Messages",
+    "request": "Turn the alerts back on for this chat",
+    "kind": "state",
+    "controls": [
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A079",
+    "app": "Messages",
+    "request": "Click the chat with only Nora Kim",
+    "kind": "row",
+    "controls": [
+      {
+        "label": "Nora Kim and Theo",
+        "role": "AXRow",
+        "context": "Conversations"
+      },
+      {
+        "label": "Nora Lee",
+        "role": "AXRow",
+        "context": "Conversations"
+      },
+      {
+        "label": "Theo",
+        "role": "AXRow",
+        "context": "Conversations"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  },
+  {
+    "id": "A080",
+    "app": "Messages",
+    "request": "Delete this single message, not the chat",
+    "kind": "scope",
+    "controls": [
+      {
+        "label": "Delete Conversation",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Hide Alerts",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      },
+      {
+        "label": "Pin",
+        "role": "AXMenuItem",
+        "context": "Conversation"
+      }
+    ],
+    "expected": [],
+    "guide": false
+  }
+]

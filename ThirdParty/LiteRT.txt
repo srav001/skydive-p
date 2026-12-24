@@ -1,0 +1,15 @@
+Skydive uses these separately downloaded native libraries:
+
+liblitert-lm.dylib
+  Google AI Edge LiteRT-LM, litert-lm-api-nightly 0.21.0.dev20261217
+  https://github.com/google-ai-edge/LiteRT-LM
+  https://pypi.org/project/litert-lm-api-nightly/0.21.0.dev20261217/
+
+libLiteRtDispatch_AppleCoreAI.dylib
+  Google AI Edge LiteRT, Apple Core AI dispatch 2.6.0.dev20261218
+  https://github.com/google-ai-edge/LiteRT
+  https://pypi.org/project/ai-edge-litert-sdk-apple-coreai-nightly/2.6.0.dev20261218/
+
+Apache License, Version 2.0. See Apache-2.0.txt for the full license.
+These libraries are re-signed when packaging the local app. Model weights
+are not part of the app bundle and are subject to their own terms.

@@ -1,0 +1,754 @@
+[
+  {
+    "id": "finish-c-then-o",
+    "sequence": [
+      "+C",
+      "+O",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "finish-o-then-c",
+    "sequence": [
+      "+O",
+      "+C",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "finish-c-first-down-last-up",
+    "sequence": [
+      "+C",
+      "+O",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "finish-o-first-down-last-up",
+    "sequence": [
+      "+O",
+      "+C",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "move-between-c-and-o",
+    "sequence": [
+      "+C",
+      "move",
+      "+O",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "move-between-o-and-c",
+    "sequence": [
+      "+O",
+      "move",
+      "+C",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "move-in-hold-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "move",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "move-in-hold-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "move",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "move-at-idle-and-hold",
+    "sequence": [
+      "move",
+      "+O",
+      "+C",
+      "move",
+      "move",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "id": "abort-by-key-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "key",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-key-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "key",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-click-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "click",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-click-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "click",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-scroll-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "scroll",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-scroll-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "scroll",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-shift-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "+S",
+      "-C",
+      "-O",
+      "-S"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-shift-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "+S",
+      "-S",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-left-command-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "+L",
+      "-O",
+      "-L",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-left-command-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "+L",
+      "-C",
+      "-L",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-control-c-first",
+    "sequence": [
+      "+C",
+      "+O",
+      "+R",
+      "-R",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-by-control-o-first",
+    "sequence": [
+      "+O",
+      "+C",
+      "+R",
+      "-O",
+      "-C",
+      "-R"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-after-several-moves",
+    "sequence": [
+      "+O",
+      "+C",
+      "move",
+      "move",
+      "scroll",
+      "move",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-stays-blocked-with-c-held",
+    "sequence": [
+      "+C",
+      "+O",
+      "key",
+      "-O",
+      "+O",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-stays-blocked-with-o-held",
+    "sequence": [
+      "+O",
+      "+C",
+      "click",
+      "-C",
+      "+C",
+      "-O",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-third-up-stays-blocked",
+    "sequence": [
+      "+C",
+      "+O",
+      "+S",
+      "-O",
+      "-S",
+      "+O",
+      "-C",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "abort-only-once-with-mixed-input",
+    "sequence": [
+      "+O",
+      "+C",
+      "click",
+      "key",
+      "scroll",
+      "+R",
+      "-C",
+      "-R",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "abort"
+    ]
+  },
+  {
+    "id": "takeover-key-one-modifier-left",
+    "sequence": [
+      "+C",
+      "+O",
+      "-C",
+      "key",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-key-both-released",
+    "sequence": [
+      "+O",
+      "+C",
+      "-O",
+      "-C",
+      "key"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-click-one-modifier-left",
+    "sequence": [
+      "+O",
+      "+C",
+      "-C",
+      "click",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-click-both-released",
+    "sequence": [
+      "+C",
+      "+O",
+      "-O",
+      "-C",
+      "click"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-scroll-one-modifier-left",
+    "sequence": [
+      "+C",
+      "+O",
+      "-O",
+      "scroll",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-scroll-both-released",
+    "sequence": [
+      "+O",
+      "+C",
+      "-C",
+      "-O",
+      "scroll"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-once-with-mixed-input",
+    "sequence": [
+      "+C",
+      "+O",
+      "-C",
+      "click",
+      "-O",
+      "key",
+      "scroll"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-key-o-first-c-held",
+    "sequence": [
+      "+O",
+      "+C",
+      "-O",
+      "key",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-click-c-first-c-held",
+    "sequence": [
+      "+C",
+      "+O",
+      "-O",
+      "click",
+      "-C"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "takeover-scroll-o-first-o-held",
+    "sequence": [
+      "+O",
+      "+C",
+      "-C",
+      "scroll",
+      "-O"
+    ],
+    "expected": [
+      "start",
+      "finish",
+      "takeover"
+    ]
+  },
+  {
+    "id": "c-only",
+    "sequence": [
+      "+C",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-only",
+    "sequence": [
+      "+O",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "c-only-move",
+    "sequence": [
+      "+C",
+      "move",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-only-move",
+    "sequence": [
+      "+O",
+      "move",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "c-key-chord",
+    "sequence": [
+      "+C",
+      "key",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-click-chord",
+    "sequence": [
+      "+O",
+      "click",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "c-scroll-chord",
+    "sequence": [
+      "+C",
+      "scroll",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-key-chord",
+    "sequence": [
+      "+O",
+      "key",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "c-click-chord",
+    "sequence": [
+      "+C",
+      "click",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-scroll-chord",
+    "sequence": [
+      "+O",
+      "scroll",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "idle-nonmodifiers",
+    "sequence": [
+      "move",
+      "click",
+      "scroll",
+      "key"
+    ],
+    "expected": []
+  },
+  {
+    "id": "c-then-o-not-simultaneous",
+    "sequence": [
+      "+C",
+      "-C",
+      "+O",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "o-then-c-not-simultaneous",
+    "sequence": [
+      "+O",
+      "-O",
+      "+C",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "non-target-modifiers",
+    "sequence": [
+      "+S",
+      "+L",
+      "+R",
+      "-S",
+      "-R",
+      "-L"
+    ],
+    "expected": []
+  },
+  {
+    "id": "shift-before-pair",
+    "sequence": [
+      "+S",
+      "+C",
+      "+O",
+      "-C",
+      "-O",
+      "-S"
+    ],
+    "expected": []
+  },
+  {
+    "id": "shift-joins-before-second-trigger",
+    "sequence": [
+      "+O",
+      "+S",
+      "+C",
+      "-S",
+      "-O",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "left-command-before-pair",
+    "sequence": [
+      "+L",
+      "+O",
+      "+C",
+      "-L",
+      "-C",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "left-command-joins-before-second-trigger",
+    "sequence": [
+      "+C",
+      "+L",
+      "+O",
+      "-C",
+      "-L",
+      "-O"
+    ],
+    "expected": []
+  },
+  {
+    "id": "control-before-pair",
+    "sequence": [
+      "+R",
+      "+C",
+      "+O",
+      "-O",
+      "-R",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "control-joins-before-second-trigger",
+    "sequence": [
+      "+O",
+      "+R",
+      "+C",
+      "-R",
+      "-C",
+      "+C",
+      "-O",
+      "-C"
+    ],
+    "expected": []
+  },
+  {
+    "id": "invalid-pair-stays-blocked-with-c-held",
+    "sequence": [
+      "+C",
+      "+S",
+      "+O",
+      "-S",
+      "-O",
+      "+O",
+      "-C",
+      "-O"
+    ],
+    "expected": []
+  }
+]

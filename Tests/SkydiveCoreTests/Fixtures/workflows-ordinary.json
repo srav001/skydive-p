@@ -1,0 +1,369 @@
+[
+  {
+    "id": "P001",
+    "active": "Finder",
+    "request": "Open Calendar.",
+    "expected": [
+      "launch:Calendar"
+    ]
+  },
+  {
+    "id": "P002",
+    "active": "Notes",
+    "request": "Start up Preview for me.",
+    "expected": [
+      "launch:Preview"
+    ]
+  },
+  {
+    "id": "P003",
+    "active": "Mail",
+    "request": "Give me a blank Pages document.",
+    "expected": [
+      "launch:Pages",
+      "new"
+    ]
+  },
+  {
+    "id": "P004",
+    "active": "TextEdit",
+    "request": "New blank document in TextEdit please.",
+    "expected": [
+      "new"
+    ]
+  },
+  {
+    "id": "P005",
+    "active": "Calendar",
+    "request": "Make a new empty note in Notes.",
+    "expected": [
+      "launch:Notes",
+      "new"
+    ]
+  },
+  {
+    "id": "P006",
+    "active": "Preview",
+    "request": "Create a note in Notes that says: Call Nina on Tuesday.",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:Call Nina on Tuesday."
+    ]
+  },
+  {
+    "id": "P007",
+    "active": "Notes",
+    "request": "Start a new note and put in the text \"Order extra folders\".",
+    "expected": [
+      "new",
+      "type:Order extra folders"
+    ]
+  },
+  {
+    "id": "P008",
+    "active": "Finder",
+    "request": "Type \"Project updates due Friday\" into a fresh TextEdit document.",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:Project updates due Friday"
+    ]
+  },
+  {
+    "id": "P009",
+    "active": "Pages",
+    "request": "Open a new Pages document and write exactly \"Attendance sheet\" in it.",
+    "expected": [
+      "new",
+      "type:Attendance sheet"
+    ]
+  },
+  {
+    "id": "P010",
+    "active": "Mail",
+    "request": "Put the words \"Summer schedules\" in a new Pages document.",
+    "expected": [
+      "launch:Pages",
+      "new",
+      "type:Summer schedules"
+    ]
+  },
+  {
+    "id": "P011",
+    "active": "Pages",
+    "request": "Copy my selected text into a new note in Notes.",
+    "expected": [
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "P012",
+    "active": "Notes",
+    "request": "Put everything from this note into a new TextEdit document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "P013",
+    "active": "TextEdit",
+    "request": "Take the highlighted text and paste a copy into a blank Pages document.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "P014",
+    "active": "Pages",
+    "request": "Copy the entire document's text to a new TextEdit document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "P015",
+    "active": "Notes",
+    "request": "Paste a copy of the current selection in a new Pages document.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "P016",
+    "active": "Notes",
+    "request": "Find the word \"inventory\" in this note.",
+    "expected": [
+      "find",
+      "type:inventory"
+    ]
+  },
+  {
+    "id": "P017",
+    "active": "Pages",
+    "request": "Look for \"delivery date\" in the current document.",
+    "expected": [
+      "find",
+      "type:delivery date"
+    ]
+  },
+  {
+    "id": "P018",
+    "active": "Ardia",
+    "request": "Find \"registration\" on this page.",
+    "expected": [
+      "find",
+      "type:registration"
+    ]
+  },
+  {
+    "id": "P019",
+    "active": "Safari",
+    "request": "Open Find on this page and look for \"monthly rate\".",
+    "expected": [
+      "find",
+      "type:monthly rate"
+    ]
+  },
+  {
+    "id": "P020",
+    "active": "TextEdit",
+    "request": "Search this document for the term \"invoice\".",
+    "expected": [
+      "find",
+      "type:invoice"
+    ]
+  },
+  {
+    "id": "P021",
+    "active": "Mail",
+    "request": "Search for standing desk mats in a new Safari tab.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:standing desk mats",
+      "enter"
+    ]
+  },
+  {
+    "id": "P022",
+    "active": "Ardia",
+    "request": "Open a new tab in Ardia and search for lunch menus downtown.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:lunch menus downtown",
+      "enter"
+    ]
+  },
+  {
+    "id": "P023",
+    "active": "Calendar",
+    "request": "In a fresh Ardia tab, search the web for public holiday dates.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:public holiday dates",
+      "enter"
+    ]
+  },
+  {
+    "id": "P024",
+    "active": "Safari",
+    "request": "New Safari tab with a search for printer recycling.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:printer recycling",
+      "enter"
+    ]
+  },
+  {
+    "id": "P025",
+    "active": "TextEdit",
+    "request": "Use a new Safari tab to search for office chair dimensions.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:office chair dimensions",
+      "enter"
+    ]
+  },
+  {
+    "id": "P026",
+    "active": "Notes",
+    "request": "Select everything and copy it.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "P027",
+    "active": "TextEdit",
+    "request": "Undo the last change, then redo it.",
+    "expected": [
+      "undo",
+      "redo"
+    ]
+  },
+  {
+    "id": "P028",
+    "active": "Pages",
+    "request": "Redo the change and then undo it.",
+    "expected": [
+      "redo",
+      "undo"
+    ]
+  },
+  {
+    "id": "P029",
+    "active": "Notes",
+    "request": "Select all the text, then paste from the clipboard.",
+    "expected": [
+      "selectAll",
+      "paste"
+    ]
+  },
+  {
+    "id": "P030",
+    "active": "Pages",
+    "request": "Copy the highlighted text and paste it back in.",
+    "expected": [
+      "copy",
+      "paste"
+    ]
+  },
+  {
+    "id": "P031",
+    "active": "TextEdit",
+    "request": "Summarize this document in three sentences.",
+    "expected": []
+  },
+  {
+    "id": "P032",
+    "active": "Mail",
+    "request": "Write an email asking for a revised quote.",
+    "expected": []
+  },
+  {
+    "id": "P033",
+    "active": "Notes",
+    "request": "Draft an agenda based on last week's meeting notes.",
+    "expected": []
+  },
+  {
+    "id": "P034",
+    "active": "Calendar",
+    "request": "Tell me how many meetings I had this month.",
+    "expected": []
+  },
+  {
+    "id": "P035",
+    "active": "Ardia",
+    "request": "Compare the prices from three different standing desk suppliers.",
+    "expected": []
+  },
+  {
+    "id": "P036",
+    "active": "Safari",
+    "request": "Find the most reliable reviews of office printers and summarize them.",
+    "expected": []
+  },
+  {
+    "id": "P037",
+    "active": "Notes",
+    "request": "Remind me every morning to check our stock list.",
+    "expected": []
+  },
+  {
+    "id": "P038",
+    "active": "Mail",
+    "request": "Whenever an email arrives from accounting, remind me an hour later.",
+    "expected": []
+  },
+  {
+    "id": "P039",
+    "active": "Pages",
+    "request": "If the budget in the other document is under five thousand dollars, remove this paragraph.",
+    "expected": []
+  },
+  {
+    "id": "P040",
+    "active": "TextEdit",
+    "request": "Check the meeting notes for the date and replace it here if it has changed.",
+    "expected": []
+  },
+  {
+    "id": "P041",
+    "active": "Finder",
+    "request": "Count how many of my reports mention the new vendor.",
+    "expected": []
+  },
+  {
+    "id": "P042",
+    "active": "Notes",
+    "request": "Turn this rough outline into a polished proposal.",
+    "expected": []
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {"phrase": "What is the project code?", "action": "", "answer": "INDIGO"},
+  {"phrase": "Scroll to the bottom then read the project code.", "action": "bottom", "answer": "CONDOR"},
+  {"phrase": "How much is the shipping fee?", "action": "", "answer": "$8.50"},
+  {"phrase": "Scroll to the top and tell me what the shipping fee is.", "action": "top", "answer": "$3.00"},
+  {"phrase": "How many seats are there?", "action": "", "answer": "26"},
+  {"phrase": "Go back a page and tell me the departure gate.", "action": "back", "answer": "B12"},
+  {"phrase": "What time is boarding?", "action": "", "answer": "7:40 PM"},
+  {"phrase": "Go forward a page then read the project code.", "action": "forward", "answer": "INDIGO"},
+  {"phrase": "Scroll to the bottom and check the final total there.", "action": "bottom", "answer": "$46.50"},
+  {"phrase": "Read me the price.", "action": "", "answer": "More than one label matches. Name the row or section."}
+]

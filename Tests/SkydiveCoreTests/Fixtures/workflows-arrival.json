@@ -1,0 +1,336 @@
+[
+  {
+    "id": "Z001",
+    "active": "Finder",
+    "request": "Could you bring up TextEdit and start a blank document?",
+    "expected": [
+      "launch:TextEdit",
+      "new"
+    ]
+  },
+  {
+    "id": "Z002",
+    "active": "Notes",
+    "request": "Please send a copy of this note's selected text into a fresh Pages document.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "Z003",
+    "active": "Calendar",
+    "request": "Open Safari and look up 'how to winterize a bicycle' in a fresh tab.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:how to winterize a bicycle",
+      "enter"
+    ]
+  },
+  {
+    "id": "Z004",
+    "active": "Safari",
+    "request": "Open a new tab with the same website I was on yesterday.",
+    "expected": []
+  },
+  {
+    "id": "Z005",
+    "active": "Notes",
+    "request": "Create a new note that says 'Pick up the keys before lunch'.",
+    "expected": [
+      "new",
+      "type:Pick up the keys before lunch"
+    ]
+  },
+  {
+    "id": "Z006",
+    "active": "Pages",
+    "request": "Find 'annual leave' in the document I'm editing.",
+    "expected": [
+      "find",
+      "type:annual leave"
+    ]
+  },
+  {
+    "id": "Z007",
+    "active": "Mail",
+    "request": "Bring up Notes and make me a shopping list based on the last email I received.",
+    "expected": []
+  },
+  {
+    "id": "Z008",
+    "active": "TextEdit",
+    "request": "Undo my last edit, then redo it.",
+    "expected": [
+      "undo",
+      "redo"
+    ]
+  },
+  {
+    "id": "Z009",
+    "active": "Preview",
+    "request": "Open Pages and make a new empty document.",
+    "expected": [
+      "launch:Pages",
+      "new"
+    ]
+  },
+  {
+    "id": "Z010",
+    "active": "Finder",
+    "request": "Make a second copy of the selected file if there isn't one already.",
+    "expected": []
+  },
+  {
+    "id": "Z011",
+    "active": "TextEdit",
+    "request": "Put a copy of the entire current document in a new note, please.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "Z012",
+    "active": "Ardia",
+    "request": "Search the web for 'walks near Edinburgh' in a new Ardia tab.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:walks near Edinburgh",
+      "enter"
+    ]
+  },
+  {
+    "id": "Z013",
+    "active": "Pages",
+    "request": "Create another document and add 'The spare batteries are in the blue box'.",
+    "expected": [
+      "new",
+      "type:The spare batteries are in the blue box"
+    ]
+  },
+  {
+    "id": "Z014",
+    "active": "Calendar",
+    "request": "Find all my meetings with the dentist this year and put the dates in Notes.",
+    "expected": []
+  },
+  {
+    "id": "Z015",
+    "active": "Ardia",
+    "request": "Find the words 'return policy' on this page.",
+    "expected": [
+      "find",
+      "type:return policy"
+    ]
+  },
+  {
+    "id": "Z016",
+    "active": "Safari",
+    "request": "Close this tab and then immediately reopen it.",
+    "expected": [
+      "closeTab",
+      "reopenTab"
+    ]
+  },
+  {
+    "id": "Z017",
+    "active": "Notes",
+    "request": "Switch to Ardia and open up a new tab.",
+    "expected": [
+      "launch:Ardia",
+      "newTab"
+    ]
+  },
+  {
+    "id": "Z018",
+    "active": "Notes",
+    "request": "Copy the highlighted text into the note I made last Friday.",
+    "expected": []
+  },
+  {
+    "id": "Z019",
+    "active": "Pages",
+    "request": "Take a copy of the selected passage and paste it into a brand-new TextEdit document.",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "Z020",
+    "active": "Safari",
+    "request": "Open another tab in Safari and search for 'substitutes for buttermilk'.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:substitutes for buttermilk",
+      "enter"
+    ]
+  },
+  {
+    "id": "Z021",
+    "active": "Finder",
+    "request": "Open Notes, create a new note and type 'Water the balcony plants on Sunday'.",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:Water the balcony plants on Sunday"
+    ]
+  },
+  {
+    "id": "Z022",
+    "active": "Safari",
+    "request": "Find 'shipping' only if there's a free shipping option on this page.",
+    "expected": []
+  },
+  {
+    "id": "Z023",
+    "active": "Safari",
+    "request": "Search within this page for 'opening hours'.",
+    "expected": [
+      "find",
+      "type:opening hours"
+    ]
+  },
+  {
+    "id": "Z024",
+    "active": "Notes",
+    "request": "Select everything in my current note and copy it to the clipboard.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "Z025",
+    "active": "Mail",
+    "request": "Bring Safari to the front and open a fresh tab.",
+    "expected": [
+      "launch:Safari",
+      "newTab"
+    ]
+  },
+  {
+    "id": "Z026",
+    "active": "TextEdit",
+    "request": "Find the first paragraph mentioning the budget and rewrite it to sound less formal.",
+    "expected": []
+  },
+  {
+    "id": "Z027",
+    "active": "Notes",
+    "request": "Copy this whole note into a new TextEdit document without changing the original.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "Z028",
+    "active": "Safari",
+    "request": "In Ardia, start a new tab and search for 'indoor herbs for low light'.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:indoor herbs for low light",
+      "enter"
+    ]
+  },
+  {
+    "id": "Z029",
+    "active": "Notes",
+    "request": "Open a new note and write a polite reminder to my landlord about the leak.",
+    "expected": []
+  },
+  {
+    "id": "Z030",
+    "active": "Notes",
+    "request": "In a fresh TextEdit document, type 'The parcel is waiting at reception'.",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:The parcel is waiting at reception"
+    ]
+  },
+  {
+    "id": "Z031",
+    "active": "TextEdit",
+    "request": "Find the exact phrase 'final invoice' in this document.",
+    "expected": [
+      "find",
+      "type:final invoice"
+    ]
+  },
+  {
+    "id": "Z032",
+    "active": "Ardia",
+    "request": "Go back one page and then forward again.",
+    "expected": [
+      "back",
+      "forward"
+    ]
+  },
+  {
+    "id": "Z033",
+    "active": "Pages",
+    "request": "Copy the selected text to both my project notebook and the minutes document.",
+    "expected": []
+  },
+  {
+    "id": "Z034",
+    "active": "Finder",
+    "request": "Don't open Safari until I can confirm I've finished saving my work.",
+    "expected": []
+  },
+  {
+    "id": "Z035",
+    "active": "Mail",
+    "request": "Open a new note containing every phone number mentioned in this email thread.",
+    "expected": []
+  },
+  {
+    "id": "Z036",
+    "active": "Preview",
+    "request": "Search Safari for a cheaper version of the product pictured here.",
+    "expected": []
+  },
+  {
+    "id": "Z037",
+    "active": "Pages",
+    "request": "Make a new document with the same layout as my old cover letter.",
+    "expected": []
+  },
+  {
+    "id": "Z038",
+    "active": "Ardia",
+    "request": "Close this tab if the page has finished downloading the file.",
+    "expected": []
+  },
+  {
+    "id": "Z039",
+    "active": "TextEdit",
+    "request": "Find my two most recent drafts and combine their text in a new note.",
+    "expected": []
+  },
+  {
+    "id": "Z040",
+    "active": "Calendar",
+    "request": "Make a short summary of tomorrow's appointments in TextEdit.",
+    "expected": []
+  }
+]

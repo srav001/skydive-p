@@ -1,0 +1,592 @@
+[
+  {
+    "id": "R001",
+    "request": "Can you put 'Bring two mugs' in a new TextEdit document?",
+    "active": "TextEdit",
+    "expected": [
+      "new",
+      "type:Bring two mugs"
+    ]
+  },
+  {
+    "id": "R002",
+    "request": "Make a fresh note that just says \"bus arrives at six\".",
+    "active": "Pages",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:bus arrives at six"
+    ]
+  },
+  {
+    "id": "R003",
+    "request": "Start a blank Pages document with this text: Picnic at the lake",
+    "active": "Ardia",
+    "expected": [
+      "launch:Pages",
+      "new",
+      "type:Picnic at the lake"
+    ]
+  },
+  {
+    "id": "R004",
+    "request": "In Notes, create a separate note and type \"Room 14\".",
+    "active": "Notes",
+    "expected": [
+      "new",
+      "type:Room 14"
+    ]
+  },
+  {
+    "id": "R005",
+    "request": "I need a new document in TextEdit saying \"Three bags of soil\".",
+    "active": "Safari",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:Three bags of soil"
+    ]
+  },
+  {
+    "id": "R006",
+    "request": "Put the following in a new Pages document: Friday lunch",
+    "active": "Pages",
+    "expected": [
+      "new",
+      "type:Friday lunch"
+    ]
+  },
+  {
+    "id": "R007",
+    "request": "Move a copy of the full text of this document into a fresh TextEdit file.",
+    "active": "TextEdit",
+    "expected": [
+      "selectAll",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R008",
+    "request": "Make a new note with every word from the open Pages document.",
+    "active": "Pages",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R009",
+    "request": "Could you copy the entire note to a new note?",
+    "active": "Notes",
+    "expected": [
+      "selectAll",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R010",
+    "request": "In a new Pages document, paste a copy of all the text from this document.",
+    "active": "TextEdit",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R011",
+    "request": "Take all the text from the current TextEdit document and put a copy in a new document in TextEdit.",
+    "active": "Safari",
+    "expected": [
+      "launch:TextEdit",
+      "selectAll",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R012",
+    "request": "Copy the complete contents of this Pages document into a new TextEdit document.",
+    "active": "Pages",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R013",
+    "request": "Can you put the text I've highlighted here in a new note?",
+    "active": "Notes",
+    "expected": [
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R014",
+    "request": "Copy just the selected passage into a fresh Pages document.",
+    "active": "Pages",
+    "expected": [
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R015",
+    "request": "I want the selected text from this TextEdit document in a new note.",
+    "active": "TextEdit",
+    "expected": [
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R016",
+    "request": "Please take what's currently selected here and paste a copy into a new TextEdit document.",
+    "active": "Pages",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R017",
+    "request": "Start a new document in Pages containing only the text I've selected in Notes.",
+    "active": "Notes",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R018",
+    "request": "Make a fresh TextEdit document with just my current selection from the open TextEdit document.",
+    "active": "Finder",
+    "expected": [
+      "launch:TextEdit",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "R019",
+    "request": "Look up ceramic plant pots in a new tab.",
+    "active": "Ardia",
+    "expected": [
+      "newTab",
+      "address",
+      "type:ceramic plant pots",
+      "enter"
+    ]
+  },
+  {
+    "id": "R020",
+    "request": "Search the web for \"easy lentil soup\" in a separate new tab.",
+    "active": "Notes",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:easy lentil soup",
+      "enter"
+    ]
+  },
+  {
+    "id": "R021",
+    "request": "In Safari, open a new tab and search for beginner watercolor supplies.",
+    "active": "Pages",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:beginner watercolor supplies",
+      "enter"
+    ]
+  },
+  {
+    "id": "R022",
+    "request": "Could you search for \"bike storage ideas\" in a fresh Chrome tab?",
+    "active": "Safari",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:bike storage ideas",
+      "enter"
+    ]
+  },
+  {
+    "id": "R023",
+    "request": "Open another tab in Safari and look up backyard bird feeders.",
+    "active": "Safari",
+    "expected": [
+      "newTab",
+      "address",
+      "type:backyard bird feeders",
+      "enter"
+    ]
+  },
+  {
+    "id": "R024",
+    "request": "I need a new browser tab to search for \"cotton dish towels\".",
+    "active": "Finder",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:cotton dish towels",
+      "enter"
+    ]
+  },
+  {
+    "id": "R025",
+    "request": "Open https://example.org/garden in a new tab please.",
+    "active": "Ardia",
+    "expected": [
+      "newTab",
+      "address",
+      "type:https://example.org/garden",
+      "enter"
+    ]
+  },
+  {
+    "id": "R026",
+    "request": "In a fresh Safari tab, go to https://www.nps.gov/",
+    "active": "Notes",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:https://www.nps.gov/",
+      "enter"
+    ]
+  },
+  {
+    "id": "R027",
+    "request": "Can you pull up https://example.com/maps in a new Chrome tab?",
+    "active": "Safari",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://example.com/maps",
+      "enter"
+    ]
+  },
+  {
+    "id": "R028",
+    "request": "Make a new browser tab for https://www.wikipedia.org/",
+    "active": "Finder",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://www.wikipedia.org/",
+      "enter"
+    ]
+  },
+  {
+    "id": "R029",
+    "request": "I'd like https://example.net/menu in another new Safari tab.",
+    "active": "Safari",
+    "expected": [
+      "newTab",
+      "address",
+      "type:https://example.net/menu",
+      "enter"
+    ]
+  },
+  {
+    "id": "R030",
+    "request": "Go to https://www.openstreetmap.org/ in a new tab in Ardia.",
+    "active": "TextEdit",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://www.openstreetmap.org/",
+      "enter"
+    ]
+  },
+  {
+    "id": "R031",
+    "request": "Find \"check in\" on this page.",
+    "active": "Ardia",
+    "expected": [
+      "find",
+      "type:check in"
+    ]
+  },
+  {
+    "id": "R032",
+    "request": "Where does it say \"spare key\" in the open note?",
+    "active": "Notes",
+    "expected": [
+      "find",
+      "type:spare key"
+    ]
+  },
+  {
+    "id": "R033",
+    "request": "Could you find \"north entrance\" in this document?",
+    "active": "Pages",
+    "expected": [
+      "find",
+      "type:north entrance"
+    ]
+  },
+  {
+    "id": "R034",
+    "request": "Find the phrase \"first draft\" in the document that is open in TextEdit.",
+    "active": "Finder",
+    "expected": [
+      "launch:TextEdit",
+      "find",
+      "type:first draft"
+    ]
+  },
+  {
+    "id": "R035",
+    "request": "Look for \"opening hours\" on the current page in Safari.",
+    "active": "Safari",
+    "expected": [
+      "find",
+      "type:opening hours"
+    ]
+  },
+  {
+    "id": "R036",
+    "request": "Find \"green folder\" in the note I have open in Notes.",
+    "active": "Pages",
+    "expected": [
+      "launch:Notes",
+      "find",
+      "type:green folder"
+    ]
+  },
+  {
+    "id": "R037",
+    "request": "Select everything in this document and copy it.",
+    "active": "TextEdit",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R038",
+    "request": "I'd like the complete text of this note copied to my clipboard.",
+    "active": "Notes",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R039",
+    "request": "Copy all the text in the open Pages document, please.",
+    "active": "Pages",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R040",
+    "request": "Switch to TextEdit and put all of the current document's text on the clipboard.",
+    "active": "Safari",
+    "expected": [
+      "launch:TextEdit",
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R041",
+    "request": "Grab all the text in the current Pages document and copy it.",
+    "active": "Notes",
+    "expected": [
+      "launch:Pages",
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R042",
+    "request": "Please select the entire note and then copy the selection.",
+    "active": "Notes",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "R043",
+    "request": "Make a duplicate of the selected file in Finder.",
+    "active": "Finder",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R044",
+    "request": "Please duplicate the file that's highlighted here.",
+    "active": "Finder",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R045",
+    "request": "I need a second copy of the one file I've selected in Finder.",
+    "active": "Notes",
+    "expected": [
+      "launch:Finder",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R046",
+    "request": "Can you switch to Finder and duplicate the selected file?",
+    "active": "TextEdit",
+    "expected": [
+      "launch:Finder",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R047",
+    "request": "Give me an extra copy of this selected file in the same folder.",
+    "active": "Finder",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R048",
+    "request": "Create a duplicate of the one highlighted Finder file.",
+    "active": "Ardia",
+    "expected": [
+      "launch:Finder",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "R049",
+    "request": "Append 'See you later' to the end of this note.",
+    "active": "Notes",
+    "expected": []
+  },
+  {
+    "id": "R050",
+    "request": "Create a new note with a short poem about dogs.",
+    "active": "Notes",
+    "expected": []
+  },
+  {
+    "id": "R051",
+    "request": "Put the full text of this document at the end of my existing open note.",
+    "active": "Pages",
+    "expected": []
+  },
+  {
+    "id": "R052",
+    "request": "Copy the current note including all its pictures into a new note.",
+    "active": "Notes",
+    "expected": []
+  },
+  {
+    "id": "R053",
+    "request": "Put the highlighted passage into the middle of my existing TextEdit document.",
+    "active": "Pages",
+    "expected": []
+  },
+  {
+    "id": "R054",
+    "request": "Translate my selected passage into Italian and put that translation in a new note.",
+    "active": "Pages",
+    "expected": []
+  },
+  {
+    "id": "R055",
+    "request": "Search for that blue jacket I showed you last week in a new tab.",
+    "active": "Ardia",
+    "expected": []
+  },
+  {
+    "id": "R056",
+    "request": "Search my browser history for garden centers.",
+    "active": "Safari",
+    "expected": []
+  },
+  {
+    "id": "R057",
+    "request": "Open the URL from my clipboard in a new Safari tab.",
+    "active": "TextEdit",
+    "expected": []
+  },
+  {
+    "id": "R058",
+    "request": "Bookmark the page that's open right now.",
+    "active": "Ardia",
+    "expected": []
+  },
+  {
+    "id": "R059",
+    "request": "Replace every instance of 'Tuesday' with 'Wednesday' in this note.",
+    "active": "Notes",
+    "expected": []
+  },
+  {
+    "id": "R060",
+    "request": "Find the next spelling mistake in this document.",
+    "active": "Pages",
+    "expected": []
+  },
+  {
+    "id": "R061",
+    "request": "Copy only the first sentence of this document.",
+    "active": "TextEdit",
+    "expected": []
+  },
+  {
+    "id": "R062",
+    "request": "Select every other paragraph in the current document and copy those.",
+    "active": "Pages",
+    "expected": []
+  },
+  {
+    "id": "R063",
+    "request": "Rename the highlighted Finder file to summer photo.",
+    "active": "Finder",
+    "expected": []
+  },
+  {
+    "id": "R064",
+    "request": "Compress the single file I have selected in Finder into a zip archive.",
+    "active": "Finder",
+    "expected": []
+  }
+]

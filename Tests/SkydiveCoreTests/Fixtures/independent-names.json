@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "n01",
+    "origin": "speech",
+    "request": "Could you open Near Pad, please?",
+    "apps": [
+      "Notes",
+      "Clock",
+      "Nera Pad"
+    ],
+    "controls": [
+      "Add Note",
+      "Search"
+    ],
+    "aliases": [
+      {
+        "spoken": "Near Pad",
+        "app": "Nera Pad"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Nera Pad"
+  },
+  {
+    "id": "n02",
+    "origin": "liveMic",
+    "request": "Please open Solar Pen.",
+    "apps": [
+      "Music",
+      "Books",
+      "Solara Pen"
+    ],
+    "controls": [
+      "Add",
+      "Read"
+    ],
+    "aliases": [
+      {
+        "spoken": "Solar Pen",
+        "app": "Solara Pen"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Solara Pen"
+  },
+  {
+    "id": "n03",
+    "origin": "speech",
+    "request": "Scroll down to the Oak Canvas heading.",
+    "apps": [
+      "Pages",
+      "Books",
+      "Oak Canvass"
+    ],
+    "controls": [
+      "Contents",
+      "Find"
+    ],
+    "aliases": [
+      {
+        "spoken": "Oak Canvas",
+        "app": "Oak Canvass"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n04",
+    "origin": "liveMic",
+    "request": "Please switch to Quiet Lane.",
+    "apps": [
+      "Messages",
+      "Mail",
+      "Quiet Lanes"
+    ],
+    "controls": [
+      "Mute",
+      "Search"
+    ],
+    "aliases": [
+      {
+        "spoken": "Quiet Lane",
+        "app": "Quiet Lanes"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Quiet Lanes"
+  },
+  {
+    "id": "n05",
+    "origin": "typed",
+    "request": "Launch Task Bloom.",
+    "apps": [
+      "Calendar",
+      "Notes",
+      "Task Loom"
+    ],
+    "controls": [
+      "New Event",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Task Bloom",
+        "app": "Task Loom"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n06",
+    "origin": "liveMic",
+    "request": "Please bring up Lucky Vale.",
+    "apps": [
+      "Books",
+      "Weather"
+    ],
+    "controls": [
+      "Refresh",
+      "Read"
+    ],
+    "aliases": [
+      {
+        "spoken": "Lucky Vale",
+        "app": "Lucky Veil"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n07",
+    "origin": "speech",
+    "request": "Open up Tide Cast for me.",
+    "apps": [
+      "Music",
+      "Podcasts",
+      "Tidal Cast"
+    ],
+    "controls": [
+      "Queue",
+      "Play"
+    ],
+    "aliases": [
+      {
+        "spoken": "Tide Cast",
+        "app": "Tidal Cast"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Tidal Cast"
+  },
+  {
+    "id": "n08",
+    "origin": "typed",
+    "request": "Bring up Harbor Jet.",
+    "apps": [
+      "Mail",
+      "Messages",
+      "Harbour Jet"
+    ],
+    "controls": [
+      "Send",
+      "Forward"
+    ],
+    "aliases": [
+      {
+        "spoken": "Harbor Jet",
+        "app": "Harbour Jet"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n09",
+    "origin": "speech",
+    "request": "I’d like you to open Silver Desk.",
+    "apps": [
+      "Notes",
+      "Calculator",
+      "Silver Deck",
+      "Silver Desk"
+    ],
+    "controls": [
+      "New",
+      "Minimize"
+    ],
+    "aliases": [
+      {
+        "spoken": "Silver Desk",
+        "app": "Silver Deck"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n10",
+    "origin": "liveMic",
+    "request": "Hey, open Cedar List.",
+    "apps": [
+      "Photos",
+      "Settings",
+      "Cedar Lift"
+    ],
+    "controls": [
+      "Library",
+      "Albums"
+    ],
+    "aliases": [
+      {
+        "spoken": "Cedar List",
+        "app": "Cedar Lift"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Cedar Lift"
+  },
+  {
+    "id": "n11",
+    "origin": "speech",
+    "request": "Make a reminder that says \"open Palm Stack\".",
+    "apps": [
+      "Reminders",
+      "Notes",
+      "Palma Stack"
+    ],
+    "controls": [
+      "Add Reminder",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Palm Stack",
+        "app": "Palma Stack"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n12",
+    "origin": "liveMic",
+    "request": "Bring up Pine Chart.",
+    "apps": [
+      "Numbers",
+      "Stocks",
+      "Pine Charts",
+      "Pine Chart"
+    ],
+    "controls": [
+      "Edit",
+      "Zoom"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pine Chart",
+        "app": "Pine Charts"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n13",
+    "origin": "speech",
+    "request": "Get River Map open for me.",
+    "apps": [
+      "Finder",
+      "Weather",
+      "River Maps"
+    ],
+    "controls": [
+      "Locate",
+      "Layers"
+    ],
+    "aliases": [
+      {
+        "spoken": "River Map",
+        "app": "River Maps"
+      }
+    ],
+    "expected": "suggest",
+    "target": "River Maps"
+  },
+  {
+    "id": "n14",
+    "origin": "liveMic",
+    "request": "Keep Reed Bench closed, please.",
+    "apps": [
+      "Pages",
+      "Files",
+      "Read Bench"
+    ],
+    "controls": [
+      "Close",
+      "New"
+    ],
+    "aliases": [
+      {
+        "spoken": "Reed Bench",
+        "app": "Read Bench"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n15",
+    "origin": "speech",
+    "request": "Please launch Sun Panel.",
+    "apps": [
+      "Weather",
+      "Calculator",
+      "Sun Panels"
+    ],
+    "controls": [
+      "Refresh",
+      "Settings",
+      "Sun Panel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sun Panel",
+        "app": "Sun Panels"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n16",
+    "origin": "liveMic",
+    "request": "Could you bring up North Mint now?",
+    "apps": [
+      "Clock",
+      "Messages",
+      "North Mints"
+    ],
+    "controls": [
+      "Start Timer",
+      "Repeat"
+    ],
+    "aliases": [
+      {
+        "spoken": "North Mint",
+        "app": "North Mints"
+      }
+    ],
+    "expected": "suggest",
+    "target": "North Mints"
+  },
+  {
+    "id": "n17",
+    "origin": "speech",
+    "request": "Open Slate Garden and add milk to today’s shopping list.",
+    "apps": [
+      "Reminders",
+      "Calendar",
+      "Slate Gardens"
+    ],
+    "controls": [
+      "Show List",
+      "Add Item"
+    ],
+    "aliases": [
+      {
+        "spoken": "Slate Garden",
+        "app": "Slate Gardens"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n18",
+    "origin": "liveMic",
+    "request": "Launch Blue Mill for me.",
+    "apps": [
+      "Preview",
+      "Calendar",
+      "Bloom Mill"
+    ],
+    "controls": [
+      "Clear",
+      "Print"
+    ],
+    "aliases": [
+      {
+        "spoken": "Blue Mill",
+        "app": "Bloom Mill"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Bloom Mill"
+  },
+  {
+    "id": "n19",
+    "origin": "speech",
+    "request": "Go ahead and launch Amber Trail.",
+    "apps": [
+      "Maps",
+      "Contacts",
+      "Amber Trails"
+    ],
+    "controls": [
+      "Pin",
+      "Clear"
+    ],
+    "aliases": [
+      {
+        "spoken": "Amber Trail",
+        "app": "Amber Trails"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Amber Trails"
+  },
+  {
+    "id": "n20",
+    "origin": "liveMic",
+    "request": "In the file dialog, select the folder named Lake Compass.",
+    "apps": [
+      "Finder",
+      "Notes",
+      "Lake Campus"
+    ],
+    "controls": [
+      "Open",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Lake Compass",
+        "app": "Lake Campus"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n21",
+    "origin": "speech",
+    "request": "Can you start Fair View?",
+    "apps": [
+      "Settings",
+      "Maps",
+      "Fairvue"
+    ],
+    "controls": [
+      "Routes",
+      "Close"
+    ],
+    "aliases": [
+      {
+        "spoken": "Fair View",
+        "app": "Fairvue"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Fairvue"
+  },
+  {
+    "id": "n22",
+    "origin": "typed",
+    "request": "Would you open Lake Brush for me?",
+    "apps": [
+      "Photos",
+      "Preview",
+      "Lake Rush"
+    ],
+    "controls": [
+      "Crop",
+      "Export"
+    ],
+    "aliases": [
+      {
+        "spoken": "Lake Brush",
+        "app": "Lake Rush"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n23",
+    "origin": "speech",
+    "request": "Could you launch Flint Trail?",
+    "apps": [
+      "Maps",
+      "Finder"
+    ],
+    "controls": [
+      "Directions",
+      "Search"
+    ],
+    "aliases": [
+      {
+        "spoken": "Flint Trail",
+        "app": "Flint Trails"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n24",
+    "origin": "liveMic",
+    "request": "Would you mind opening Form Kite?",
+    "apps": [
+      "Reader",
+      "Reminders",
+      "Form Kites"
+    ],
+    "controls": [
+      "Done",
+      "Next"
+    ],
+    "aliases": [
+      {
+        "spoken": "Form Kite",
+        "app": "Form Kites"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Form Kites"
+  },
+  {
+    "id": "n25",
+    "origin": "speech",
+    "request": "How do I pronounce \"open Sable Grid\"?",
+    "apps": [
+      "Dictionary",
+      "Books",
+      "Sable Grids"
+    ],
+    "controls": [
+      "Look Up",
+      "Define"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sable Grid",
+        "app": "Sable Grids"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n26",
+    "origin": "liveMic",
+    "request": "Can you switch to Star Bridge?",
+    "apps": [
+      "Activity Monitor",
+      "Finder",
+      "Star Bridges",
+      "Star Bridge"
+    ],
+    "controls": [
+      "Sort",
+      "More"
+    ],
+    "aliases": [
+      {
+        "spoken": "Star Bridge",
+        "app": "Star Bridges"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n27",
+    "origin": "speech",
+    "request": "Start up Snap Vale.",
+    "apps": [
+      "Stocks",
+      "Dictionary",
+      "Snap Veil"
+    ],
+    "controls": [
+      "Help",
+      "Today"
+    ],
+    "aliases": [
+      {
+        "spoken": "Snap Vale",
+        "app": "Snap Veil"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Snap Veil"
+  },
+  {
+    "id": "n28",
+    "origin": "liveMic",
+    "request": "Search for the exact words \"open Axle Point\".",
+    "apps": [
+      "Finder",
+      "Dictionary",
+      "Axel Point"
+    ],
+    "controls": [
+      "Search",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Axle Point",
+        "app": "Axel Point"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n29",
+    "origin": "speech",
+    "request": "Could you open Mist Board?",
+    "apps": [
+      "Pages",
+      "Reminders",
+      "Misty Board"
+    ],
+    "controls": [
+      "Apply",
+      "Cancel",
+      "Mist Board"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mist Board",
+        "app": "Misty Board"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n30",
+    "origin": "liveMic",
+    "request": "I need you to launch Bright Bin.",
+    "apps": [
+      "Home",
+      "Calendar",
+      "Bright Pin"
+    ],
+    "controls": [
+      "Share",
+      "Search"
+    ],
+    "aliases": [
+      {
+        "spoken": "Bright Bin",
+        "app": "Bright Pin"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Bright Pin"
+  },
+  {
+    "id": "n31",
+    "origin": "speech",
+    "request": "I said not to switch to Flare Dock.",
+    "apps": [
+      "Notes",
+      "Preview",
+      "Flare Doc"
+    ],
+    "controls": [
+      "View",
+      "Select"
+    ],
+    "aliases": [
+      {
+        "spoken": "Flare Dock",
+        "app": "Flare Doc"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n32",
+    "origin": "liveMic",
+    "request": "Switch to Coral View.",
+    "apps": [
+      "Photos",
+      "Preview",
+      "Coralvue"
+    ],
+    "controls": [
+      "Fit",
+      "Export",
+      "Coral View"
+    ],
+    "aliases": [
+      {
+        "spoken": "Coral View",
+        "app": "Coralvue"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n33",
+    "origin": "speech",
+    "request": "Okay, switch to Rose Ledger.",
+    "apps": [
+      "Numbers",
+      "Photos",
+      "Rows Ledger"
+    ],
+    "controls": [
+      "Format",
+      "View"
+    ],
+    "aliases": [
+      {
+        "spoken": "Rose Ledger",
+        "app": "Rows Ledger"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Rows Ledger"
+  },
+  {
+    "id": "n34",
+    "origin": "liveMic",
+    "request": "When I finish the call, open Copper Room.",
+    "apps": [
+      "Phone",
+      "Contacts",
+      "Copper Rooms"
+    ],
+    "controls": [
+      "Hang Up",
+      "Call"
+    ],
+    "aliases": [
+      {
+        "spoken": "Copper Room",
+        "app": "Copper Rooms"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n35",
+    "origin": "speech",
+    "request": "Bring up Paper Nest.",
+    "apps": [
+      "Files",
+      "Weather",
+      "Paper Next"
+    ],
+    "controls": [
+      "Sort",
+      "Share"
+    ],
+    "aliases": [
+      {
+        "spoken": "Paper Nest",
+        "app": "Paper Next"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Paper Next"
+  },
+  {
+    "id": "n36",
+    "origin": "liveMic",
+    "request": "Just open Cloud Sift, thanks.",
+    "apps": [
+      "Finder",
+      "Preview",
+      "Cloud Shift"
+    ],
+    "controls": [
+      "Search",
+      "Open Recent"
+    ],
+    "aliases": [
+      {
+        "spoken": "Cloud Sift",
+        "app": "Cloud Shift"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Cloud Shift"
+  },
+  {
+    "id": "n37",
+    "origin": "speech",
+    "request": "Open Brisk Note.",
+    "apps": [
+      "Notes",
+      "Calendar"
+    ],
+    "controls": [
+      "Send",
+      "New Note"
+    ],
+    "aliases": [
+      {
+        "spoken": "Brisk Note",
+        "app": "Brisk Notes"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n38",
+    "origin": "liveMic",
+    "request": "Take me to Lime Note.",
+    "apps": [
+      "Contacts",
+      "Calculator",
+      "Line Note"
+    ],
+    "controls": [
+      "Save",
+      "Back"
+    ],
+    "aliases": [
+      {
+        "spoken": "Lime Note",
+        "app": "Line Note"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Line Note"
+  },
+  {
+    "id": "n39",
+    "origin": "typed",
+    "request": "Switch to Willow Track.",
+    "apps": [
+      "Music",
+      "Podcasts",
+      "Willow Trak"
+    ],
+    "controls": [
+      "Play",
+      "Add Chapter"
+    ],
+    "aliases": [
+      {
+        "spoken": "Willow Track",
+        "app": "Willow Trak"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n40",
+    "origin": "liveMic",
+    "request": "Switch over to Echo Farm for me.",
+    "apps": [
+      "Photos",
+      "Messages"
+    ],
+    "controls": [
+      "Go Back",
+      "Publish"
+    ],
+    "aliases": [
+      {
+        "spoken": "Echo Farm",
+        "app": "Echo Form"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n41",
+    "origin": "speech",
+    "request": "Could we switch over to Glow Desk?",
+    "apps": [
+      "Activity Monitor",
+      "Terminal",
+      "Glow Deck"
+    ],
+    "controls": [
+      "Recent",
+      "Refresh"
+    ],
+    "aliases": [
+      {
+        "spoken": "Glow Desk",
+        "app": "Glow Deck"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Glow Deck"
+  },
+  {
+    "id": "n42",
+    "origin": "liveMic",
+    "request": "Type \"launch Drift Key\" into this field.",
+    "apps": [
+      "Notes",
+      "Pages",
+      "Drift Keys"
+    ],
+    "controls": [
+      "Bold",
+      "Find"
+    ],
+    "aliases": [
+      {
+        "spoken": "Drift Key",
+        "app": "Drift Keys"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n43",
+    "origin": "speech",
+    "request": "Launch Aqua Frame, please.",
+    "apps": [
+      "Preview",
+      "Photos",
+      "Aqua Frames",
+      "Aqua Frame"
+    ],
+    "controls": [
+      "Crop",
+      "Show Info"
+    ],
+    "aliases": [
+      {
+        "spoken": "Aqua Frame",
+        "app": "Aqua Frames"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n44",
+    "origin": "liveMic",
+    "request": "Can you pull up Clear Mark?",
+    "apps": [
+      "Font Book",
+      "Books",
+      "Clear Arc"
+    ],
+    "controls": [
+      "Filter",
+      "Collections"
+    ],
+    "aliases": [
+      {
+        "spoken": "Clear Mark",
+        "app": "Clear Arc"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Clear Arc"
+  },
+  {
+    "id": "n45",
+    "origin": "speech",
+    "request": "Don’t open Birch Wave.",
+    "apps": [
+      "Podcasts",
+      "Photos",
+      "Birch Waves"
+    ],
+    "controls": [
+      "Pause",
+      "Previous"
+    ],
+    "aliases": [
+      {
+        "spoken": "Birch Wave",
+        "app": "Birch Waves"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n46",
+    "origin": "liveMic",
+    "request": "Open Fable Dock for me.",
+    "apps": [
+      "Books",
+      "Notes",
+      "Fable Doc"
+    ],
+    "controls": [
+      "Hide",
+      "Share",
+      "Fable Dock"
+    ],
+    "aliases": [
+      {
+        "spoken": "Fable Dock",
+        "app": "Fable Doc"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n47",
+    "origin": "speech",
+    "request": "Bring Moss Draft to the front.",
+    "apps": [
+      "Mail",
+      "Notes",
+      "Moss Drafts"
+    ],
+    "controls": [
+      "Insert",
+      "New Draft"
+    ],
+    "aliases": [
+      {
+        "spoken": "Moss Draft",
+        "app": "Moss Drafts"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Moss Drafts"
+  },
+  {
+    "id": "n48",
+    "origin": "liveMic",
+    "request": "I need a shortcut that opens Pixel Reef every morning.",
+    "apps": [
+      "Shortcuts",
+      "Clock",
+      "Pixel Wreath"
+    ],
+    "controls": [
+      "Add Action",
+      "Test"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pixel Reef",
+        "app": "Pixel Wreath"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  }
+]

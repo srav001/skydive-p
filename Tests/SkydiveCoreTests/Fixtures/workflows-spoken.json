@@ -1,0 +1,222 @@
+[
+  {
+    "id": "V001",
+    "active": "Finder",
+    "request": "Open Notes and make a new note saying bring an umbrella",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:bring an umbrella"
+    ]
+  },
+  {
+    "id": "V002",
+    "active": "Notes",
+    "request": "Start a fresh note with the words check the pantry",
+    "expected": [
+      "new",
+      "type:check the pantry"
+    ]
+  },
+  {
+    "id": "V003",
+    "active": "Pages",
+    "request": "Make a new TextEdit document that says meet by the fountain",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:meet by the fountain"
+    ]
+  },
+  {
+    "id": "V004",
+    "active": "TextEdit",
+    "request": "Take all the text here and paste it into a fresh Pages document",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V005",
+    "active": "Notes",
+    "request": "Put everything in this note into a new TextEdit document",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V006",
+    "active": "Pages",
+    "request": "Copy this whole document over to a fresh TextEdit document",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V007",
+    "active": "TextEdit",
+    "request": "Paste the selected text into a new note in Notes",
+    "expected": [
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V008",
+    "active": "Pages",
+    "request": "Put just the highlighted text in a new TextEdit document",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V009",
+    "active": "Notes",
+    "request": "Copy my selection into a fresh Pages document",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "V010",
+    "active": "Finder",
+    "request": "Search Safari in a new tab for garden birds",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:garden birds",
+      "enter"
+    ]
+  },
+  {
+    "id": "V011",
+    "active": "Safari",
+    "request": "Open a fresh tab and search for lemon bread recipes",
+    "expected": [
+      "newTab",
+      "address",
+      "type:lemon bread recipes",
+      "enter"
+    ]
+  },
+  {
+    "id": "V012",
+    "active": "TextEdit",
+    "request": "Look up hiking trails in a new Chrome tab",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:hiking trails",
+      "enter"
+    ]
+  },
+  {
+    "id": "V013",
+    "active": "Safari",
+    "request": "Find the words summer festival on this page",
+    "expected": [
+      "find",
+      "type:summer festival"
+    ]
+  },
+  {
+    "id": "V014",
+    "active": "Pages",
+    "request": "Find the word breakfast in this document",
+    "expected": [
+      "find",
+      "type:breakfast"
+    ]
+  },
+  {
+    "id": "V015",
+    "active": "TextEdit",
+    "request": "Find the phrase train schedule in this document",
+    "expected": [
+      "find",
+      "type:train schedule"
+    ]
+  },
+  {
+    "id": "V016",
+    "active": "Pages",
+    "request": "Copy the highlighted text to my clipboard",
+    "expected": [
+      "copy"
+    ]
+  },
+  {
+    "id": "V017",
+    "active": "Notes",
+    "request": "Switch to Finder",
+    "expected": [
+      "launch:Finder"
+    ]
+  },
+  {
+    "id": "V018",
+    "active": "Finder",
+    "request": "Duplicate the selected file",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "V019",
+    "active": "Notes",
+    "request": "Write me a clever poem in a new note",
+    "expected": []
+  },
+  {
+    "id": "V020",
+    "active": "Pages",
+    "request": "Copy only the best parts of this document into Notes",
+    "expected": []
+  },
+  {
+    "id": "V021",
+    "active": "Finder",
+    "request": "Duplicate this file if the name starts with vacation",
+    "expected": []
+  },
+  {
+    "id": "V022",
+    "active": "Safari",
+    "request": "Scroll down until you see a picture of a horse",
+    "expected": []
+  },
+  {
+    "id": "V023",
+    "active": "TextEdit",
+    "request": "Change the text to something more cheerful",
+    "expected": []
+  },
+  {
+    "id": "V024",
+    "active": "Safari",
+    "request": "Search the web for that thing we discussed yesterday",
+    "expected": []
+  }
+]

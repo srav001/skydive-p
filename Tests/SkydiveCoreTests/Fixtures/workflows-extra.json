@@ -1,0 +1,401 @@
+[
+  {
+    "id": "cross-001",
+    "active": "Notes",
+    "request": "Take the highlighted text from this note and put it into a brand-new TextEdit document.",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-002",
+    "active": "Pages",
+    "request": "Could you grab the entire contents of this document and put them into a new note?",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-003",
+    "active": "TextEdit",
+    "request": "Put what's selected here into a fresh Pages document, then switch me back to TextEdit.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste",
+      "launch:TextEdit"
+    ]
+  },
+  {
+    "id": "cross-004",
+    "active": "Notes",
+    "request": "Make another note containing all of the text in this one.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-005",
+    "active": "Pages",
+    "request": "Find the phrase 'optional equipment' in this document.",
+    "expected": [
+      "find",
+      "type:optional equipment"
+    ]
+  },
+  {
+    "id": "cross-006",
+    "active": "TextEdit",
+    "request": "Start a new TextEdit document and write exactly: Packing list for Friday",
+    "expected": [
+      "new",
+      "type:Packing list for Friday"
+    ]
+  },
+  {
+    "id": "cross-007",
+    "active": "Mail",
+    "request": "Open Notes and create a new note that just says Call the venue after lunch.",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:Call the venue after lunch."
+    ]
+  },
+  {
+    "id": "cross-008",
+    "active": "Calendar",
+    "request": "In a new Safari tab, look up train stations near Winchester.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:train stations near Winchester",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-009",
+    "active": "Safari",
+    "request": "Open another tab and go to https://www.nps.gov/",
+    "expected": [
+      "newTab",
+      "address",
+      "type:https://www.nps.gov/",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-010",
+    "active": "Ardia",
+    "request": "Can you search the web in a new tab for sourdough starter schedules?",
+    "expected": [
+      "newTab",
+      "address",
+      "type:sourdough starter schedules",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-011",
+    "active": "Finder",
+    "request": "Make a copy of the selected file right here in Finder.",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "cross-012",
+    "active": "Preview",
+    "request": "Switch over to Calendar for me.",
+    "expected": [
+      "launch:Calendar"
+    ]
+  },
+  {
+    "id": "cross-013",
+    "active": "Notes",
+    "request": "Search the current note for the exact words 'guest parking'.",
+    "expected": [
+      "find",
+      "type:guest parking"
+    ]
+  },
+  {
+    "id": "cross-014",
+    "active": "TextEdit",
+    "request": "Select the whole document, copy it, then put it in a new TextEdit document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-015",
+    "active": "Finder",
+    "request": "Duplicate my selected file and then open Notes.",
+    "expected": [
+      "duplicate",
+      "launch:Notes"
+    ]
+  },
+  {
+    "id": "cross-016",
+    "active": "Mail",
+    "request": "Create a TextEdit document with this exact sentence: Meeting moved to Conference Room B.",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:Meeting moved to Conference Room B."
+    ]
+  },
+  {
+    "id": "cross-017",
+    "active": "Calendar",
+    "request": "Open a new Pages document and enter 'Winter open house' as its text.",
+    "expected": [
+      "launch:Pages",
+      "new",
+      "type:Winter open house"
+    ]
+  },
+  {
+    "id": "cross-018",
+    "active": "Notes",
+    "request": "Copy the highlighted section into a new Pages document.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-019",
+    "active": "Pages",
+    "request": "Paste my clipboard into this document and then select all the text.",
+    "expected": [
+      "paste",
+      "selectAll"
+    ]
+  },
+  {
+    "id": "cross-020",
+    "active": "TextEdit",
+    "request": "Please look up waterproof notebook reviews on the web in a fresh tab.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:waterproof notebook reviews",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-021",
+    "active": "Finder",
+    "request": "Go to https://www.weather.gov/ in a new Ardia tab, then return to Finder.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://www.weather.gov/",
+      "enter",
+      "launch:Finder"
+    ]
+  },
+  {
+    "id": "cross-022",
+    "active": "Ardia",
+    "request": "Open a new tab in Safari and search for maple tree pruning.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:maple tree pruning",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-023",
+    "active": "Safari",
+    "request": "Open https://www.loc.gov/ in a fresh tab in Ardia.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://www.loc.gov/",
+      "enter"
+    ]
+  },
+  {
+    "id": "cross-024",
+    "active": "Pages",
+    "request": "Copy the selection and paste it into a new document in Pages.",
+    "expected": [
+      "copy",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-025",
+    "active": "Notes",
+    "request": "Make a new note with exactly this text: Photos — review on Monday",
+    "expected": [
+      "new",
+      "type:Photos — review on Monday"
+    ]
+  },
+  {
+    "id": "cross-026",
+    "active": "TextEdit",
+    "request": "Look for the string 'Q3-17' in the current document.",
+    "expected": [
+      "find",
+      "type:Q3-17"
+    ]
+  },
+  {
+    "id": "cross-027",
+    "active": "Pages",
+    "request": "Select all the text and leave it selected.",
+    "expected": [
+      "selectAll"
+    ]
+  },
+  {
+    "id": "cross-028",
+    "active": "Notes",
+    "request": "Paste my clipboard here, then open Calendar.",
+    "expected": [
+      "paste",
+      "launch:Calendar"
+    ]
+  },
+  {
+    "id": "cross-029",
+    "active": "Preview",
+    "request": "Start a new note and paste the clipboard into it.",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-030",
+    "active": "TextEdit",
+    "request": "Copy everything in this document to a new Pages document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "cross-031",
+    "active": "Calendar",
+    "request": "Schedule a lunch appointment with my neighbor tomorrow at noon.",
+    "expected": []
+  },
+  {
+    "id": "cross-032",
+    "active": "Finder",
+    "request": "Rename the selected file to its original creation date.",
+    "expected": []
+  },
+  {
+    "id": "cross-033",
+    "active": "Notes",
+    "request": "Summarize the meeting notes into three bullet points.",
+    "expected": []
+  },
+  {
+    "id": "cross-034",
+    "active": "Mail",
+    "request": "Send an email to the author of the message I'm reading.",
+    "expected": []
+  },
+  {
+    "id": "cross-035",
+    "active": "Ardia",
+    "request": "Log me into the account I was using earlier.",
+    "expected": []
+  },
+  {
+    "id": "cross-036",
+    "active": "TextEdit",
+    "request": "Turn all the prices in the document into euros using today's exchange rate.",
+    "expected": []
+  },
+  {
+    "id": "cross-037",
+    "active": "Pages",
+    "request": "Change the highlighted paragraph to small caps.",
+    "expected": []
+  },
+  {
+    "id": "cross-038",
+    "active": "Preview",
+    "request": "Crop this PDF to remove all the white margins.",
+    "expected": []
+  },
+  {
+    "id": "cross-039",
+    "active": "Safari",
+    "request": "Fill in my shipping address on the checkout page.",
+    "expected": []
+  },
+  {
+    "id": "cross-040",
+    "active": "Finder",
+    "request": "Open a new document with the same contents as that thing from yesterday.",
+    "expected": []
+  },
+  {
+    "id": "cross-041",
+    "active": "Notes",
+    "request": "Create a note with whatever reminder I need right now.",
+    "expected": []
+  },
+  {
+    "id": "cross-042",
+    "active": "TextEdit",
+    "request": "Open my spreadsheet and sort it by date.",
+    "expected": []
+  },
+  {
+    "id": "cross-043",
+    "active": "Calendar",
+    "request": "Move my first appointment next Thursday to the following morning.",
+    "expected": []
+  },
+  {
+    "id": "cross-044",
+    "active": "Pages",
+    "request": "Find it in this document.",
+    "expected": []
+  },
+  {
+    "id": "cross-045",
+    "active": "Mail",
+    "request": "Search online for what they were talking about.",
+    "expected": []
+  }
+]

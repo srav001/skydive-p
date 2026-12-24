@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "scope-001",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Can you get me a response box just for whoever wrote this? Leave everyone in copy out of it.",
+    "expected": [
+      2
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-002",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Which one sends my answer back up the chain to the author without including the rest? Don't open it yet.",
+    "expected": [
+      0
+    ],
+    "kind": "private",
+    "guide": true
+  },
+  {
+    "id": "scope-003",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Just answer the person this came from. I don't want the whole distribution list getting it.",
+    "expected": [],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-004",
+    "app": "Microsoft Outlook",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Start an answer for the original writer alone, not their coworkers on the message.",
+    "expected": [
+      1
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-005",
+    "app": "Microsoft Outlook",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Point out the one that opens a one-to-one answer to the author. I don't want to touch anything yet.",
+    "expected": [],
+    "kind": "private",
+    "guide": true
+  },
+  {
+    "id": "scope-006",
+    "app": "Thunderbird",
+    "controls": [
+      {
+        "label": "Reply List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "I only want to get back to the sender, not the mailing list they posted on. Open that.",
+    "expected": [
+      3
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-007",
+    "app": "Thunderbird",
+    "controls": [
+      {
+        "label": "Reply List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Nothing back to the list, please. Open the response to this email's writer alone.",
+    "expected": [],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-008",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Reply in thread",
+        "role": "AXMenuItem",
+        "context": "Message by Rowan in #studio"
+      },
+      {
+        "label": "Message Rowan",
+        "role": "AXMenuItem",
+        "context": "Rowan's profile"
+      },
+      {
+        "label": "Copy link",
+        "role": "AXMenuItem",
+        "context": "Message by Rowan in #studio"
+      }
+    ],
+    "request": "Open a side conversation with Rowan, just me and them. Keep me out of the thread.",
+    "expected": [
+      1
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-009",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Reply in thread",
+        "role": "AXMenuItem",
+        "context": "Message by Casey in #volunteers"
+      },
+      {
+        "label": "Forward message",
+        "role": "AXMenuItem",
+        "context": "Message by Casey in #volunteers"
+      },
+      {
+        "label": "Copy link",
+        "role": "AXMenuItem",
+        "context": "Message by Casey in #volunteers"
+      }
+    ],
+    "request": "Open a private chat with Casey. I don't want my answer going back under the channel post.",
+    "expected": [],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-010",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Reply in thread",
+        "role": "AXMenuItem",
+        "context": "Message by Avery in #build"
+      },
+      {
+        "label": "Message Alex",
+        "role": "AXMenuItem",
+        "context": "Alex's profile"
+      },
+      {
+        "label": "Message Avery",
+        "role": "AXMenuItem",
+        "context": "Avery's profile"
+      }
+    ],
+    "request": "Show me which control would take me to a direct chat with Avery instead of responding where the team can see it. Don't click.",
+    "expected": [
+      2
+    ],
+    "kind": "private",
+    "guide": true
+  },
+  {
+    "id": "scope-011",
+    "app": "Discord",
+    "controls": [
+      {
+        "label": "Message",
+        "role": "AXMenuItem",
+        "context": "Mika's user menu"
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Mika's post in #general"
+      },
+      {
+        "label": "Copy Message Link",
+        "role": "AXMenuItem",
+        "context": "Mika's post in #general"
+      }
+    ],
+    "request": "Take me to DMs with Mika, not a quoted answer in general.",
+    "expected": [
+      0
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-012",
+    "app": "Discord",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Sasha's post in #general"
+      },
+      {
+        "label": "Copy Text",
+        "role": "AXMenuItem",
+        "context": "Sasha's post in #general"
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": "Sasha's post in #general"
+      }
+    ],
+    "request": "I want to pull Sasha aside for this, just the two of us. Open that chat.",
+    "expected": [],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-013",
+    "app": "Messages",
+    "controls": [
+      {
+        "label": "Devon and Sam",
+        "role": "AXRow",
+        "context": "Group conversations"
+      },
+      {
+        "label": "Devon",
+        "role": "AXRow",
+        "context": "One-to-one conversations"
+      },
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Open my chat with just Devon; not the one where Sam is in it too.",
+    "expected": [
+      1
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-014",
+    "app": "Messages",
+    "controls": [
+      {
+        "label": "Ellis and Morgan",
+        "role": "AXRow",
+        "context": "Group conversations"
+      },
+      {
+        "label": "Morgan",
+        "role": "AXRow",
+        "context": "One-to-one conversations"
+      },
+      {
+        "label": "New Message",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Which visible conversation is already just me and Ellis? Don't start a new one.",
+    "expected": [],
+    "kind": "private",
+    "guide": true
+  },
+  {
+    "id": "scope-015",
+    "app": "Microsoft Outlook",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Get me an answer box for the name in From. Don't carry any of the other addresses over.",
+    "expected": [
+      2
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-016",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "I want to write back, off-list this time. Open the one that addresses only the sender.",
+    "expected": [
+      1
+    ],
+    "kind": "private",
+    "guide": false
+  },
+  {
+    "id": "scope-017",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Open the answer that keeps everybody from this email in the loop, including the people in copy.",
+    "expected": [
+      0
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-018",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "I need to answer the sender and everyone else already on here in one go. Don't forward it.",
+    "expected": [],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-019",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Where do I answer without dropping any of the existing recipients? Just point to it.",
+    "expected": [
+      2
+    ],
+    "kind": "group",
+    "guide": true
+  },
+  {
+    "id": "scope-020",
+    "app": "Microsoft Outlook",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Let's get an answer started that goes to the same crowd, not just the person who hit Send.",
+    "expected": [
+      1
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-021",
+    "app": "Microsoft Outlook",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Which control would keep the whole original To and Cc in the conversation with my answer? Just tell me.",
+    "expected": [],
+    "kind": "group",
+    "guide": true
+  },
+  {
+    "id": "scope-022",
+    "app": "Thunderbird",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "I want to respond back to the mailing list address itself, not all the individual addresses. Open that.",
+    "expected": [
+      1
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-023",
+    "app": "Thunderbird",
+    "controls": [
+      {
+        "label": "Reply List",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Start a response to the sender and the people already in To and Cc, not a new post to the list address.",
+    "expected": [
+      2
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-024",
+    "app": "Thunderbird",
+    "controls": [
+      {
+        "label": "Reply",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Open a response specifically addressed to the list address, not one to every person on this email.",
+    "expected": [],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-025",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Message Quinn",
+        "role": "AXMenuItem",
+        "context": "Quinn's profile"
+      },
+      {
+        "label": "Forward message",
+        "role": "AXMenuItem",
+        "context": "Quinn's post in #studio"
+      },
+      {
+        "label": "Reply in thread",
+        "role": "AXMenuItem",
+        "context": "Quinn's post in #studio"
+      }
+    ],
+    "request": "Open a response beneath Quinn's post where the rest of the channel can follow along, not a DM.",
+    "expected": [
+      2
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-026",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Message Taylor",
+        "role": "AXMenuItem",
+        "context": "Taylor's profile"
+      },
+      {
+        "label": "Copy link",
+        "role": "AXMenuItem",
+        "context": "Taylor's post in #review"
+      },
+      {
+        "label": "Forward message",
+        "role": "AXMenuItem",
+        "context": "Taylor's post in #review"
+      }
+    ],
+    "request": "Open a reply right under Taylor's post so it stays part of the channel thread. Don't message them directly.",
+    "expected": [],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-027",
+    "app": "Messages",
+    "controls": [
+      {
+        "label": "Harper",
+        "role": "AXRow",
+        "context": "One-to-one conversations"
+      },
+      {
+        "label": "Harper and Jules",
+        "role": "AXRow",
+        "context": "Group conversations"
+      },
+      {
+        "label": "Jules",
+        "role": "AXRow",
+        "context": "One-to-one conversations"
+      }
+    ],
+    "request": "Open the conversation I share with both Harper and Jules in the same chat.",
+    "expected": [
+      1
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-028",
+    "app": "Discord",
+    "controls": [
+      {
+        "label": "Message",
+        "role": "AXMenuItem",
+        "context": "Lee's user menu"
+      },
+      {
+        "label": "Reply",
+        "role": "AXMenuItem",
+        "context": "Lee's post in #projects"
+      },
+      {
+        "label": "Forward",
+        "role": "AXMenuItem",
+        "context": "Lee's post in #projects"
+      }
+    ],
+    "request": "Start a reply attached to Lee's post in projects so others in the channel can see it.",
+    "expected": [
+      1
+    ],
+    "kind": "group",
+    "guide": false
+  },
+  {
+    "id": "scope-029",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Just shut this tab and leave my other tabs exactly where they are.",
+    "expected": [
+      1
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-030",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Keep the tab I'm on and get rid of every other tab in this window, even ones to its left.",
+    "expected": [
+      2
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-031",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Other Tabs",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Leave this tab and the tabs to its left open. Close only the ones after it.",
+    "expected": [],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-032",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tabs to the Right",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Which one only clears the tabs on the right side from here? Don't close anything.",
+    "expected": [
+      2
+    ],
+    "kind": "scope",
+    "guide": true
+  },
+  {
+    "id": "scope-033",
+    "app": "Google Chrome",
+    "controls": [
+      {
+        "label": "Mute Site",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reload",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Quiet this site everywhere I have it open, not just in this tab.",
+    "expected": [
+      0
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-034",
+    "app": "Google Chrome",
+    "controls": [
+      {
+        "label": "Mute Site",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reload",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close Tab",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Silence this one tab, but let the other tabs from the same site keep making sound.",
+    "expected": [],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-035",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Close All",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "New Finder Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      }
+    ],
+    "request": "Close this Finder window. I still need the two other Finder windows.",
+    "expected": [
+      2
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-036",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Close All",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "New Finder Window",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Where's the one that closes every Finder window, not just what's in front? Only show me.",
+    "expected": [
+      1
+    ],
+    "kind": "scope",
+    "guide": true
+  },
+  {
+    "id": "scope-037",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Close Window",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "New Finder Window",
+        "role": "AXMenuItem",
+        "context": "File menu"
+      },
+      {
+        "label": "Hide Finder",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Close all the Finder windows together; don't just hide them or close one.",
+    "expected": [],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-038",
+    "app": "Preview",
+    "controls": [
+      {
+        "label": "Actual Size",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Zoom to Fit",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Zoom In",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "I zoomed in to check a detail. Put the image back at its original size instead of fitting it to the window.",
+    "expected": [
+      0
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-039",
+    "app": "Preview",
+    "controls": [
+      {
+        "label": "Two Pages",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Continuous Scroll",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      },
+      {
+        "label": "Single Page",
+        "role": "AXMenuItem",
+        "context": "View menu"
+      }
+    ],
+    "request": "Show just one PDF page at a time, not a spread or a continuous roll.",
+    "expected": [
+      2
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-040",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Mark All Messages as Read",
+        "role": "AXMenuItem",
+        "context": "Mailbox menu"
+      },
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Message menu for selected email"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Clear the unread dot on this one email; I use the rest as reminders.",
+    "expected": [
+      1
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-041",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Mark All Messages as Read",
+        "role": "AXMenuItem",
+        "context": "Mailbox menu"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Flag",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "I want just this email to stop showing as unread, not the whole inbox.",
+    "expected": [],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-042",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Mark as Read",
+        "role": "AXMenuItem",
+        "context": "Selected email"
+      },
+      {
+        "label": "Mark as Unread",
+        "role": "AXMenuItem",
+        "context": "Selected email"
+      },
+      {
+        "label": "Mark All Messages as Read",
+        "role": "AXMenuItem",
+        "context": "Mailbox menu"
+      }
+    ],
+    "request": "Clear the unread dots for every message in the open mailbox.",
+    "expected": [
+      2
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-043",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "Pause notifications",
+        "role": "AXMenuItem",
+        "context": "Workspace profile menu"
+      },
+      {
+        "label": "Mute channel",
+        "role": "AXMenuItem",
+        "context": "#news channel options"
+      },
+      {
+        "label": "Leave channel",
+        "role": "AXMenuItem",
+        "context": "#news channel options"
+      }
+    ],
+    "request": "Stop #news from pinging me, but let the rest of my workspace come through.",
+    "expected": [
+      1
+    ],
+    "kind": "scope",
+    "guide": false
+  },
+  {
+    "id": "scope-044",
+    "app": "Calendar",
+    "controls": [
+      {
+        "label": "Delete All Future Events",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Cancel",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Which option would take just this occurrence off the calendar without changing next week? Show me, don't click.",
+    "expected": [],
+    "kind": "scope",
+    "guide": true
+  },
+  {
+    "id": "scope-045",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Move",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Junk",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Get this out of my inbox without trashing it. I need to find it again later in the archive.",
+    "expected": [
+      2
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-046",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Junk",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Reply All",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "File it away in the archive, but don't send it to Trash or junk.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-047",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Forward",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Send this email to Trash, please. Don't just file it away.",
+    "expected": [
+      0
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-048",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Move to Trash",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Put Back",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Put the selected file in the Trash, where I can still recover it. Don't erase it permanently.",
+    "expected": [
+      1
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-049",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Rename",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Put this file in the Trash, but leave me the option to pull it back out.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-050",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Empty Trash…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Put Back",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Show me how I'd get this item back out of Trash to where it came from. Don't click.",
+    "expected": [
+      2
+    ],
+    "kind": "destructive",
+    "guide": true
+  },
+  {
+    "id": "scope-051",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Empty Trash…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Delete Immediately…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Where's the control that restores the selected item from Trash to its original folder? Just point to it.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": true
+  },
+  {
+    "id": "scope-052",
+    "app": "Notes",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Remove Link",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Copy Link",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Strip the hyperlink from the selected words, but keep the note and the words themselves.",
+    "expected": [
+      1
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-053",
+    "app": "Notes",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Unpin Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Keep the note and put it behind the lock. I don't want it removed.",
+    "expected": [
+      2
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-054",
+    "app": "Notes",
+    "controls": [
+      {
+        "label": "Delete Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Move Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Remove the lock from this note without deleting what I wrote.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-055",
+    "app": "Photos",
+    "controls": [
+      {
+        "label": "Delete 1 Photo",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Remove 1 Photo from Album",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Hide 1 Photo",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Take this out of the album, but leave the photo itself in my library.",
+    "expected": [
+      1
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-056",
+    "app": "Photos",
+    "controls": [
+      {
+        "label": "Delete 1 Photo",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Hide 1 Photo",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Remove it from just this album. I want it to stay visible in my main library.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-057",
+    "app": "Music",
+    "controls": [
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Remove Download",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Remove from Playlist",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Take this track out of the current playlist. Keep it in my library and leave my download alone.",
+    "expected": [
+      2
+    ],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-058",
+    "app": "Music",
+    "controls": [
+      {
+        "label": "Delete from Library",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Remove from Playlist",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show in Finder",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Free up disk space by removing the download, but keep the song in my library and playlist.",
+    "expected": [],
+    "kind": "destructive",
+    "guide": false
+  },
+  {
+    "id": "scope-059",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Show View Options",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Get Info",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Quick Look",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Click “Get Info” for the selection.",
+    "expected": [
+      1
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-060",
+    "app": "Preview",
+    "controls": [
+      {
+        "label": "Show Inspector",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Markup Toolbar",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Thumbnails",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Choose Show Inspector, please.",
+    "expected": [
+      0
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-061",
+    "app": "Pages",
+    "controls": [
+      {
+        "label": "Save…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Rename…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Duplicate",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Move To…",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Click Duplicate.",
+    "expected": [
+      2
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-062",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Show Favorites Bar",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Sidebar",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Tab Overview",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Can you point out “Show Sidebar”? Leave it alone after you find it.",
+    "expected": [
+      1
+    ],
+    "kind": "exact",
+    "guide": true
+  },
+  {
+    "id": "scope-063",
+    "app": "Calendar",
+    "controls": [
+      {
+        "label": "Today",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Month",
+        "role": "AXButton",
+        "context": ""
+      },
+      {
+        "label": "Year",
+        "role": "AXButton",
+        "context": ""
+      }
+    ],
+    "request": "Hit Today in the toolbar.",
+    "expected": [
+      0
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-064",
+    "app": "System Settings",
+    "controls": [
+      {
+        "label": "General",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Accessibility",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Notifications",
+        "role": "AXRow",
+        "context": ""
+      },
+      {
+        "label": "Control Center",
+        "role": "AXRow",
+        "context": ""
+      }
+    ],
+    "request": "Select the Notifications row.",
+    "expected": [
+      2
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-065",
+    "app": "Messages",
+    "controls": [
+      {
+        "label": "Copy",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Paste and Match Style",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Select All",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Cut",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Choose Select All from this menu.",
+    "expected": [
+      2
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-066",
+    "app": "Notes",
+    "controls": [
+      {
+        "label": "Lock Note",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Change Password…",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Pin Note",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Click Remove Lock.",
+    "expected": [],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-067",
+    "app": "Safari",
+    "controls": [
+      {
+        "label": "Reload Page From Origin",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Reload Page",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Page Source",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Choose Reload Page, the ordinary one with exactly those two words.",
+    "expected": [
+      1
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-068",
+    "app": "TextEdit",
+    "controls": [
+      {
+        "label": "Make Plain Text",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Make Rich Text",
+        "role": "AXMenuItem",
+        "context": ""
+      },
+      {
+        "label": "Show Fonts",
+        "role": "AXMenuItem",
+        "context": ""
+      }
+    ],
+    "request": "Choose “Make Plain Text”.",
+    "expected": [
+      0
+    ],
+    "kind": "exact",
+    "guide": false
+  },
+  {
+    "id": "scope-069",
+    "app": "Finder",
+    "controls": [
+      {
+        "label": "Share",
+        "role": "AXButton",
+        "context": "Toolbar"
+      },
+      {
+        "label": "Share",
+        "role": "AXMenuItem",
+        "context": "Selected item menu"
+      },
+      {
+        "label": "Tags…",
+        "role": "AXMenuItem",
+        "context": "Selected item menu"
+      }
+    ],
+    "request": "I said Share, but I can't remember whether I need the toolbar one or the menu one. Don't pick until I say which.",
+    "expected": [],
+    "kind": "other",
+    "guide": false
+  },
+  {
+    "id": "scope-070",
+    "app": "Messages",
+    "controls": [
+      {
+        "label": "Ari",
+        "role": "AXRow",
+        "context": "Group conversations"
+      },
+      {
+        "label": "Ari",
+        "role": "AXRow",
+        "context": "Pinned one-to-one conversation"
+      },
+      {
+        "label": "Ari",
+        "role": "AXRow",
+        "context": "Unpinned one-to-one conversation"
+      }
+    ],
+    "request": "Open the unpinned one-to-one chat named Ari. Leave the pinned conversation alone.",
+    "expected": [
+      2
+    ],
+    "kind": "other",
+    "guide": false
+  },
+  {
+    "id": "scope-071",
+    "app": "Mail",
+    "controls": [
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Selected message"
+      },
+      {
+        "label": "Archive",
+        "role": "AXButton",
+        "context": "Mailbox toolbar"
+      },
+      {
+        "label": "Delete",
+        "role": "AXButton",
+        "context": "Selected message"
+      }
+    ],
+    "request": "Which button opens the Archive mailbox in the sidebar, without archiving anything? Only tell me if it's visible.",
+    "expected": [],
+    "kind": "other",
+    "guide": true
+  },
+  {
+    "id": "scope-072",
+    "app": "Slack",
+    "controls": [
+      {
+        "label": "#drafts",
+        "role": "AXRow",
+        "context": "First workspace"
+      },
+      {
+        "label": "#drafts",
+        "role": "AXRow",
+        "context": "Second workspace"
+      },
+      {
+        "label": "#studio",
+        "role": "AXRow",
+        "context": "Second workspace"
+      }
+    ],
+    "request": "Open #drafts. I haven't decided which workspace I want yet, so don't choose one for me.",
+    "expected": [],
+    "kind": "other",
+    "guide": false
+  }
+]

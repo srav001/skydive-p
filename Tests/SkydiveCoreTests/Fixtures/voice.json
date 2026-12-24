@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "v01",
+    "apps": [
+      "Notes",
+      "Preview"
+    ],
+    "controls": [
+      "Show Sidebar"
+    ],
+    "aliases": [
+      {
+        "spoken": "scratch desk",
+        "app": "Notes"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open scratch desk, please.",
+    "expected": "suggest",
+    "target": "Notes"
+  },
+  {
+    "id": "v02",
+    "apps": [
+      "Map Loom",
+      "Maps"
+    ],
+    "controls": [
+      "Recent Places"
+    ],
+    "aliases": [
+      {
+        "spoken": "route room",
+        "app": "Map Loom"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Could you launch route room?",
+    "expected": "suggest",
+    "target": "Map Loom"
+  },
+  {
+    "id": "v03",
+    "apps": [
+      "Calm Ledger",
+      "Reminders"
+    ],
+    "controls": [
+      "New List"
+    ],
+    "aliases": [
+      {
+        "spoken": "bean counter",
+        "app": "Calm Ledger"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to bean counter for me.",
+    "expected": "suggest",
+    "target": "Calm Ledger"
+  },
+  {
+    "id": "v04",
+    "apps": [
+      "Calendar",
+      "Time Bench"
+    ],
+    "controls": [
+      "Tomorrow"
+    ],
+    "aliases": [
+      {
+        "spoken": "day board",
+        "app": "Calendar"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Start day board.",
+    "expected": "suggest",
+    "target": "Calendar"
+  },
+  {
+    "id": "v05",
+    "apps": [
+      "LumaShelf",
+      "Photos"
+    ],
+    "controls": [
+      "Albums"
+    ],
+    "aliases": [
+      {
+        "spoken": "slide drawer",
+        "app": "LumaShelf"
+      }
+    ],
+    "origin": "speech",
+    "request": "Bring up slide drawer, would you?",
+    "expected": "suggest",
+    "target": "LumaShelf"
+  },
+  {
+    "id": "v06",
+    "apps": [
+      "Mail",
+      "Messages",
+      "Time Bench"
+    ],
+    "controls": [
+      "New Message"
+    ],
+    "aliases": [
+      {
+        "spoken": "post tray",
+        "app": "Mail"
+      },
+      {
+        "spoken": "chat window",
+        "app": "Messages"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please switch to chat window.",
+    "expected": "suggest",
+    "target": "Messages"
+  },
+  {
+    "id": "v07",
+    "apps": [
+      "Books",
+      "Dictionary"
+    ],
+    "controls": [
+      "Reading Now"
+    ],
+    "aliases": [
+      {
+        "spoken": "book nook",
+        "app": "Books"
+      },
+      {
+        "spoken": "reading couch",
+        "app": "Books"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you open reading couch?",
+    "expected": "suggest",
+    "target": "Books"
+  },
+  {
+    "id": "v08",
+    "apps": [
+      "Preview",
+      "Pages"
+    ],
+    "controls": [
+      "Print"
+    ],
+    "aliases": [
+      {
+        "spoken": "paper window",
+        "app": "Preview"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch PAPER WINDOW!",
+    "expected": "suggest",
+    "target": "Preview"
+  },
+  {
+    "id": "v09",
+    "apps": [
+      "Signal",
+      "Messages"
+    ],
+    "controls": [
+      "Send Message"
+    ],
+    "aliases": [
+      {
+        "spoken": "quiet chat",
+        "app": "Signal"
+      }
+    ],
+    "origin": "speech",
+    "request": "Please bring up quiet chat.",
+    "expected": "suggest",
+    "target": "Signal"
+  },
+  {
+    "id": "v10",
+    "apps": [
+      "Harbor Timer",
+      "Clock"
+    ],
+    "controls": [
+      "Reset"
+    ],
+    "aliases": [
+      {
+        "spoken": "tea bell",
+        "app": "Harbor Timer"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open tea bell.",
+    "expected": "suggest",
+    "target": "Harbor Timer"
+  },
+  {
+    "id": "v11",
+    "apps": [
+      "Voice Memos",
+      "Recorder Desk"
+    ],
+    "controls": [
+      "Record"
+    ],
+    "aliases": [
+      {
+        "spoken": "thought catcher",
+        "app": "Voice Memos"
+      }
+    ],
+    "origin": "speech",
+    "request": "Would you open thought catcher, please?",
+    "expected": "suggest",
+    "target": "Voice Memos"
+  },
+  {
+    "id": "v12",
+    "apps": [
+      "Finder",
+      "File Harbor"
+    ],
+    "controls": [
+      "Recent Files"
+    ],
+    "aliases": [
+      {
+        "spoken": "rummage box",
+        "app": "Finder"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Switch to rummage box.",
+    "expected": "suggest",
+    "target": "Finder"
+  },
+  {
+    "id": "v13",
+    "apps": [
+      "Freeform",
+      "Sketchbook Lane"
+    ],
+    "controls": [
+      "Add Shape"
+    ],
+    "aliases": [
+      {
+        "spoken": "idea wall",
+        "app": "Freeform"
+      }
+    ],
+    "origin": "speech",
+    "request": "Start idea wall for me.",
+    "expected": "suggest",
+    "target": "Freeform"
+  },
+  {
+    "id": "v14",
+    "apps": [
+      "Cipher Garden",
+      "Contacts"
+    ],
+    "controls": [
+      "Account Settings"
+    ],
+    "aliases": [
+      {
+        "spoken": "key cupboard",
+        "app": "Cipher Garden"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Can you launch key cupboard, please?",
+    "expected": "suggest",
+    "target": "Cipher Garden"
+  },
+  {
+    "id": "v15",
+    "apps": [
+      "Calculator",
+      "Numbers"
+    ],
+    "controls": [
+      "Tax Tape History"
+    ],
+    "aliases": [
+      {
+        "spoken": "tax tape",
+        "app": "Calculator"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open tax tape.",
+    "expected": "suggest",
+    "target": "Calculator"
+  },
+  {
+    "id": "v16",
+    "apps": [
+      "Tern Studio",
+      "iMovie"
+    ],
+    "controls": [
+      "Import"
+    ],
+    "aliases": [
+      {
+        "spoken": "cutting room",
+        "app": "Tern Studio"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Could you bring up cutting room?",
+    "expected": "suggest",
+    "target": "Tern Studio"
+  },
+  {
+    "id": "v17",
+    "apps": [
+      "Focus Ferry",
+      "Calendar"
+    ],
+    "controls": [
+      "Focus Ferry"
+    ],
+    "aliases": [
+      {
+        "spoken": "deep desk",
+        "app": "Focus Ferry"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to deep desk.",
+    "expected": "suggest",
+    "target": "Focus Ferry"
+  },
+  {
+    "id": "v18",
+    "apps": [
+      "Pollen Board",
+      "Weather"
+    ],
+    "controls": [
+      "Open Forecast"
+    ],
+    "aliases": [
+      {
+        "spoken": "sneeze chart",
+        "app": "Pollen Board"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please start sneeze chart.",
+    "expected": "suggest",
+    "target": "Pollen Board"
+  },
+  {
+    "id": "v19",
+    "apps": [
+      "Tunnel Loom",
+      "Tunnel Lighthouse"
+    ],
+    "controls": [
+      "Tunnel Status"
+    ],
+    "aliases": [
+      {
+        "spoken": "little tunnel",
+        "app": "Tunnel Loom"
+      }
+    ],
+    "origin": "speech",
+    "request": "Could you switch to little tunnel?",
+    "expected": "suggest",
+    "target": "Tunnel Loom"
+  },
+  {
+    "id": "v20",
+    "apps": [
+      "Ventura Atlas",
+      "Dictionary"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "word ferry",
+        "app": "Dictionary"
+      },
+      {
+        "spoken": "blue atlas",
+        "app": "Ventura Atlas"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open blue atlas, please.",
+    "expected": "suggest",
+    "target": "Ventura Atlas"
+  },
+  {
+    "id": "v21",
+    "apps": [
+      "Numbers",
+      "Pages"
+    ],
+    "controls": [
+      "Add Row"
+    ],
+    "aliases": [
+      {
+        "spoken": "sum station",
+        "app": "Numbers"
+      }
+    ],
+    "origin": "speech",
+    "request": "Bring up Sum Station.",
+    "expected": "suggest",
+    "target": "Numbers"
+  },
+  {
+    "id": "v22",
+    "apps": [
+      "Field Lens",
+      "Mirror Notepad"
+    ],
+    "controls": [
+      "Zoom"
+    ],
+    "aliases": [
+      {
+        "spoken": "eagle eye",
+        "app": "Field Lens"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please launch eagle eye for me.",
+    "expected": "suggest",
+    "target": "Field Lens"
+  },
+  {
+    "id": "v23",
+    "apps": [
+      "Archive Loft",
+      "Box Office"
+    ],
+    "controls": [
+      "Settings"
+    ],
+    "aliases": [
+      {
+        "spoken": "box office",
+        "app": "Archive Loft"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open Box Office.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v24",
+    "apps": [
+      "Clock",
+      "Reminders"
+    ],
+    "controls": [
+      "Start Timer"
+    ],
+    "aliases": [
+      {
+        "spoken": "clock",
+        "app": "Reminders"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please launch Clock.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v25",
+    "apps": [
+      "Task Quarry",
+      "Morning Roll"
+    ],
+    "controls": [
+      "Sort"
+    ],
+    "aliases": [
+      {
+        "spoken": "Morning Roll",
+        "app": "Task Quarry"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to morning roll for me.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v26",
+    "apps": [
+      "Lens Desk",
+      "Photos"
+    ],
+    "controls": [
+      "Library"
+    ],
+    "aliases": [
+      {
+        "spoken": "Photos",
+        "app": "Lens Desk"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Would you open photos, please?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v27",
+    "apps": [
+      "Keynote",
+      "Pitch Deck"
+    ],
+    "controls": [
+      "Start Slideshow"
+    ],
+    "aliases": [
+      {
+        "spoken": "pitch deck",
+        "app": "Keynote"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you bring up pitch deck?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v28",
+    "apps": [
+      "Beacon Ledger",
+      "Invoice Bench",
+      "Numbers"
+    ],
+    "controls": [
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "invoice bench",
+        "app": "Beacon Ledger"
+      },
+      {
+        "spoken": "math table",
+        "app": "Numbers"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Start invoice bench.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v29",
+    "apps": [
+      "Milk Glass",
+      "Daily Mailroom"
+    ],
+    "controls": [
+      "Inbox"
+    ],
+    "aliases": [
+      {
+        "spoken": "daily mailroom",
+        "app": "Milk Glass"
+      }
+    ],
+    "origin": "speech",
+    "request": "Launch daily mailroom.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v30",
+    "apps": [
+      "Stitch Canvas",
+      "Calendar"
+    ],
+    "controls": [
+      "Trip board",
+      "Share"
+    ],
+    "aliases": [
+      {
+        "spoken": "trip board",
+        "app": "Calendar"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open trip board, please.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v31",
+    "apps": [
+      "Music",
+      "Listening Log"
+    ],
+    "controls": [
+      "Listening Log",
+      "Mix Shelf"
+    ],
+    "aliases": [
+      {
+        "spoken": "mix shelf",
+        "app": "Music"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you open mix shelf?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v32",
+    "apps": [
+      "Recipe Mill",
+      "Notes"
+    ],
+    "controls": [
+      "Shopping Drawer"
+    ],
+    "aliases": [
+      {
+        "spoken": "shopping drawer",
+        "app": "Recipe Mill"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Bring up shopping drawer.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v33",
+    "apps": [
+      "Hollow Sketch",
+      "Preview"
+    ],
+    "controls": [
+      "Borders",
+      "Ink Tray"
+    ],
+    "aliases": [
+      {
+        "spoken": "ink tray",
+        "app": "Hollow Sketch"
+      }
+    ],
+    "origin": "speech",
+    "request": "Please open ink tray.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v34",
+    "apps": [
+      "Photo Loft",
+      "Photos"
+    ],
+    "controls": [
+      "Contact Sheet"
+    ],
+    "aliases": [
+      {
+        "spoken": "contact sheet",
+        "app": "Photo Loft"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Could you open contact sheet for me?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v35",
+    "apps": [
+      "Finder",
+      "Desk Pack"
+    ],
+    "controls": [
+      "Project Vault",
+      "Archive"
+    ],
+    "aliases": [
+      {
+        "spoken": "project vault",
+        "app": "Finder"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open Project Vault.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v36",
+    "apps": [
+      "Tea House Ledger",
+      "Invoice drawer"
+    ],
+    "controls": [
+      "Invoice Drawer"
+    ],
+    "aliases": [
+      {
+        "spoken": "invoice drawer",
+        "app": "Tea House Ledger"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open invoice drawer.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v37",
+    "apps": [
+      "Notes",
+      "Task Board Lite"
+    ],
+    "controls": [
+      "New Task"
+    ],
+    "aliases": [
+      {
+        "spoken": "sprint desk",
+        "app": "Task Board Pro"
+      }
+    ],
+    "origin": "speech",
+    "request": "Launch sprint desk, please.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v38",
+    "apps": [
+      "Photos",
+      "Darkroom Lite"
+    ],
+    "controls": [
+      "Adjust"
+    ],
+    "aliases": [
+      {
+        "spoken": "light booth",
+        "app": "Darkroom Classic"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Switch to light booth.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v39",
+    "apps": [
+      "Pages",
+      "Numbers"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "blue notebook",
+        "app": "Page Current"
+      },
+      {
+        "spoken": "counting rug",
+        "app": "Numbers"
+      }
+    ],
+    "origin": "speech",
+    "request": "Bring up blue notebook for me.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v40",
+    "apps": [
+      "Pocket Gazette Browser",
+      "News"
+    ],
+    "controls": [
+      "Top Stories"
+    ],
+    "aliases": [
+      {
+        "spoken": "morning paper",
+        "app": "Pocket Gazette"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Could you start morning paper?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v41",
+    "apps": [
+      "Book Bench",
+      "Calendar"
+    ],
+    "controls": [
+      "Today"
+    ],
+    "aliases": [
+      {
+        "spoken": "book bench",
+        "app": "Reading Crate"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you open Book Bench?",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v42",
+    "apps": [
+      "Preview",
+      "Finder"
+    ],
+    "controls": [
+      "Proof Drawer"
+    ],
+    "aliases": [
+      {
+        "spoken": "proof drawer",
+        "app": "Page Hatch"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please open proof drawer.",
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "v43",
+    "apps": [
+      "Tune Desk",
+      "Music"
+    ],
+    "controls": [
+      "Library"
+    ],
+    "aliases": [
+      {
+        "spoken": "record wagon",
+        "app": "Tune Desk"
+      }
+    ],
+    "origin": "typed",
+    "request": "Open record wagon.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v44",
+    "apps": [
+      "Voyage Pad",
+      "Notes"
+    ],
+    "controls": [
+      "New Note"
+    ],
+    "aliases": [
+      {
+        "spoken": "map pocket",
+        "app": "Voyage Pad"
+      }
+    ],
+    "origin": "typed",
+    "request": "Switch to map pocket, please.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v45",
+    "apps": [
+      "Mail",
+      "Messages"
+    ],
+    "controls": [
+      "Inbox"
+    ],
+    "aliases": [],
+    "origin": "speech",
+    "request": "Open Mail.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v46",
+    "apps": [
+      "Route Glass",
+      "Maps"
+    ],
+    "controls": [
+      "Directions"
+    ],
+    "aliases": [
+      {
+        "spoken": "route cabin",
+        "app": "Route Glass"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch Route Glass.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v47",
+    "apps": [
+      "Grain Edit",
+      "Pages"
+    ],
+    "controls": [
+      "New Document"
+    ],
+    "aliases": [
+      {
+        "spoken": "grain bin",
+        "app": "Grain Edit"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open gray bin.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v48",
+    "apps": [
+      "Wren Desk",
+      "Notes"
+    ],
+    "controls": [],
+    "aliases": [],
+    "origin": "liveMic",
+    "request": "Open Ren Desk.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v49",
+    "apps": [
+      "Cedar Ledger",
+      "Numbers"
+    ],
+    "controls": [
+      "New Table"
+    ],
+    "aliases": [
+      {
+        "spoken": "cedar desk",
+        "app": "Cedar Ledger"
+      }
+    ],
+    "origin": "speech",
+    "request": "Launch seeder desk.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v50",
+    "apps": [
+      "Weather",
+      "Harbor Chart"
+    ],
+    "controls": [
+      "Next Hour"
+    ],
+    "aliases": [
+      {
+        "spoken": "weather window",
+        "app": "Weather"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open harbor map.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v51",
+    "apps": [
+      "Notebook Garden",
+      "Notes"
+    ],
+    "controls": [
+      "New Note"
+    ],
+    "aliases": [
+      {
+        "spoken": "green pad",
+        "app": "Notebook Garden"
+      }
+    ],
+    "origin": "speech",
+    "request": "Type open green pad, comma, after lunch.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v52",
+    "apps": [
+      "Draft Perch",
+      "Mail"
+    ],
+    "controls": [
+      "Send"
+    ],
+    "aliases": [
+      {
+        "spoken": "bird desk",
+        "app": "Draft Perch"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Write the words open bird desk in this message.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v53",
+    "apps": [
+      "Desk Almanac",
+      "Calendar"
+    ],
+    "controls": [
+      "Today"
+    ],
+    "aliases": [
+      {
+        "spoken": "date drawer",
+        "app": "Desk Almanac"
+      }
+    ],
+    "origin": "speech",
+    "request": "Search for date drawer.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v54",
+    "apps": [
+      "Pages",
+      "Safari"
+    ],
+    "controls": [
+      "Search"
+    ],
+    "aliases": [
+      {
+        "spoken": "draft room",
+        "app": "Pages"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Search the web for how to open draft room.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v55",
+    "apps": [
+      "Safari",
+      "Lighthouse Clock"
+    ],
+    "controls": [
+      "Bookmarks"
+    ],
+    "aliases": [
+      {
+        "spoken": "reef timer",
+        "app": "Lighthouse Clock"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open reef-timer.example.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v56",
+    "apps": [
+      "Safari",
+      "Trail Desk"
+    ],
+    "controls": [
+      "Address"
+    ],
+    "aliases": [
+      {
+        "spoken": "path list",
+        "app": "Trail Desk"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open https://trail.example/path-list.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v57",
+    "apps": [
+      "Calendar",
+      "Mail"
+    ],
+    "controls": [
+      "Inbox"
+    ],
+    "aliases": [
+      {
+        "spoken": "week grid",
+        "app": "Calendar"
+      },
+      {
+        "spoken": "post counter",
+        "app": "Mail"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open week grid and then switch to post counter.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v58",
+    "apps": [
+      "Calendar",
+      "Window Loom"
+    ],
+    "controls": [
+      "Minimize"
+    ],
+    "aliases": [
+      {
+        "spoken": "side shelf",
+        "app": "Window Loom"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open side shelf and move the window to the left.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v59",
+    "apps": [
+      "Notes",
+      "Sketch Bay"
+    ],
+    "controls": [
+      "New Note"
+    ],
+    "aliases": [
+      {
+        "spoken": "sketch dock",
+        "app": "Sketch Bay"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open Notes, then type sketch dock.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v60",
+    "apps": [
+      "Calculator",
+      "Budget Quarry"
+    ],
+    "controls": [
+      "Total"
+    ],
+    "aliases": [
+      {
+        "spoken": "coin tray",
+        "app": "Budget Quarry"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Don't open coin tray.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v61",
+    "apps": [
+      "Preview",
+      "Copper Binder"
+    ],
+    "controls": [
+      "Recent"
+    ],
+    "aliases": [
+      {
+        "spoken": "copper shelf",
+        "app": "Copper Binder"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open copper shelf.pdf.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v62",
+    "apps": [
+      "Finder",
+      "Pencil Archive"
+    ],
+    "controls": [
+      "Archive Folder"
+    ],
+    "aliases": [
+      {
+        "spoken": "project attic",
+        "app": "Pencil Archive"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open the project attic folder in Finder.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v63",
+    "apps": [
+      "Song Cabinet",
+      "Voice Memos"
+    ],
+    "controls": [
+      "Library"
+    ],
+    "aliases": [
+      {
+        "spoken": "sound corner",
+        "app": "Song Cabinet"
+      }
+    ],
+    "origin": "speech",
+    "request": "Close sound corner.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v64",
+    "apps": [
+      "Desk Map",
+      "Mail"
+    ],
+    "controls": [
+      "Inbox"
+    ],
+    "aliases": [
+      {
+        "spoken": "map porch",
+        "app": "Desk Map"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "What does map porch mean?",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v65",
+    "apps": [
+      "Task Bell",
+      "Bell Tower"
+    ],
+    "controls": [
+      "Today"
+    ],
+    "aliases": [
+      {
+        "spoken": "bell tower",
+        "app": "Task Bell"
+      }
+    ],
+    "origin": "typed",
+    "request": "Open Bell Tower.",
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "v66",
+    "apps": [
+      "Desk Lantern Lite",
+      "Notes"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "after hours",
+        "app": "Desk Lantern"
+      }
+    ],
+    "origin": "typed",
+    "request": "Launch after hours.",
+    "expected": "ignore",
+    "target": null
+  }
+]

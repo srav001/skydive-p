@@ -1,0 +1,6382 @@
+[
+  {
+    "id": "axfresh-06-02",
+    "app": "Photos",
+    "task": "make this a favorite",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Counterclockwise"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trash"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-13-01",
+    "app": "QuickTime Player",
+    "task": "watch this in a floating small window",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Enter Full Screen"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-03-04",
+    "app": "Calendar",
+    "task": "Show only weekdays",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Year"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Calendars"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Month"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Day"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-23-03",
+    "app": "Ardia — Google Sheets",
+    "task": "copy cell formatting to another cell",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Paint format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create a filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase decimal places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease decimal places"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert comment"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-20-05",
+    "app": "Ardia — Gmail",
+    "task": "show messages deferred for later",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Starred"
+      },
+      {
+        "role": "AXLink",
+        "label": "Snoozed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose"
+      },
+      {
+        "role": "AXLink",
+        "label": "Sent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Refresh"
+      },
+      {
+        "role": "AXButton",
+        "label": "More"
+      },
+      {
+        "role": "AXButton",
+        "label": "Google apps"
+      },
+      {
+        "role": "AXButton",
+        "label": "Advanced search options"
+      },
+      {
+        "role": "AXLink",
+        "label": "Drafts"
+      },
+      {
+        "role": "AXLink",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search mail"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-20-01",
+    "app": "Ardia — Gmail",
+    "task": "view messages I sent",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Starred"
+      },
+      {
+        "role": "AXLink",
+        "label": "Snoozed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose"
+      },
+      {
+        "role": "AXLink",
+        "label": "Sent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Refresh"
+      },
+      {
+        "role": "AXButton",
+        "label": "More"
+      },
+      {
+        "role": "AXButton",
+        "label": "Google apps"
+      },
+      {
+        "role": "AXButton",
+        "label": "Advanced search options"
+      },
+      {
+        "role": "AXLink",
+        "label": "Drafts"
+      },
+      {
+        "role": "AXLink",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search mail"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-18-04",
+    "app": "Ardia — Google Docs",
+    "task": "Change text color",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editing mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document name"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-04-04",
+    "app": "Notes",
+    "task": "Export this note as Word document",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Deleted"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attachment"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXRow",
+        "label": "On My Mac"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Text Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-21-04",
+    "app": "Ardia — Figma",
+    "task": "Export selected layer",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Design"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Dev Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape tools"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move tool"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-23-01",
+    "app": "Ardia — Google Sheets",
+    "task": "make these values display as percentages",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Paint format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create a filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase decimal places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease decimal places"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert comment"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-15-01",
+    "app": "Activity Monitor",
+    "task": "show network activity",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "More"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Memory"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Energy"
+      },
+      {
+        "role": "AXRow",
+        "label": "WindowServer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Disk"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "CPU"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRow",
+        "label": "Safari"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Network"
+      },
+      {
+        "role": "AXRow",
+        "label": "Finder"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "axfresh-23-02",
+    "app": "Ardia — Google Sheets",
+    "task": "add a filter to the data",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Paint format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create a filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase decimal places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease decimal places"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert comment"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-24-01",
+    "app": "Ardia — travel booking page",
+    "task": "look for flights with no stops",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Swap origin and destination"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Travelers"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search flights"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Cabin class"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Going to"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Leaving from"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Multi-city"
+      },
+      {
+        "role": "AXCheckBox",
+        "label": "Nonstop only"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "One way"
+      },
+      {
+        "role": "AXButton",
+        "label": "Departure date"
+      },
+      {
+        "role": "AXButton",
+        "label": "Return date"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Round trip"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-02-01",
+    "app": "Mail",
+    "task": "mark this message as junk",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "Move to"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Get Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-18-02",
+    "app": "Ardia — Google Docs",
+    "task": "share the document with someone",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editing mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document name"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-17-01",
+    "app": "Terminal",
+    "task": "create another terminal tab",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Close Tab — home"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — home"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close Tab — project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Minimize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Tab"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — project"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-02-05",
+    "app": "Mail",
+    "task": "answer everyone included in this email",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "Move to"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Get Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-09-03",
+    "app": "Numbers",
+    "task": "open the organize sidebar",
+    "elements": [
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-16-04",
+    "app": "Xcode",
+    "task": "Show source control navigator",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Run"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Report Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Test Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Find Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Run Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Inspectors"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Debug Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Issue Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Project Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Scheme"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Debug Area"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-01-04",
+    "app": "Finder",
+    "task": "Show hidden files",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "View as gallery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Downloads"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Action"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as list"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Group items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as icons"
+      },
+      {
+        "role": "AXRow",
+        "label": "Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as columns"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit tags"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-06-05",
+    "app": "Photos",
+    "task": "turn the image a quarter turn to the left",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Counterclockwise"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trash"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-24-02",
+    "app": "Ardia — travel booking page",
+    "task": "set the returning date",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Swap origin and destination"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Travelers"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search flights"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Cabin class"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Going to"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Leaving from"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Multi-city"
+      },
+      {
+        "role": "AXCheckBox",
+        "label": "Nonstop only"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "One way"
+      },
+      {
+        "role": "AXButton",
+        "label": "Departure date"
+      },
+      {
+        "role": "AXButton",
+        "label": "Return date"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Round trip"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "axfresh-20-03",
+    "app": "Ardia — Gmail",
+    "task": "show draft messages",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Starred"
+      },
+      {
+        "role": "AXLink",
+        "label": "Snoozed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose"
+      },
+      {
+        "role": "AXLink",
+        "label": "Sent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Refresh"
+      },
+      {
+        "role": "AXButton",
+        "label": "More"
+      },
+      {
+        "role": "AXButton",
+        "label": "Google apps"
+      },
+      {
+        "role": "AXButton",
+        "label": "Advanced search options"
+      },
+      {
+        "role": "AXLink",
+        "label": "Drafts"
+      },
+      {
+        "role": "AXLink",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search mail"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-22-05",
+    "app": "Ardia — Wikipedia",
+    "task": "take me to an article chosen by chance",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Talk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search"
+      },
+      {
+        "role": "AXLink",
+        "label": "Edit"
+      },
+      {
+        "role": "AXLink",
+        "label": "Main page"
+      },
+      {
+        "role": "AXLink",
+        "label": "Article"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Languages"
+      },
+      {
+        "role": "AXLink",
+        "label": "View history"
+      },
+      {
+        "role": "AXLink",
+        "label": "Read"
+      },
+      {
+        "role": "AXLink",
+        "label": "Random article"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Wikipedia"
+      },
+      {
+        "role": "AXLink",
+        "label": "Current events"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Tools"
+      },
+      {
+        "role": "AXLink",
+        "label": "Contents"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-22-01",
+    "app": "Ardia — Wikipedia",
+    "task": "look at the article revisions",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Talk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search"
+      },
+      {
+        "role": "AXLink",
+        "label": "Edit"
+      },
+      {
+        "role": "AXLink",
+        "label": "Main page"
+      },
+      {
+        "role": "AXLink",
+        "label": "Article"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Languages"
+      },
+      {
+        "role": "AXLink",
+        "label": "View history"
+      },
+      {
+        "role": "AXLink",
+        "label": "Read"
+      },
+      {
+        "role": "AXLink",
+        "label": "Random article"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Wikipedia"
+      },
+      {
+        "role": "AXLink",
+        "label": "Current events"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Tools"
+      },
+      {
+        "role": "AXLink",
+        "label": "Contents"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-17-02",
+    "app": "Terminal",
+    "task": "switch to my home shell tab",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Close Tab — home"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — home"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close Tab — project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Minimize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Tab"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — project"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-15-05",
+    "app": "Activity Monitor",
+    "task": "find which apps are using the most power",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "More"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Memory"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Energy"
+      },
+      {
+        "role": "AXRow",
+        "label": "WindowServer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Disk"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "CPU"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRow",
+        "label": "Safari"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Network"
+      },
+      {
+        "role": "AXRow",
+        "label": "Finder"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-23-05",
+    "app": "Ardia — Google Sheets",
+    "task": "show more digits after the decimal point",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Paint format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create a filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase decimal places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease decimal places"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert comment"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-14-05",
+    "app": "Disk Utility",
+    "task": "make the volume unavailable for file access without physically unplugging it",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXRow",
+        "label": "Macintosh HD"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXRow",
+        "label": "External Media"
+      },
+      {
+        "role": "AXRow",
+        "label": "Archive SSD"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-18-03",
+    "app": "Ardia — Google Docs",
+    "task": "make this text italic",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editing mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document name"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-01-01",
+    "app": "Finder",
+    "task": "go to Downloads",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "View as gallery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Downloads"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Action"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as list"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Group items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as icons"
+      },
+      {
+        "role": "AXRow",
+        "label": "Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as columns"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit tags"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-20-04",
+    "app": "Ardia — Gmail",
+    "task": "Open Spam",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Starred"
+      },
+      {
+        "role": "AXLink",
+        "label": "Snoozed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose"
+      },
+      {
+        "role": "AXLink",
+        "label": "Sent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Refresh"
+      },
+      {
+        "role": "AXButton",
+        "label": "More"
+      },
+      {
+        "role": "AXButton",
+        "label": "Google apps"
+      },
+      {
+        "role": "AXButton",
+        "label": "Advanced search options"
+      },
+      {
+        "role": "AXLink",
+        "label": "Drafts"
+      },
+      {
+        "role": "AXLink",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search mail"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-19-01",
+    "app": "Ardia — GitHub pull request",
+    "task": "read the modified files",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Commits"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Checks"
+      },
+      {
+        "role": "AXLink",
+        "label": "Files changed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Review changes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Subscribe"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Conversation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit title"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy link"
+      },
+      {
+        "role": "AXButton",
+        "label": "<> Code"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-08-05",
+    "app": "Pages",
+    "task": "open the controls for the whole document rather than its selected content",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-22-02",
+    "app": "Ardia — Wikipedia",
+    "task": "choose another language",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Talk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search"
+      },
+      {
+        "role": "AXLink",
+        "label": "Edit"
+      },
+      {
+        "role": "AXLink",
+        "label": "Main page"
+      },
+      {
+        "role": "AXLink",
+        "label": "Article"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Languages"
+      },
+      {
+        "role": "AXLink",
+        "label": "View history"
+      },
+      {
+        "role": "AXLink",
+        "label": "Read"
+      },
+      {
+        "role": "AXLink",
+        "label": "Random article"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Wikipedia"
+      },
+      {
+        "role": "AXLink",
+        "label": "Current events"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Tools"
+      },
+      {
+        "role": "AXLink",
+        "label": "Contents"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-22-04",
+    "app": "Ardia — Wikipedia",
+    "task": "Download as PDF",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Talk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search"
+      },
+      {
+        "role": "AXLink",
+        "label": "Edit"
+      },
+      {
+        "role": "AXLink",
+        "label": "Main page"
+      },
+      {
+        "role": "AXLink",
+        "label": "Article"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Languages"
+      },
+      {
+        "role": "AXLink",
+        "label": "View history"
+      },
+      {
+        "role": "AXLink",
+        "label": "Read"
+      },
+      {
+        "role": "AXLink",
+        "label": "Random article"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Wikipedia"
+      },
+      {
+        "role": "AXLink",
+        "label": "Current events"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Tools"
+      },
+      {
+        "role": "AXLink",
+        "label": "Contents"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-01-02",
+    "app": "Finder",
+    "task": "arrange the items into groups",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "View as gallery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Downloads"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Action"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as list"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Group items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as icons"
+      },
+      {
+        "role": "AXRow",
+        "label": "Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as columns"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit tags"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-05-01",
+    "app": "Reminders",
+    "task": "see reminders already finished",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Show List Info"
+      },
+      {
+        "role": "AXRow",
+        "label": "Scheduled"
+      },
+      {
+        "role": "AXRow",
+        "label": "Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXRow",
+        "label": "Flagged"
+      },
+      {
+        "role": "AXRow",
+        "label": "Today"
+      },
+      {
+        "role": "AXRow",
+        "label": "All"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-04-02",
+    "app": "Notes",
+    "task": "share this note",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Deleted"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attachment"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXRow",
+        "label": "On My Mac"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Text Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-24-03",
+    "app": "Ardia — travel booking page",
+    "task": "switch the search to a one-way trip",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Swap origin and destination"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Travelers"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search flights"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Cabin class"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Going to"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Leaving from"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Multi-city"
+      },
+      {
+        "role": "AXCheckBox",
+        "label": "Nonstop only"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "One way"
+      },
+      {
+        "role": "AXButton",
+        "label": "Departure date"
+      },
+      {
+        "role": "AXButton",
+        "label": "Return date"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Round trip"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-20-02",
+    "app": "Ardia — Gmail",
+    "task": "look for mail with filters like sender and date",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Starred"
+      },
+      {
+        "role": "AXLink",
+        "label": "Snoozed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Compose"
+      },
+      {
+        "role": "AXLink",
+        "label": "Sent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Refresh"
+      },
+      {
+        "role": "AXButton",
+        "label": "More"
+      },
+      {
+        "role": "AXButton",
+        "label": "Google apps"
+      },
+      {
+        "role": "AXButton",
+        "label": "Advanced search options"
+      },
+      {
+        "role": "AXLink",
+        "label": "Drafts"
+      },
+      {
+        "role": "AXLink",
+        "label": "Inbox"
+      },
+      {
+        "role": "AXButton",
+        "label": "Settings"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search mail"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-17-03",
+    "app": "Terminal",
+    "task": "minimize the window",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Close Tab — home"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — home"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close Tab — project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Minimize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Tab"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — project"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-13-05",
+    "app": "QuickTime Player",
+    "task": "skip rapidly backward through the current movie",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Enter Full Screen"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-08-01",
+    "app": "Pages",
+    "task": "insert a chart",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-15-04",
+    "app": "Activity Monitor",
+    "task": "Show GPU History",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "More"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Memory"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Energy"
+      },
+      {
+        "role": "AXRow",
+        "label": "WindowServer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Disk"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "CPU"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRow",
+        "label": "Safari"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Network"
+      },
+      {
+        "role": "AXRow",
+        "label": "Finder"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-05-04",
+    "app": "Reminders",
+    "task": "Open the Recently Deleted list",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Show List Info"
+      },
+      {
+        "role": "AXRow",
+        "label": "Scheduled"
+      },
+      {
+        "role": "AXRow",
+        "label": "Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXRow",
+        "label": "Flagged"
+      },
+      {
+        "role": "AXRow",
+        "label": "Today"
+      },
+      {
+        "role": "AXRow",
+        "label": "All"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-21-03",
+    "app": "Ardia — Figma",
+    "task": "switch to the developer handoff view",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Design"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Dev Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape tools"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move tool"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-13-04",
+    "app": "QuickTime Player",
+    "task": "Trim the movie",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Enter Full Screen"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-04-05",
+    "app": "Notes",
+    "task": "add a grid of rows and columns to the note",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Deleted"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attachment"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXRow",
+        "label": "On My Mac"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Text Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-04-01",
+    "app": "Notes",
+    "task": "insert a checklist of tasks",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Deleted"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attachment"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXRow",
+        "label": "On My Mac"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Text Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-03-01",
+    "app": "Calendar",
+    "task": "switch to month view",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Year"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Calendars"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Month"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Day"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-06-04",
+    "app": "Photos",
+    "task": "Turn the photo clockwise",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Counterclockwise"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trash"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-11-05",
+    "app": "System Settings",
+    "task": "change what appears in the menu bar and control center",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXRow",
+        "label": "Battery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Displays"
+      },
+      {
+        "role": "AXRow",
+        "label": "Siri & Spotlight"
+      },
+      {
+        "role": "AXRow",
+        "label": "Screen Saver"
+      },
+      {
+        "role": "AXRow",
+        "label": "Control Center"
+      },
+      {
+        "role": "AXRow",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXRow",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXRow",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRow",
+        "label": "Wallpaper"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-14-01",
+    "app": "Disk Utility",
+    "task": "check the disk for errors",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXRow",
+        "label": "Macintosh HD"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXRow",
+        "label": "External Media"
+      },
+      {
+        "role": "AXRow",
+        "label": "Archive SSD"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-03-05",
+    "app": "Calendar",
+    "task": "move one period later in the current view",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Year"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Calendars"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Month"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Day"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-01-03",
+    "app": "Finder",
+    "task": "show the files in a list",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "View as gallery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Downloads"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Action"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as list"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Group items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as icons"
+      },
+      {
+        "role": "AXRow",
+        "label": "Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as columns"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit tags"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-09-02",
+    "app": "Numbers",
+    "task": "insert a text box",
+    "elements": [
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-16-03",
+    "app": "Xcode",
+    "task": "choose a different simulator",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Run"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Report Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Test Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Find Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Run Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Inspectors"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Debug Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Issue Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Project Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Scheme"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Debug Area"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-01-05",
+    "app": "Finder",
+    "task": "return to the folder I just came from",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "View as gallery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Downloads"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Action"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as list"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Group items"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as icons"
+      },
+      {
+        "role": "AXRow",
+        "label": "Documents"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "View as columns"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit tags"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-14-02",
+    "app": "Disk Utility",
+    "task": "show details about the selected volume",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXRow",
+        "label": "Macintosh HD"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXRow",
+        "label": "External Media"
+      },
+      {
+        "role": "AXRow",
+        "label": "Archive SSD"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-07-03",
+    "app": "Preview",
+    "task": "make page appear smaller",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-16-01",
+    "app": "Xcode",
+    "task": "bring up test list",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Run"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Report Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Test Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Find Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Run Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Inspectors"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Debug Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Issue Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Project Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Scheme"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Debug Area"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-11-01",
+    "app": "System Settings",
+    "task": "change the desktop background",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXRow",
+        "label": "Battery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Displays"
+      },
+      {
+        "role": "AXRow",
+        "label": "Siri & Spotlight"
+      },
+      {
+        "role": "AXRow",
+        "label": "Screen Saver"
+      },
+      {
+        "role": "AXRow",
+        "label": "Control Center"
+      },
+      {
+        "role": "AXRow",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXRow",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXRow",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRow",
+        "label": "Wallpaper"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "axfresh-13-03",
+    "app": "QuickTime Player",
+    "task": "adjust the playback volume",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Enter Full Screen"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-08-04",
+    "app": "Pages",
+    "task": "Accept all tracked changes",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-24-04",
+    "app": "Ardia — travel booking page",
+    "task": "Search for hotels",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Swap origin and destination"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Travelers"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search flights"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Cabin class"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Going to"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Leaving from"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Multi-city"
+      },
+      {
+        "role": "AXCheckBox",
+        "label": "Nonstop only"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "One way"
+      },
+      {
+        "role": "AXButton",
+        "label": "Departure date"
+      },
+      {
+        "role": "AXButton",
+        "label": "Return date"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Round trip"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-02-02",
+    "app": "Mail",
+    "task": "write an email",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "Move to"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Get Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-15-02",
+    "app": "Activity Monitor",
+    "task": "search for a process",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "More"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Memory"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Energy"
+      },
+      {
+        "role": "AXRow",
+        "label": "WindowServer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Disk"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "CPU"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRow",
+        "label": "Safari"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Network"
+      },
+      {
+        "role": "AXRow",
+        "label": "Finder"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-19-03",
+    "app": "Ardia — GitHub pull request",
+    "task": "change the title",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Commits"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Checks"
+      },
+      {
+        "role": "AXLink",
+        "label": "Files changed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Review changes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Subscribe"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Conversation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit title"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy link"
+      },
+      {
+        "role": "AXButton",
+        "label": "<> Code"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-19-02",
+    "app": "Ardia — GitHub pull request",
+    "task": "show build and automation statuses",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Commits"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Checks"
+      },
+      {
+        "role": "AXLink",
+        "label": "Files changed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Review changes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Subscribe"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Conversation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit title"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy link"
+      },
+      {
+        "role": "AXButton",
+        "label": "<> Code"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-17-05",
+    "app": "Terminal",
+    "task": "dismiss the project shell tab without closing the window",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Close Tab — home"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — home"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close Tab — project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Minimize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Tab"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — project"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-21-05",
+    "app": "Ardia — Figma",
+    "task": "pan around the canvas without selecting objects",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Design"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Dev Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape tools"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move tool"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-18-05",
+    "app": "Ardia — Google Docs",
+    "task": "reapply the edit I just undid",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editing mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document name"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-11-03",
+    "app": "System Settings",
+    "task": "show the privacy controls",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXRow",
+        "label": "Battery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Displays"
+      },
+      {
+        "role": "AXRow",
+        "label": "Siri & Spotlight"
+      },
+      {
+        "role": "AXRow",
+        "label": "Screen Saver"
+      },
+      {
+        "role": "AXRow",
+        "label": "Control Center"
+      },
+      {
+        "role": "AXRow",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXRow",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXRow",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRow",
+        "label": "Wallpaper"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-11-02",
+    "app": "System Settings",
+    "task": "open battery settings",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXRow",
+        "label": "Battery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Displays"
+      },
+      {
+        "role": "AXRow",
+        "label": "Siri & Spotlight"
+      },
+      {
+        "role": "AXRow",
+        "label": "Screen Saver"
+      },
+      {
+        "role": "AXRow",
+        "label": "Control Center"
+      },
+      {
+        "role": "AXRow",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXRow",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXRow",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRow",
+        "label": "Wallpaper"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-15-03",
+    "app": "Activity Monitor",
+    "task": "select WindowServer",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "More"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Memory"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Energy"
+      },
+      {
+        "role": "AXRow",
+        "label": "WindowServer"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspect"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Disk"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "CPU"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRow",
+        "label": "Safari"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Network"
+      },
+      {
+        "role": "AXRow",
+        "label": "Finder"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-05-05",
+    "app": "Reminders",
+    "task": "see upcoming reminders that have dates",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Show List Info"
+      },
+      {
+        "role": "AXRow",
+        "label": "Scheduled"
+      },
+      {
+        "role": "AXRow",
+        "label": "Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXRow",
+        "label": "Flagged"
+      },
+      {
+        "role": "AXRow",
+        "label": "Today"
+      },
+      {
+        "role": "AXRow",
+        "label": "All"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "id": "axfresh-13-02",
+    "app": "QuickTime Player",
+    "task": "start the movie",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Enter Full Screen"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Fast Forward"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Playback Position"
+      },
+      {
+        "role": "AXButton",
+        "label": "Picture in Picture"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rewind"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-24-05",
+    "app": "Ardia — travel booking page",
+    "task": "reverse the outbound and inbound airports",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Swap origin and destination"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Travelers"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search flights"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Cabin class"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Going to"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Leaving from"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Multi-city"
+      },
+      {
+        "role": "AXCheckBox",
+        "label": "Nonstop only"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "One way"
+      },
+      {
+        "role": "AXButton",
+        "label": "Departure date"
+      },
+      {
+        "role": "AXButton",
+        "label": "Return date"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Round trip"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-17-04",
+    "app": "Terminal",
+    "task": "Open a new window",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Close Tab — home"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — home"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close Tab — project"
+      },
+      {
+        "role": "AXButton",
+        "label": "Minimize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Tab"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "zsh — project"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-10-02",
+    "app": "Keynote",
+    "task": "create a new slide",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-02-03",
+    "app": "Mail",
+    "task": "move this email to another mailbox",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "Move to"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Get Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-11-04",
+    "app": "System Settings",
+    "task": "Open Bluetooth settings",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Appearance"
+      },
+      {
+        "role": "AXRow",
+        "label": "Battery"
+      },
+      {
+        "role": "AXRow",
+        "label": "Displays"
+      },
+      {
+        "role": "AXRow",
+        "label": "Siri & Spotlight"
+      },
+      {
+        "role": "AXRow",
+        "label": "Screen Saver"
+      },
+      {
+        "role": "AXRow",
+        "label": "Control Center"
+      },
+      {
+        "role": "AXRow",
+        "label": "Desktop & Dock"
+      },
+      {
+        "role": "AXRow",
+        "label": "Privacy & Security"
+      },
+      {
+        "role": "AXRow",
+        "label": "Accessibility"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXRow",
+        "label": "Wallpaper"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-09-01",
+    "app": "Numbers",
+    "task": "make another worksheet",
+    "elements": [
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-12-02",
+    "app": "Music",
+    "task": "show albums",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Added"
+      },
+      {
+        "role": "AXRow",
+        "label": "Artists"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXRow",
+        "label": "Songs"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXRow",
+        "label": "Albums"
+      },
+      {
+        "role": "AXButton",
+        "label": "Playing Next"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-03-02",
+    "app": "Calendar",
+    "task": "jump to the current date",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Year"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Calendars"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Month"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Day"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-14-03",
+    "app": "Disk Utility",
+    "task": "select Archive SSD",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXRow",
+        "label": "Macintosh HD"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXRow",
+        "label": "External Media"
+      },
+      {
+        "role": "AXRow",
+        "label": "Archive SSD"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-19-04",
+    "app": "Ardia — GitHub pull request",
+    "task": "Convert to draft",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Commits"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Checks"
+      },
+      {
+        "role": "AXLink",
+        "label": "Files changed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Review changes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Subscribe"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Conversation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit title"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy link"
+      },
+      {
+        "role": "AXButton",
+        "label": "<> Code"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-18-01",
+    "app": "Ardia — Google Docs",
+    "task": "add a hyperlink",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Editing mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Styles"
+      },
+      {
+        "role": "AXButton",
+        "label": "Bold"
+      },
+      {
+        "role": "AXButton",
+        "label": "Underline"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Document name"
+      },
+      {
+        "role": "AXButton",
+        "label": "Italic"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "axfresh-09-04",
+    "app": "Numbers",
+    "task": "Rename this sheet",
+    "elements": [
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-16-05",
+    "app": "Xcode",
+    "task": "find warnings and errors reported by the build",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Run"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Report Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Test Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Find Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Run Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Inspectors"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Debug Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Issue Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Project Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Scheme"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Debug Area"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-06-03",
+    "app": "Photos",
+    "task": "magnify the photo",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Counterclockwise"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trash"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-14-04",
+    "app": "Disk Utility",
+    "task": "Create a disk image",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "First Aid"
+      },
+      {
+        "role": "AXButton",
+        "label": "Unmount"
+      },
+      {
+        "role": "AXButton",
+        "label": "Partition"
+      },
+      {
+        "role": "AXRow",
+        "label": "Macintosh HD"
+      },
+      {
+        "role": "AXButton",
+        "label": "Erase"
+      },
+      {
+        "role": "AXRow",
+        "label": "External Media"
+      },
+      {
+        "role": "AXRow",
+        "label": "Archive SSD"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Restore"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-05-02",
+    "app": "Reminders",
+    "task": "create another list",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Show List Info"
+      },
+      {
+        "role": "AXRow",
+        "label": "Scheduled"
+      },
+      {
+        "role": "AXRow",
+        "label": "Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXRow",
+        "label": "Flagged"
+      },
+      {
+        "role": "AXRow",
+        "label": "Today"
+      },
+      {
+        "role": "AXRow",
+        "label": "All"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-10-05",
+    "app": "Keynote",
+    "task": "insert a geometric object",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-08-02",
+    "app": "Pages",
+    "task": "make another page",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-19-05",
+    "app": "Ardia — GitHub pull request",
+    "task": "get notifications when this pull request is updated",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Commits"
+      },
+      {
+        "role": "AXButton",
+        "label": "Merge pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Checks"
+      },
+      {
+        "role": "AXLink",
+        "label": "Files changed"
+      },
+      {
+        "role": "AXButton",
+        "label": "Review changes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Subscribe"
+      },
+      {
+        "role": "AXButton",
+        "label": "Close pull request"
+      },
+      {
+        "role": "AXLink",
+        "label": "Conversation"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit title"
+      },
+      {
+        "role": "AXButton",
+        "label": "Copy link"
+      },
+      {
+        "role": "AXButton",
+        "label": "<> Code"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-10-04",
+    "app": "Keynote",
+    "task": "Record slideshow narration",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-03-03",
+    "app": "Calendar",
+    "task": "add an appointment",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Year"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Week"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Calendars"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Event"
+      },
+      {
+        "role": "AXButton",
+        "label": "Today"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Month"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Day"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-06-01",
+    "app": "Photos",
+    "task": "show details about the current photo",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Info"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Counterclockwise"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Edit"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      },
+      {
+        "role": "AXButton",
+        "label": "Trash"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Back"
+      },
+      {
+        "role": "AXButton",
+        "label": "Favorite"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-02-04",
+    "app": "Mail",
+    "task": "Schedule this message for tomorrow",
+    "elements": [
+      {
+        "role": "AXMenuButton",
+        "label": "Move to"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Flag"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Forward"
+      },
+      {
+        "role": "AXButton",
+        "label": "Get Mail"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Message"
+      },
+      {
+        "role": "AXButton",
+        "label": "Junk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete"
+      },
+      {
+        "role": "AXButton",
+        "label": "Reply All"
+      },
+      {
+        "role": "AXButton",
+        "label": "Archive"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-16-02",
+    "app": "Xcode",
+    "task": "stop the running app",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Run"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Report Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Stop"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Test Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Find Navigator"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Run Destination"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Inspectors"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Debug Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Issue Navigator"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Project Navigator"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Scheme"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Debug Area"
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "id": "axfresh-08-03",
+    "app": "Pages",
+    "task": "leave a comment",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Document"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Collaborate"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-07-04",
+    "app": "Preview",
+    "task": "Rotate right",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-04-03",
+    "app": "Notes",
+    "task": "change the formatting of the text",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Deleted"
+      },
+      {
+        "role": "AXButton",
+        "label": "Checklist"
+      },
+      {
+        "role": "AXButton",
+        "label": "Attachment"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share Note"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXRow",
+        "label": "On My Mac"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Notes"
+      },
+      {
+        "role": "AXButton",
+        "label": "Delete Note"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Text Style"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Folders"
+      }
+    ],
+    "expected": 9
+  },
+  {
+    "id": "axfresh-22-03",
+    "app": "Ardia — Wikipedia",
+    "task": "open the discussion page",
+    "elements": [
+      {
+        "role": "AXLink",
+        "label": "Talk"
+      },
+      {
+        "role": "AXButton",
+        "label": "Search"
+      },
+      {
+        "role": "AXLink",
+        "label": "Edit"
+      },
+      {
+        "role": "AXLink",
+        "label": "Main page"
+      },
+      {
+        "role": "AXLink",
+        "label": "Article"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Languages"
+      },
+      {
+        "role": "AXLink",
+        "label": "View history"
+      },
+      {
+        "role": "AXLink",
+        "label": "Read"
+      },
+      {
+        "role": "AXLink",
+        "label": "Random article"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search Wikipedia"
+      },
+      {
+        "role": "AXLink",
+        "label": "Current events"
+      },
+      {
+        "role": "AXMenuButton",
+        "label": "Tools"
+      },
+      {
+        "role": "AXLink",
+        "label": "Contents"
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "id": "axfresh-07-05",
+    "app": "Preview",
+    "task": "bring up information about the PDF itself",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-23-04",
+    "app": "Ardia — Google Sheets",
+    "task": "Create a pivot table",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Paint format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Print"
+      },
+      {
+        "role": "AXButton",
+        "label": "Create a filter"
+      },
+      {
+        "role": "AXButton",
+        "label": "Increase decimal places"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as percent"
+      },
+      {
+        "role": "AXButton",
+        "label": "Decrease decimal places"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "More formats"
+      },
+      {
+        "role": "AXButton",
+        "label": "Undo"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format as currency"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert link"
+      },
+      {
+        "role": "AXButton",
+        "label": "Insert comment"
+      },
+      {
+        "role": "AXPopUpButton",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Redo"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-12-04",
+    "app": "Music",
+    "task": "Add song to favorite",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Added"
+      },
+      {
+        "role": "AXRow",
+        "label": "Artists"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXRow",
+        "label": "Songs"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXRow",
+        "label": "Albums"
+      },
+      {
+        "role": "AXButton",
+        "label": "Playing Next"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      }
+    ],
+    "expected": null
+  },
+  {
+    "id": "axfresh-09-05",
+    "app": "Numbers",
+    "task": "insert a graphic that summarizes values visually",
+    "elements": [
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Sheet"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXButton",
+        "label": "Organize"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-05-03",
+    "app": "Reminders",
+    "task": "show flagged tasks",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Show List Info"
+      },
+      {
+        "role": "AXRow",
+        "label": "Scheduled"
+      },
+      {
+        "role": "AXRow",
+        "label": "Completed"
+      },
+      {
+        "role": "AXButton",
+        "label": "New Reminder"
+      },
+      {
+        "role": "AXRow",
+        "label": "Flagged"
+      },
+      {
+        "role": "AXRow",
+        "label": "Today"
+      },
+      {
+        "role": "AXRow",
+        "label": "All"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add List"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-12-01",
+    "app": "Music",
+    "task": "display song words",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Added"
+      },
+      {
+        "role": "AXRow",
+        "label": "Artists"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXRow",
+        "label": "Songs"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXRow",
+        "label": "Albums"
+      },
+      {
+        "role": "AXButton",
+        "label": "Playing Next"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-21-01",
+    "app": "Ardia — Figma",
+    "task": "present the design prototype",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Design"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Dev Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape tools"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move tool"
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "axfresh-10-01",
+    "app": "Keynote",
+    "task": "begin presenting",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "axfresh-21-02",
+    "app": "Ardia — Figma",
+    "task": "make a new text layer",
+    "elements": [
+      {
+        "role": "AXRadioButton",
+        "label": "Design"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Hand tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Prototype"
+      },
+      {
+        "role": "AXButton",
+        "label": "Resources"
+      },
+      {
+        "role": "AXButton",
+        "label": "Pen tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Present"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment tool"
+      },
+      {
+        "role": "AXRadioButton",
+        "label": "Dev Mode"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shape tools"
+      },
+      {
+        "role": "AXButton",
+        "label": "Frame tool"
+      },
+      {
+        "role": "AXButton",
+        "label": "Move tool"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-07-02",
+    "app": "Preview",
+    "task": "read the next page",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 5
+  },
+  {
+    "id": "axfresh-12-03",
+    "app": "Music",
+    "task": "play the upcoming track immediately",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Added"
+      },
+      {
+        "role": "AXRow",
+        "label": "Artists"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXRow",
+        "label": "Songs"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXRow",
+        "label": "Albums"
+      },
+      {
+        "role": "AXButton",
+        "label": "Playing Next"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "id": "axfresh-07-01",
+    "app": "Preview",
+    "task": "show the markup tools",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Zoom Out"
+      },
+      {
+        "role": "AXButton",
+        "label": "Rotate Left"
+      },
+      {
+        "role": "AXButton",
+        "label": "Sidebar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Inspector"
+      },
+      {
+        "role": "AXButton",
+        "label": "Share"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Show Markup Toolbar"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Page"
+      },
+      {
+        "role": "AXButton",
+        "label": "Highlight"
+      },
+      {
+        "role": "AXTextField",
+        "label": "Search"
+      },
+      {
+        "role": "AXButton",
+        "label": "Zoom In"
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "id": "axfresh-12-05",
+    "app": "Music",
+    "task": "mix up the playback order",
+    "elements": [
+      {
+        "role": "AXRow",
+        "label": "Recently Added"
+      },
+      {
+        "role": "AXRow",
+        "label": "Artists"
+      },
+      {
+        "role": "AXButton",
+        "label": "Previous Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Next Track"
+      },
+      {
+        "role": "AXButton",
+        "label": "Shuffle"
+      },
+      {
+        "role": "AXButton",
+        "label": "Lyrics"
+      },
+      {
+        "role": "AXRow",
+        "label": "Songs"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Volume"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play"
+      },
+      {
+        "role": "AXRow",
+        "label": "Albums"
+      },
+      {
+        "role": "AXButton",
+        "label": "Playing Next"
+      },
+      {
+        "role": "AXButton",
+        "label": "Repeat"
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "id": "axfresh-10-03",
+    "app": "Keynote",
+    "task": "open animation settings",
+    "elements": [
+      {
+        "role": "AXButton",
+        "label": "Shape"
+      },
+      {
+        "role": "AXButton",
+        "label": "Format"
+      },
+      {
+        "role": "AXButton",
+        "label": "Add Slide"
+      },
+      {
+        "role": "AXButton",
+        "label": "Animate"
+      },
+      {
+        "role": "AXButton",
+        "label": "Media"
+      },
+      {
+        "role": "AXButton",
+        "label": "Text"
+      },
+      {
+        "role": "AXButton",
+        "label": "View"
+      },
+      {
+        "role": "AXButton",
+        "label": "Comment"
+      },
+      {
+        "role": "AXButton",
+        "label": "Play Slideshow"
+      },
+      {
+        "role": "AXButton",
+        "label": "Table"
+      },
+      {
+        "role": "AXSlider",
+        "label": "Zoom"
+      },
+      {
+        "role": "AXButton",
+        "label": "Chart"
+      }
+    ],
+    "expected": 3
+  }
+]

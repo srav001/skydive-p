@@ -1,0 +1,170 @@
+[
+  {
+    "phrase": "Move over one tab to the right",
+    "intent": "nextTab"
+  },
+  {
+    "phrase": "Make everything on this page bigger",
+    "intent": "zoomIn"
+  },
+  {
+    "phrase": "Can you go forward again in the browser",
+    "intent": "forward"
+  },
+  {
+    "phrase": "The address bar looks different today",
+    "intent": "none"
+  },
+  {
+    "phrase": "Zoom out a little",
+    "intent": "zoomOut"
+  },
+  {
+    "phrase": "Take me to the page I was just on",
+    "intent": "back"
+  },
+  {
+    "phrase": "Let me type in a web address",
+    "intent": "address"
+  },
+  {
+    "phrase": "Reset the zoom",
+    "intent": "resetZoom"
+  },
+  {
+    "phrase": "Scroll up please",
+    "intent": "up"
+  },
+  {
+    "phrase": "I can see the bottom of the page now",
+    "intent": "none"
+  },
+  {
+    "phrase": "I didn't mean to close that window",
+    "intent": "none"
+  },
+  {
+    "phrase": "Zoom in on this page",
+    "intent": "zoomIn"
+  },
+  {
+    "phrase": "Put the page back to its normal size",
+    "intent": "resetZoom"
+  },
+  {
+    "phrase": "Don't scroll down yet",
+    "intent": "none"
+  },
+  {
+    "phrase": "Bring back the last tab I closed",
+    "intent": "reopenTab"
+  },
+  {
+    "phrase": "Go back a page",
+    "intent": "back"
+  },
+  {
+    "phrase": "I'm not ready to go back",
+    "intent": "none"
+  },
+  {
+    "phrase": "I think the print is big enough",
+    "intent": "none"
+  },
+  {
+    "phrase": "Scroll down for me",
+    "intent": "down"
+  },
+  {
+    "phrase": "Jump to the top of the page",
+    "intent": "top"
+  },
+  {
+    "phrase": "Switch to the previous tab",
+    "intent": "previousTab"
+  },
+  {
+    "phrase": "That picture at the top is lovely",
+    "intent": "none"
+  },
+  {
+    "phrase": "I wonder what happens next",
+    "intent": "none"
+  },
+  {
+    "phrase": "I opened a new tab earlier",
+    "intent": "none"
+  },
+  {
+    "phrase": "Can you make the page look smaller",
+    "intent": "zoomOut"
+  },
+  {
+    "phrase": "Open a new tab",
+    "intent": "newTab"
+  },
+  {
+    "phrase": "I'm still reading this part",
+    "intent": "none"
+  },
+  {
+    "phrase": "Reopen the tab I just closed",
+    "intent": "reopenTab"
+  },
+  {
+    "phrase": "Take me to the bottom of this page",
+    "intent": "bottom"
+  },
+  {
+    "phrase": "Go forward one page",
+    "intent": "forward"
+  },
+  {
+    "phrase": "Refresh this page",
+    "intent": "reload"
+  },
+  {
+    "phrase": "Leave the zoom alone",
+    "intent": "none"
+  },
+  {
+    "phrase": "Load this page again please",
+    "intent": "reload"
+  },
+  {
+    "phrase": "Go all the way down",
+    "intent": "bottom"
+  },
+  {
+    "phrase": "There's no need to refresh the page",
+    "intent": "none"
+  },
+  {
+    "phrase": "Let's go a little further down the page",
+    "intent": "down"
+  },
+  {
+    "phrase": "Take me back to the very beginning of this article",
+    "intent": "top"
+  },
+  {
+    "phrase": "Can you move the page back up a bit",
+    "intent": "up"
+  },
+  {
+    "phrase": "Select the address bar",
+    "intent": "address"
+  },
+  {
+    "phrase": "Give me a fresh tab please",
+    "intent": "newTab"
+  },
+  {
+    "phrase": "Take me to the next tab",
+    "intent": "nextTab"
+  },
+  {
+    "phrase": "Go one tab to the left",
+    "intent": "previousTab"
+  }
+]

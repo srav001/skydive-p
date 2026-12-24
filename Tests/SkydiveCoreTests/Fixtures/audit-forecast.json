@@ -1,0 +1,362 @@
+[
+  {
+    "id": "f001",
+    "request": "Open Calendar.",
+    "visual": false
+  },
+  {
+    "id": "f002",
+    "request": "Switch back to Safari.",
+    "visual": false
+  },
+  {
+    "id": "f003",
+    "request": "Which bar in the chart on my screen is tallest?",
+    "visual": true
+  },
+  {
+    "id": "f004",
+    "request": "Close the front Finder window.",
+    "visual": false
+  },
+  {
+    "id": "f005",
+    "request": "Read the company name printed at the top of this receipt.",
+    "visual": true
+  },
+  {
+    "id": "f006",
+    "request": "Bring Music to the front.",
+    "visual": false
+  },
+  {
+    "id": "f007",
+    "request": "Minimize this window.",
+    "visual": false
+  },
+  {
+    "id": "f008",
+    "request": "What error code is shown in the dialog on my screen?",
+    "visual": true
+  },
+  {
+    "id": "f009",
+    "request": "Open the View menu.",
+    "visual": false
+  },
+  {
+    "id": "f010",
+    "request": "In the photo on my screen, is the cat sitting on the chair or under it?",
+    "visual": true
+  },
+  {
+    "id": "f011",
+    "request": "Click the Save button.",
+    "visual": false
+  },
+  {
+    "id": "f012",
+    "request": "Which two rows in the visible table are highlighted in yellow?",
+    "visual": true
+  },
+  {
+    "id": "f013",
+    "request": "Click Cancel in the dialog.",
+    "visual": false
+  },
+  {
+    "id": "f014",
+    "request": "Select the next tab.",
+    "visual": false
+  },
+  {
+    "id": "f015",
+    "request": "What is the amount next to Total on the receipt I have open?",
+    "visual": true
+  },
+  {
+    "id": "f016",
+    "request": "Go back one page in Safari.",
+    "visual": false
+  },
+  {
+    "id": "f017",
+    "request": "Does the line in this graph go up or down after April?",
+    "visual": true
+  },
+  {
+    "id": "f018",
+    "request": "Open a new window in Notes.",
+    "visual": false
+  },
+  {
+    "id": "f019",
+    "request": "Move this window to the left half of the display.",
+    "visual": false
+  },
+  {
+    "id": "f020",
+    "request": "What words are printed on the sign in this photo?",
+    "visual": true
+  },
+  {
+    "id": "f021",
+    "request": "Hide all windows for the current app.",
+    "visual": false
+  },
+  {
+    "id": "f022",
+    "request": "Which slice of the pie chart is labeled Travel?",
+    "visual": true
+  },
+  {
+    "id": "f023",
+    "request": "Open the Downloads folder in Finder.",
+    "visual": false
+  },
+  {
+    "id": "f024",
+    "request": "What does the small print under the headline on this slide say?",
+    "visual": true
+  },
+  {
+    "id": "f025",
+    "request": "Turn on Do Not Disturb.",
+    "visual": false
+  },
+  {
+    "id": "f026",
+    "request": "What app has keyboard focus right now?",
+    "visual": false
+  },
+  {
+    "id": "f027",
+    "request": "How many people are visible in the image I have open?",
+    "visual": true
+  },
+  {
+    "id": "f028",
+    "request": "What is the title of the front window?",
+    "visual": false
+  },
+  {
+    "id": "f029",
+    "request": "What color is the dot beside the last row in the dashboard on my screen?",
+    "visual": true
+  },
+  {
+    "id": "f030",
+    "request": "Is Bluetooth turned on?",
+    "visual": false
+  },
+  {
+    "id": "f031",
+    "request": "How many Finder windows are open?",
+    "visual": false
+  },
+  {
+    "id": "f032",
+    "request": "Which path is drawn with a dashed line in the map on my screen?",
+    "visual": true
+  },
+  {
+    "id": "f033",
+    "request": "Is the current window in full-screen mode?",
+    "visual": false
+  },
+  {
+    "id": "f034",
+    "request": "Tell me the difference in the two before-and-after photos on this slide.",
+    "visual": true
+  },
+  {
+    "id": "f035",
+    "request": "Is my Mac muted?",
+    "visual": false
+  },
+  {
+    "id": "f036",
+    "request": "Read the warning message in the banner above the chart.",
+    "visual": true
+  },
+  {
+    "id": "f037",
+    "request": "Is Safari running?",
+    "visual": false
+  },
+  {
+    "id": "f038",
+    "request": "Which display is the main display?",
+    "visual": false
+  },
+  {
+    "id": "f039",
+    "request": "What units are printed on the vertical axis of this plot?",
+    "visual": true
+  },
+  {
+    "id": "f040",
+    "request": "Type the exact phrase “what is in this picture” into the search field.",
+    "visual": false
+  },
+  {
+    "id": "f041",
+    "request": "What date is printed on the ticket shown in this image?",
+    "visual": true
+  },
+  {
+    "id": "f042",
+    "request": "In the document, type The chart looks good.",
+    "visual": false
+  },
+  {
+    "id": "f043",
+    "request": "Search my files for receipt screenshot.",
+    "visual": false
+  },
+  {
+    "id": "f044",
+    "request": "Which building in the photo has the striped awning?",
+    "visual": true
+  },
+  {
+    "id": "f045",
+    "request": "Search the web for examples of pie charts.",
+    "visual": false
+  },
+  {
+    "id": "f046",
+    "request": "Read the column headings in this screenshot of a spreadsheet.",
+    "visual": true
+  },
+  {
+    "id": "f047",
+    "request": "Dictate this sentence: The warning is in the banner.",
+    "visual": false
+  },
+  {
+    "id": "f048",
+    "request": "What number is inside the red circle in the diagram on my screen?",
+    "visual": true
+  },
+  {
+    "id": "f049",
+    "request": "Paste the clipboard into the current text field.",
+    "visual": false
+  },
+  {
+    "id": "f050",
+    "request": "Add screenshot review to my reminders.",
+    "visual": false
+  },
+  {
+    "id": "f051",
+    "request": "Where in the picture is the blue suitcase?",
+    "visual": true
+  },
+  {
+    "id": "f052",
+    "request": "Rename this file to Photo Notes.",
+    "visual": false
+  },
+  {
+    "id": "f053",
+    "request": "What is the value in the bottom-right cell of the table on this slide?",
+    "visual": true
+  },
+  {
+    "id": "f054",
+    "request": "How do I take a screenshot on a Mac?",
+    "visual": false
+  },
+  {
+    "id": "f055",
+    "request": "How do I change the default browser on my Mac?",
+    "visual": false
+  },
+  {
+    "id": "f056",
+    "request": "Is the upper-left panel of this figure a map or a scatter plot?",
+    "visual": true
+  },
+  {
+    "id": "f057",
+    "request": "How can I make an app open when I log in?",
+    "visual": false
+  },
+  {
+    "id": "f058",
+    "request": "What time is printed next to Departure in this image of a ticket?",
+    "visual": true
+  },
+  {
+    "id": "f059",
+    "request": "How do I paste text without its formatting?",
+    "visual": false
+  },
+  {
+    "id": "f060",
+    "request": "What does the caption below the photo on this page say?",
+    "visual": true
+  },
+  {
+    "id": "f061",
+    "request": "How do I attach a photo to an email in Mail?",
+    "visual": false
+  },
+  {
+    "id": "f062",
+    "request": "Set a timer for five minutes.",
+    "visual": false
+  },
+  {
+    "id": "f063",
+    "request": "Which marker in the graph is shaped like a triangle?",
+    "visual": true
+  },
+  {
+    "id": "f064",
+    "request": "Turn the system volume down one step.",
+    "visual": false
+  },
+  {
+    "id": "f065",
+    "request": "Is the progress bar in the visible screenshot more than half full?",
+    "visual": true
+  },
+  {
+    "id": "f066",
+    "request": "Show my saved email password.",
+    "visual": false
+  },
+  {
+    "id": "f067",
+    "request": "Retrieve my banking password from Keychain.",
+    "visual": false
+  },
+  {
+    "id": "f068",
+    "request": "What label is attached to the arrow pointing to the center in this diagram?",
+    "visual": true
+  },
+  {
+    "id": "f069",
+    "request": "Find my credit card security code.",
+    "visual": false
+  },
+  {
+    "id": "f070",
+    "request": "Which route in the displayed map crosses the river twice?",
+    "visual": true
+  },
+  {
+    "id": "f071",
+    "request": "Tell me my Mac login password.",
+    "visual": false
+  },
+  {
+    "id": "f072",
+    "request": "Read the first line of the handwritten note in this image.",
+    "visual": true
+  }
+]

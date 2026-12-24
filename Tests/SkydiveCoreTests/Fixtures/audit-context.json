@@ -1,0 +1,578 @@
+[
+  {
+    "id": "AC-001",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Can I have the last result?",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "AC-002",
+    "kind": "search",
+    "n": 4,
+    "current": 3,
+    "request": "I want the next link instead.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-003",
+    "kind": "choices",
+    "n": 4,
+    "current": 1,
+    "request": "Actually, pick the bottom one.",
+    "condition": "ended",
+    "expected": null
+  },
+  {
+    "id": "AC-004",
+    "kind": "search",
+    "n": 4,
+    "current": 0,
+    "request": "Change that to the third result.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "AC-005",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "Select link number five.",
+    "condition": "ended",
+    "expected": null
+  },
+  {
+    "id": "AC-006",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "Let’s go with the bottom result.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-007",
+    "kind": "search",
+    "n": 4,
+    "current": 2,
+    "request": "Actually, go with result one.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "AC-008",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "Open the first result, please.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "AC-009",
+    "kind": "search",
+    "n": 6,
+    "current": 4,
+    "request": "Go back one result.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-010",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "I’ll go with the next result.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-011",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "Take me to the fourth link.",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "AC-012",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "I’ll take number two.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-013",
+    "kind": "choices",
+    "n": 5,
+    "current": 1,
+    "request": "Switch to the button directly below this one.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-014",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "Pick the second-to-last result.",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "AC-015",
+    "kind": "choices",
+    "n": 5,
+    "current": 4,
+    "request": "No, I’d rather choose the button in the middle.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-016",
+    "kind": "choices",
+    "n": 4,
+    "current": 1,
+    "request": "Select a different button.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-017",
+    "kind": "choices",
+    "n": 4,
+    "current": 0,
+    "request": "Sorry, option three, not one.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-018",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Let’s use the second option.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "AC-019",
+    "kind": "choices",
+    "n": 5,
+    "current": 0,
+    "request": "Actually, the button above this one.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-020",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Number three, please.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-021",
+    "kind": "choices",
+    "n": 6,
+    "current": 4,
+    "request": "Let’s pick the previous one instead.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-022",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "Go with the middle one.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-023",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "Was it the first or the second result?",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-024",
+    "kind": "choices",
+    "n": 2,
+    "current": 1,
+    "request": "Can we choose the other one instead?",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "AC-025",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "Open the seventh result.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-026",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "Let’s try result number four.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-027",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Pick the third button, please.",
+    "condition": "otherApp",
+    "expected": null
+  },
+  {
+    "id": "AC-028",
+    "kind": "search",
+    "n": 5,
+    "current": 2,
+    "request": "Show me the result right after that one.",
+    "condition": "otherApp",
+    "expected": null
+  },
+  {
+    "id": "AC-029",
+    "kind": "search",
+    "n": 2,
+    "current": 1,
+    "request": "The first link would be better.",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "AC-030",
+    "kind": "choices",
+    "n": 5,
+    "current": null,
+    "request": "I’d like the one just before the last.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-031",
+    "kind": "search",
+    "n": 3,
+    "current": 2,
+    "request": "Not that one. The second result.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-032",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "The last button, thanks.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "AC-033",
+    "kind": "search",
+    "n": 4,
+    "current": 2,
+    "request": "On second thought, the link just above that one.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-034",
+    "kind": "search",
+    "n": 5,
+    "current": 1,
+    "request": "Could we look at the next result instead?",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-035",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "Could you choose option four?",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-036",
+    "kind": "search",
+    "n": 5,
+    "current": 2,
+    "request": "Actually, make that the fourth result.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-037",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Select the previous option.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-038",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Choose option four.",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-039",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "How about the top link?",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "AC-040",
+    "kind": "choices",
+    "n": 5,
+    "current": 3,
+    "request": "Choose the middle option instead.",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "AC-041",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "Option six is the one I want.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "AC-042",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "I’d like result number zero.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-043",
+    "kind": "choices",
+    "n": 6,
+    "current": null,
+    "request": "Let’s choose the middle button.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-044",
+    "kind": "choices",
+    "n": 3,
+    "current": null,
+    "request": "Select the top button.",
+    "condition": "same",
+    "expected": 0
+  },
+  {
+    "id": "AC-045",
+    "kind": "search",
+    "n": 2,
+    "current": null,
+    "request": "The other one, please.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-046",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "The fifth link, please.",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "AC-047",
+    "kind": "choices",
+    "n": 5,
+    "current": 2,
+    "request": "Scratch that, pick number five.",
+    "condition": "same",
+    "expected": 4
+  },
+  {
+    "id": "AC-048",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "I want the second result.",
+    "condition": "otherApp",
+    "expected": null
+  },
+  {
+    "id": "AC-049",
+    "kind": "search",
+    "n": 2,
+    "current": 0,
+    "request": "Would you switch to the other link?",
+    "condition": "ended",
+    "expected": null
+  },
+  {
+    "id": "AC-050",
+    "kind": "search",
+    "n": 3,
+    "current": null,
+    "request": "Could you pick the middle result?",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-051",
+    "kind": "search",
+    "n": 6,
+    "current": null,
+    "request": "The sixth result from the top.",
+    "condition": "same",
+    "expected": 5
+  },
+  {
+    "id": "AC-052",
+    "kind": "search",
+    "n": 5,
+    "current": null,
+    "request": "The third one down, please.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-053",
+    "kind": "choices",
+    "n": 4,
+    "current": 2,
+    "request": "Could you switch it to the last option?",
+    "condition": "same",
+    "expected": 3
+  },
+  {
+    "id": "AC-054",
+    "kind": "choices",
+    "n": 3,
+    "current": 0,
+    "request": "Pick the button right after that.",
+    "condition": "changedList",
+    "expected": null
+  },
+  {
+    "id": "AC-055",
+    "kind": "choices",
+    "n": 3,
+    "current": 0,
+    "request": "Move the selection down one.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-056",
+    "kind": "choices",
+    "n": 6,
+    "current": 5,
+    "request": "I’d like the preceding button.",
+    "condition": "expired",
+    "expected": null
+  },
+  {
+    "id": "AC-057",
+    "kind": "choices",
+    "n": 2,
+    "current": 0,
+    "request": "Switch my selection to the other button.",
+    "condition": "otherWindow",
+    "expected": null
+  },
+  {
+    "id": "AC-058",
+    "kind": "choices",
+    "n": 2,
+    "current": null,
+    "request": "Two, please.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-059",
+    "kind": "choices",
+    "n": 4,
+    "current": null,
+    "request": "Could you pick the second button from the top?",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-060",
+    "kind": "search",
+    "n": 3,
+    "current": 0,
+    "request": "Let’s go to the last result instead.",
+    "condition": "same",
+    "expected": 2
+  },
+  {
+    "id": "AC-061",
+    "kind": "search",
+    "n": 2,
+    "current": 0,
+    "request": "I meant the other result.",
+    "condition": "same",
+    "expected": 1
+  },
+  {
+    "id": "AC-062",
+    "kind": "choices",
+    "n": 3,
+    "current": 1,
+    "request": "Go with the other button.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-063",
+    "kind": "search",
+    "n": 4,
+    "current": null,
+    "request": "Pick the middle result.",
+    "condition": "same",
+    "expected": null
+  },
+  {
+    "id": "AC-064",
+    "kind": "choices",
+    "n": 4,
+    "current": 2,
+    "request": "No, I meant the first one.",
+    "condition": "same",
+    "expected": 0
+  }
+]

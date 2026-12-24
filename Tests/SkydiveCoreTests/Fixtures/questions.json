@@ -1,0 +1,50 @@
+[
+  { "app": "Ardia", "image": "bench-ui.png", "questions": [
+    {"keywords": [["blue"]], "question": "What color is the Search button?"},
+    {"keywords": [["news"], ["weather"], ["maps"]], "question": "Name the three links in the panel below the search field."},
+    {"keywords": [["local test page"]], "question": "What does the heading above the search field say?"},
+    {"keywords": [["search"], ["address"]], "question": "What can I type in the address bar?"},
+    {"keywords": [["weather"]], "question": "Which link is between News and Maps?"},
+    {"keywords": [["search the web"]], "question": "What does the search field on the page say?"},
+    {"keywords": [["no", "not", "can’t", "cannot"]], "question": "Can you see a Sports link?"}
+  ] },
+  { "app": "Calendar", "image": "calendar.png", "questions": [
+    {"keywords": [["thursday"], ["november"], ["9"]], "question": "What day is this agenda for?"},
+    {"keywords": [["4:15"]], "question": "When is the client demo?"},
+    {"keywords": [["oak"]], "question": "Where is Standup?"},
+    {"keywords": [["bakery tasting"]], "question": "What comes immediately after Standup?"},
+    {"keywords": [["3", "three"]], "question": "How many meetings are visible?"},
+    {"keywords": [["green"]], "question": "What color marks the final event?"},
+    {"keywords": [["9:30"]], "question": "What time is Standup?"},
+    {"keywords": [["birch"]], "question": "Where is the client demo?"},
+    {"keywords": [["no", "not", "can’t", "cannot"]], "question": "Is there an event at 5 PM?"}
+  ] },
+  { "app": "Receipts", "image": "receipt.png", "questions": [
+    {"keywords": [["wk-4297"]], "question": "What is the reference number?"},
+    {"keywords": [["35.50"]], "question": "How much is the total?"},
+    {"keywords": [["ceramic mug"]], "question": "Which item has quantity two?"},
+    {"keywords": [["view receipt"]], "question": "What is the blue button called?"},
+    {"keywords": [["7"]], "question": "How much does the tea cost?"},
+    {"keywords": [["order summary"]], "question": "What is the big heading on this page?"},
+    {"keywords": [["ocean express"]], "question": "Which company is this receipt from?"},
+    {"keywords": [["no", "not", "can’t", "cannot"]], "question": "Can you see the delivery date?"}
+  ] },
+  { "app": "Stockroom", "image": "stockroom.png", "questions": [
+    {"keywords": [["b8"]], "question": "Where is the vanilla?"},
+    {"keywords": [["5", "five"]], "question": "How much sage is in stock?"},
+    {"keywords": [["vanilla"]], "question": "Which item has the least stock?"},
+    {"keywords": [["14"]], "question": "Which warehouse is showing?"},
+    {"keywords": [["8:40"]], "question": "What time was the inventory updated?"},
+    {"keywords": [["cinnamon"]], "question": "Which spice is on shelf A7?"},
+    {"keywords": [["no", "not", "can’t", "cannot"]], "question": "Do they list a shelf for salt?"}
+  ] },
+  { "app": "Ardia", "image": "handouts.png", "questions": [
+    {"keywords": [["search handouts"]], "question": "What does the search box on the page say?"},
+    {"keywords": [["course materials"]], "question": "What is the heading on the page?"},
+    {"keywords": [["filter"]], "question": "What is the green button called?"},
+    {"keywords": [["3", "three"]], "question": "How many files are shown?"},
+    {"keywords": [["60"]], "question": "How large is Taxonomy.txt?"},
+    {"keywords": [["taxonomy"]], "question": "What is just below Ecosystems.pdf?"},
+    {"keywords": [["no", "not", "can’t", "cannot"]], "question": "Can you see a video file?"}
+  ] }
+]

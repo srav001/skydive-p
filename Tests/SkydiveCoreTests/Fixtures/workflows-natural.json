@@ -1,0 +1,535 @@
+[
+  {
+    "id": "W001",
+    "active": "Finder",
+    "request": "Could you start a fresh note in Notes containing exactly “Bring a reusable water bottle”?",
+    "expected": [
+      "launch:Notes",
+      "new",
+      "type:Bring a reusable water bottle"
+    ]
+  },
+  {
+    "id": "W002",
+    "active": "TextEdit",
+    "request": "Make a new TextEdit document that says 'Workshop begins at noon'.",
+    "expected": [
+      "new",
+      "type:Workshop begins at noon"
+    ]
+  },
+  {
+    "id": "W003",
+    "active": "Safari",
+    "request": "In Pages, give me a blank new document and write only the words \"A guide to urban gardening\" in it.",
+    "expected": [
+      "launch:Pages",
+      "new",
+      "type:A guide to urban gardening"
+    ]
+  },
+  {
+    "id": "W004",
+    "active": "Notes",
+    "request": "I'd like another note, with this as its contents: Remember the umbrella.",
+    "expected": [
+      "new",
+      "type:Remember the umbrella."
+    ]
+  },
+  {
+    "id": "W005",
+    "active": "Pages",
+    "request": "Open a fresh TextEdit document for me with the line \"Please leave the bench clear.\"",
+    "expected": [
+      "launch:TextEdit",
+      "new",
+      "type:Please leave the bench clear."
+    ]
+  },
+  {
+    "id": "W006",
+    "active": "Notes",
+    "request": "Take everything written in my current note and transfer a copy to a new Pages document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W007",
+    "active": "Finder",
+    "request": "Go to TextEdit, copy the whole text of its current document, and put it into a brand-new note.",
+    "expected": [
+      "launch:TextEdit",
+      "selectAll",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W008",
+    "active": "Pages",
+    "request": "Could you make a fresh document in TextEdit that contains all the text from this Pages document? Use copy and paste.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W009",
+    "active": "Safari",
+    "request": "I want the entire current Notes note copied into a new document over in TextEdit.",
+    "expected": [
+      "launch:Notes",
+      "selectAll",
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W010",
+    "active": "TextEdit",
+    "request": "Without changing the original, copy the full text of this TextEdit document into a fresh Pages document.",
+    "expected": [
+      "selectAll",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W011",
+    "active": "Notes",
+    "request": "Paste just the text I've highlighted here into its own new TextEdit document.",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W012",
+    "active": "Finder",
+    "request": "I'm keeping a selection in Pages. Copy that selected text to a newly created note in Notes.",
+    "expected": [
+      "launch:Pages",
+      "copy",
+      "launch:Notes",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W013",
+    "active": "TextEdit",
+    "request": "I'd like a brand-new Pages document containing only the text I've selected in TextEdit.",
+    "expected": [
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W014",
+    "active": "Ardia",
+    "request": "In Notes the bit I need is already selected; copy it and paste it into a fresh Pages document.",
+    "expected": [
+      "launch:Notes",
+      "copy",
+      "launch:Pages",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W015",
+    "active": "Pages",
+    "request": "Put my highlighted passage from this Pages document in a new TextEdit document, leaving the source alone.",
+    "expected": [
+      "copy",
+      "launch:TextEdit",
+      "new",
+      "paste"
+    ]
+  },
+  {
+    "id": "W016",
+    "active": "Finder",
+    "request": "In a new Safari tab, look up 'origami paper crane instructions'.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:origami paper crane instructions",
+      "enter"
+    ]
+  },
+  {
+    "id": "W017",
+    "active": "Ardia",
+    "request": "Keep this tab as it is and open another one to search for \"homemade vegetable stock\".",
+    "expected": [
+      "newTab",
+      "address",
+      "type:homemade vegetable stock",
+      "enter"
+    ]
+  },
+  {
+    "id": "W018",
+    "active": "Notes",
+    "request": "Can you use Chrome to run a web search in a fresh tab for 'history of sundials'?",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:history of sundials",
+      "enter"
+    ]
+  },
+  {
+    "id": "W019",
+    "active": "Safari",
+    "request": "Search the web for ‘beginner watercolor techniques’ in a separate new Safari tab.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:beginner watercolor techniques",
+      "enter"
+    ]
+  },
+  {
+    "id": "W020",
+    "active": "TextEdit",
+    "request": "Open a new browser tab and search for \"quiet mechanical keyboards\".",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:quiet mechanical keyboards",
+      "enter"
+    ]
+  },
+  {
+    "id": "W021",
+    "active": "Safari",
+    "request": "Leave this Safari page open and visit https://example.com/ in another new tab.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:https://example.com/",
+      "enter"
+    ]
+  },
+  {
+    "id": "W022",
+    "active": "Ardia",
+    "request": "A separate new tab for https://www.wikipedia.org please.",
+    "expected": [
+      "newTab",
+      "address",
+      "type:https://www.wikipedia.org",
+      "enter"
+    ]
+  },
+  {
+    "id": "W023",
+    "active": "Finder",
+    "request": "Please open a fresh Chrome tab at https://example.org/garden.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://example.org/garden",
+      "enter"
+    ]
+  },
+  {
+    "id": "W024",
+    "active": "Pages",
+    "request": "In Safari, load https://example.net/recipes?season=spring in a brand-new tab.",
+    "expected": [
+      "launch:Safari",
+      "newTab",
+      "address",
+      "type:https://example.net/recipes?season=spring",
+      "enter"
+    ]
+  },
+  {
+    "id": "W025",
+    "active": "Notes",
+    "request": "I'd like to visit 'https://example.com/maps' in a new browser tab, not an existing one.",
+    "expected": [
+      "launch:Ardia",
+      "newTab",
+      "address",
+      "type:https://example.com/maps",
+      "enter"
+    ]
+  },
+  {
+    "id": "W026",
+    "active": "Pages",
+    "request": "Find the phrase \"materials list\" in this document.",
+    "expected": [
+      "find",
+      "type:materials list"
+    ]
+  },
+  {
+    "id": "W027",
+    "active": "Safari",
+    "request": "Where on the page does 'opening hours' appear? Use the page's Find feature.",
+    "expected": [
+      "find",
+      "type:opening hours"
+    ]
+  },
+  {
+    "id": "W028",
+    "active": "Notes",
+    "request": "Jump into Find in this note with the search term 'packing checklist'.",
+    "expected": [
+      "find",
+      "type:packing checklist"
+    ]
+  },
+  {
+    "id": "W029",
+    "active": "TextEdit",
+    "request": "Look for the exact text \"small ceramic pot\" within the document I'm editing.",
+    "expected": [
+      "find",
+      "type:small ceramic pot"
+    ]
+  },
+  {
+    "id": "W030",
+    "active": "Ardia",
+    "request": "Use Find on this webpage for the words ‘annual membership’.",
+    "expected": [
+      "find",
+      "type:annual membership"
+    ]
+  },
+  {
+    "id": "W031",
+    "active": "Notes",
+    "request": "Select the entire text of this note and copy it to the clipboard.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "W032",
+    "active": "TextEdit",
+    "request": "I need all the text here on my clipboard, not just the highlighted bit.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "W033",
+    "active": "Pages",
+    "request": "Highlight everything in the current document and copy it.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "W034",
+    "active": "Notes",
+    "request": "Could you copy the complete current note by selecting all of its text first?",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "W035",
+    "active": "TextEdit",
+    "request": "Please select all the text in the TextEdit window and put that selection on the clipboard.",
+    "expected": [
+      "selectAll",
+      "copy"
+    ]
+  },
+  {
+    "id": "W036",
+    "active": "Finder",
+    "request": "Make a duplicate of the currently selected file, please.",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "W037",
+    "active": "Finder",
+    "request": "Can you create another copy of the file I've selected here?",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "W038",
+    "active": "Finder",
+    "request": "Use Finder's Duplicate command on my highlighted file.",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "W039",
+    "active": "Finder",
+    "request": "I'd like a second copy right here of the selected file, leaving the original intact.",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "W040",
+    "active": "Finder",
+    "request": "Clone the one file I've currently got selected in Finder.",
+    "expected": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": "W041",
+    "active": "Finder",
+    "request": "Create a note in Notes with the address of the nearest public library.",
+    "expected": []
+  },
+  {
+    "id": "W042",
+    "active": "TextEdit",
+    "request": "Start a new document and put whatever I was working on yesterday in it.",
+    "expected": []
+  },
+  {
+    "id": "W043",
+    "active": "Pages",
+    "request": "Write a short poem about sunshine in a new Pages document.",
+    "expected": []
+  },
+  {
+    "id": "W044",
+    "active": "Notes",
+    "request": "Copy the whole current note into whichever of my other documents I opened most recently.",
+    "expected": []
+  },
+  {
+    "id": "W045",
+    "active": "Pages",
+    "request": "Copy all of this document into an existing note called 'Garden plan'.",
+    "expected": []
+  },
+  {
+    "id": "W046",
+    "active": "TextEdit",
+    "request": "Move just my selected passage into a fresh note, removing it from this document afterward.",
+    "expected": []
+  },
+  {
+    "id": "W047",
+    "active": "Notes",
+    "request": "Copy my selected text into a new Pages document and export it as PDF.",
+    "expected": []
+  },
+  {
+    "id": "W048",
+    "active": "TextEdit",
+    "request": "Copy all my open TextEdit documents into one new note.",
+    "expected": []
+  },
+  {
+    "id": "W049",
+    "active": "Safari",
+    "request": "Search in a fresh tab for whatever local event is closest to my current location.",
+    "expected": []
+  },
+  {
+    "id": "W050",
+    "active": "Finder",
+    "request": "Open a new browser tab for the website I bookmarked this morning.",
+    "expected": []
+  },
+  {
+    "id": "W051",
+    "active": "Ardia",
+    "request": "Stay in this one tab and search for 'origami boxes', without making a new tab.",
+    "expected": []
+  },
+  {
+    "id": "W052",
+    "active": "Safari",
+    "request": "Open a new tab at the official website of the museum nearest me.",
+    "expected": []
+  },
+  {
+    "id": "W053",
+    "active": "Notes",
+    "request": "Look for that thing I highlighted in a webpage yesterday.",
+    "expected": []
+  },
+  {
+    "id": "W054",
+    "active": "Pages",
+    "request": "Find the words 'closing date' and replace them throughout the document with 'deadline'.",
+    "expected": []
+  },
+  {
+    "id": "W055",
+    "active": "Safari",
+    "request": "Use Find to look up either 'registration' or 'tickets', whichever will get me to the right form.",
+    "expected": []
+  },
+  {
+    "id": "W056",
+    "active": "TextEdit",
+    "request": "Select and copy the whole document, but omit the first and last lines.",
+    "expected": []
+  },
+  {
+    "id": "W057",
+    "active": "Notes",
+    "request": "Copy the current note and then delete it.",
+    "expected": []
+  },
+  {
+    "id": "W058",
+    "active": "Finder",
+    "request": "Duplicate the file I downloaded yesterday, not the one currently selected.",
+    "expected": []
+  },
+  {
+    "id": "W059",
+    "active": "Finder",
+    "request": "Duplicate the selected file, rename the copy to 'draft 2', and move it to Downloads.",
+    "expected": []
+  },
+  {
+    "id": "W060",
+    "active": "Finder",
+    "request": "Don't duplicate my selected file; just tell me whether a duplicate already exists.",
+    "expected": []
+  }
+]

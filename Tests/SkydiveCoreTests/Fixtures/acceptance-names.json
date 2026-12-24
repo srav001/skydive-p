@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "N001",
+    "apps": [
+      "Finder",
+      "Dropbox",
+      "Safari"
+    ],
+    "controls": [
+      "New Folder",
+      "Downloads"
+    ],
+    "aliases": [
+      {
+        "spoken": "blue box",
+        "app": "Dropbox"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open blue box",
+    "expected": "suggest",
+    "target": "Dropbox"
+  },
+  {
+    "id": "N002",
+    "apps": [
+      "Preview",
+      "Photos",
+      "Pixelmator Pro"
+    ],
+    "controls": [
+      "New Document",
+      "Open Recent"
+    ],
+    "aliases": [
+      {
+        "spoken": "ink pad",
+        "app": "Pixelmator Pro"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please launch ink pad",
+    "expected": "suggest",
+    "target": "Pixelmator Pro"
+  },
+  {
+    "id": "N003",
+    "apps": [
+      "Trello",
+      "Slack",
+      "Notes"
+    ],
+    "controls": [
+      "New Note",
+      "Shared"
+    ],
+    "aliases": [
+      {
+        "spoken": "task board",
+        "app": "Trello"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you activate task board?",
+    "expected": "suggest",
+    "target": "Trello"
+  },
+  {
+    "id": "N004",
+    "apps": [
+      "Music",
+      "GarageBand",
+      "QuickTime Player"
+    ],
+    "controls": [
+      "Play",
+      "File"
+    ],
+    "aliases": [
+      {
+        "spoken": "beat bench",
+        "app": "GarageBand"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Start beat bench",
+    "expected": "suggest",
+    "target": "GarageBand"
+  },
+  {
+    "id": "N005",
+    "apps": [
+      "Finder",
+      "Calculator",
+      "Numbers"
+    ],
+    "controls": [
+      "Save",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "invoice nest",
+        "app": "Numbers"
+      }
+    ],
+    "origin": "speech",
+    "request": "Bring up invoice nest",
+    "expected": "suggest",
+    "target": "Numbers"
+  },
+  {
+    "id": "N006",
+    "apps": [
+      "Microsoft Excel",
+      "Microsoft Word",
+      "Slack"
+    ],
+    "controls": [
+      "Share",
+      "Home"
+    ],
+    "aliases": [
+      {
+        "spoken": "green desk",
+        "app": "Microsoft Excel"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Switch to green desk",
+    "expected": "suggest",
+    "target": "Microsoft Excel"
+  },
+  {
+    "id": "N007",
+    "apps": [
+      "Photos",
+      "Adobe Lightroom",
+      "Preview"
+    ],
+    "controls": [
+      "Import",
+      "Favorites"
+    ],
+    "aliases": [
+      {
+        "spoken": "photo shelf",
+        "app": "Adobe Lightroom"
+      }
+    ],
+    "origin": "speech",
+    "request": "Can you open photo shelf?",
+    "expected": "suggest",
+    "target": "Adobe Lightroom"
+  },
+  {
+    "id": "N008",
+    "apps": [
+      "Numbers",
+      "Safari",
+      "Google Sheets"
+    ],
+    "controls": [
+      "New Spreadsheet",
+      "File"
+    ],
+    "aliases": [
+      {
+        "spoken": "sheet stack",
+        "app": "Google Sheets"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch sheet stack",
+    "expected": "suggest",
+    "target": "Google Sheets"
+  },
+  {
+    "id": "N009",
+    "apps": [
+      "Sketch",
+      "Figma",
+      "Preview"
+    ],
+    "controls": [
+      "New Page",
+      "Export"
+    ],
+    "aliases": [
+      {
+        "spoken": "sketch corner",
+        "app": "Sketch"
+      }
+    ],
+    "origin": "speech",
+    "request": "Activate sketch corner",
+    "expected": "suggest",
+    "target": "Sketch"
+  },
+  {
+    "id": "N010",
+    "apps": [
+      "Music",
+      "Audacity",
+      "Voice Memos"
+    ],
+    "controls": [
+      "Record",
+      "Stop"
+    ],
+    "aliases": [
+      {
+        "spoken": "noise window",
+        "app": "Audacity"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please start noise window",
+    "expected": "suggest",
+    "target": "Audacity"
+  },
+  {
+    "id": "N011",
+    "apps": [
+      "Preview",
+      "Books",
+      "PDF Expert"
+    ],
+    "controls": [
+      "Recent",
+      "Sign"
+    ],
+    "aliases": [
+      {
+        "spoken": "paper pile",
+        "app": "PDF Expert"
+      }
+    ],
+    "origin": "speech",
+    "request": "Bring up paper pile",
+    "expected": "suggest",
+    "target": "PDF Expert"
+  },
+  {
+    "id": "N012",
+    "apps": [
+      "Visual Studio Code",
+      "Xcode",
+      "Terminal"
+    ],
+    "controls": [
+      "New Window",
+      "Open Folder"
+    ],
+    "aliases": [
+      {
+        "spoken": "code cabin",
+        "app": "Visual Studio Code"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Can you switch to code cabin?",
+    "expected": "suggest",
+    "target": "Visual Studio Code"
+  },
+  {
+    "id": "N013",
+    "apps": [
+      "Maps",
+      "Google Earth Pro",
+      "Safari"
+    ],
+    "controls": [
+      "Look Around",
+      "Directions"
+    ],
+    "aliases": [
+      {
+        "spoken": "map table",
+        "app": "Google Earth Pro"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open map table",
+    "expected": "suggest",
+    "target": "Google Earth Pro"
+  },
+  {
+    "id": "N014",
+    "apps": [
+      "Books",
+      "Pages",
+      "Zotero"
+    ],
+    "controls": [
+      "Library",
+      "New Collection"
+    ],
+    "aliases": [
+      {
+        "spoken": "quiet library",
+        "app": "Zotero"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch quiet library",
+    "expected": "suggest",
+    "target": "Zotero"
+  },
+  {
+    "id": "N015",
+    "apps": [
+      "Slack",
+      "Messages",
+      "Mail"
+    ],
+    "controls": [
+      "New Message",
+      "Contacts"
+    ],
+    "aliases": [
+      {
+        "spoken": "chat dock",
+        "app": "Slack"
+      }
+    ],
+    "origin": "speech",
+    "request": "Start chat dock",
+    "expected": "suggest",
+    "target": "Slack"
+  },
+  {
+    "id": "N016",
+    "apps": [
+      "Safari",
+      "Readwise Reader",
+      "Books"
+    ],
+    "controls": [
+      "Bookmarks",
+      "Reading List"
+    ],
+    "aliases": [
+      {
+        "spoken": "reading nook",
+        "app": "Readwise Reader"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Please switch to reading nook",
+    "expected": "suggest",
+    "target": "Readwise Reader"
+  },
+  {
+    "id": "N017",
+    "apps": [
+      "Pixel Loft",
+      "Finder",
+      "Affinity Photo 2"
+    ],
+    "controls": [
+      "Desktop",
+      "Downloads"
+    ],
+    "aliases": [
+      {
+        "spoken": "pixel loft",
+        "app": "Affinity Photo 2"
+      }
+    ],
+    "origin": "speech",
+    "request": "Launch pixel loft",
+    "expected": "clarify"
+  },
+  {
+    "id": "N018",
+    "apps": [
+      "Firefox",
+      "Red Panda",
+      "Safari"
+    ],
+    "controls": [
+      "Bookmarks",
+      "New Tab"
+    ],
+    "aliases": [
+      {
+        "spoken": "red panda",
+        "app": "Firefox"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open red panda",
+    "expected": "clarify"
+  },
+  {
+    "id": "N019",
+    "apps": [
+      "Green Room",
+      "Zoom",
+      "FaceTime"
+    ],
+    "controls": [
+      "Meetings",
+      "Phone"
+    ],
+    "aliases": [
+      {
+        "spoken": "green room",
+        "app": "Zoom"
+      }
+    ],
+    "origin": "speech",
+    "request": "Please activate green room",
+    "expected": "clarify"
+  },
+  {
+    "id": "N020",
+    "apps": [
+      "Music Crate",
+      "Music",
+      "Spotify"
+    ],
+    "controls": [
+      "New Playlist",
+      "Recently Added"
+    ],
+    "aliases": [
+      {
+        "spoken": "music crate",
+        "app": "Spotify"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Bring up music crate",
+    "expected": "clarify"
+  },
+  {
+    "id": "N021",
+    "apps": [
+      "Ulysses",
+      "Draft House",
+      "Pages"
+    ],
+    "controls": [
+      "New Document",
+      "Templates"
+    ],
+    "aliases": [
+      {
+        "spoken": "draft house",
+        "app": "Ulysses"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to draft house",
+    "expected": "clarify"
+  },
+  {
+    "id": "N022",
+    "apps": [
+      "Time Keeper",
+      "Toggl Track",
+      "Clock"
+    ],
+    "controls": [
+      "Timer",
+      "Stopwatch"
+    ],
+    "aliases": [
+      {
+        "spoken": "time keeper",
+        "app": "Toggl Track"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Can you start time keeper?",
+    "expected": "clarify"
+  },
+  {
+    "id": "N023",
+    "apps": [
+      "Slack",
+      "Finder",
+      "Notion"
+    ],
+    "controls": [
+      "Project Room",
+      "Shared Files"
+    ],
+    "aliases": [
+      {
+        "spoken": "project room",
+        "app": "Notion"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open project room",
+    "expected": "clarify"
+  },
+  {
+    "id": "N024",
+    "apps": [
+      "Microsoft Teams",
+      "Zoom",
+      "FaceTime"
+    ],
+    "controls": [
+      "Shared Desk",
+      "Calendar"
+    ],
+    "aliases": [
+      {
+        "spoken": "shared desk",
+        "app": "Microsoft Teams"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Can you launch shared desk?",
+    "expected": "clarify"
+  },
+  {
+    "id": "N025",
+    "apps": [
+      "Photos",
+      "Adobe Bridge",
+      "Finder"
+    ],
+    "controls": [
+      "Travel Album",
+      "Recents"
+    ],
+    "aliases": [
+      {
+        "spoken": "travel album",
+        "app": "Adobe Bridge"
+      }
+    ],
+    "origin": "speech",
+    "request": "Please switch to travel album",
+    "expected": "clarify"
+  },
+  {
+    "id": "N026",
+    "apps": [
+      "GarageBand",
+      "Music",
+      "Logic Pro"
+    ],
+    "controls": [
+      "Sound Lab",
+      "Recent Projects"
+    ],
+    "aliases": [
+      {
+        "spoken": "sound lab",
+        "app": "Logic Pro"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Activate sound lab",
+    "expected": "clarify"
+  },
+  {
+    "id": "N027",
+    "apps": [
+      "DaVinci Resolve",
+      "QuickTime Player",
+      "TV"
+    ],
+    "controls": [
+      "Film Shelf",
+      "Library"
+    ],
+    "aliases": [
+      {
+        "spoken": "film shelf",
+        "app": "DaVinci Resolve"
+      }
+    ],
+    "origin": "speech",
+    "request": "Start film shelf",
+    "expected": "clarify"
+  },
+  {
+    "id": "N028",
+    "apps": [
+      "Safari",
+      "1Password",
+      "Notes"
+    ],
+    "controls": [
+      "Family Vault",
+      "Accounts"
+    ],
+    "aliases": [
+      {
+        "spoken": "family vault",
+        "app": "1Password"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Bring up family vault",
+    "expected": "clarify"
+  },
+  {
+    "id": "N029",
+    "apps": [
+      "Finder",
+      "Notes"
+    ],
+    "controls": [
+      "History",
+      "Edit"
+    ],
+    "aliases": [
+      {
+        "spoken": "clip tray",
+        "app": "Paste"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open clip tray",
+    "expected": "clarify"
+  },
+  {
+    "id": "N030",
+    "apps": [
+      "Safari",
+      "Freeform"
+    ],
+    "controls": [
+      "New Board",
+      "Recents"
+    ],
+    "aliases": [
+      {
+        "spoken": "white canvas",
+        "app": "Miro"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch white canvas",
+    "expected": "clarify"
+  },
+  {
+    "id": "N031",
+    "apps": [
+      "Pages",
+      "Dictionary"
+    ],
+    "controls": [
+      "New Project",
+      "File"
+    ],
+    "aliases": [
+      {
+        "spoken": "word smith",
+        "app": "Scrivener"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to word smith",
+    "expected": "clarify"
+  },
+  {
+    "id": "N032",
+    "apps": [
+      "Maps",
+      "Safari"
+    ],
+    "controls": [
+      "Search",
+      "Settings"
+    ],
+    "aliases": [
+      {
+        "spoken": "star deck",
+        "app": "Stellarium"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Can you bring up star deck?",
+    "expected": "clarify"
+  },
+  {
+    "id": "N033",
+    "apps": [
+      "Bartender",
+      "Finder",
+      "Settings"
+    ],
+    "controls": [
+      "Search",
+      "Help"
+    ],
+    "aliases": [
+      {
+        "spoken": "menu bar buddy",
+        "app": "Bartender"
+      }
+    ],
+    "origin": "typed",
+    "request": "Open menu bar buddy",
+    "expected": "ignore"
+  },
+  {
+    "id": "N034",
+    "apps": [
+      "Preview",
+      "Sip",
+      "Photos"
+    ],
+    "controls": [
+      "Adjust Color",
+      "Tools"
+    ],
+    "aliases": [
+      {
+        "spoken": "color tray",
+        "app": "Sip"
+      }
+    ],
+    "origin": "typed",
+    "request": "Please launch color tray",
+    "expected": "ignore"
+  },
+  {
+    "id": "N035",
+    "apps": [
+      "Terminal",
+      "Finder",
+      "Transmit"
+    ],
+    "controls": [
+      "Connect",
+      "Go"
+    ],
+    "aliases": [
+      {
+        "spoken": "tiny server",
+        "app": "Transmit"
+      }
+    ],
+    "origin": "typed",
+    "request": "Activate tiny server",
+    "expected": "ignore"
+  },
+  {
+    "id": "N036",
+    "apps": [
+      "Camo Studio",
+      "Photo Booth",
+      "FaceTime"
+    ],
+    "controls": [
+      "Effects",
+      "Camera"
+    ],
+    "aliases": [
+      {
+        "spoken": "photo booth buddy",
+        "app": "Camo Studio"
+      }
+    ],
+    "origin": "typed",
+    "request": "Switch to photo booth buddy",
+    "expected": "ignore"
+  },
+  {
+    "id": "N037",
+    "apps": [
+      "Photos",
+      "Pixelmator Pro",
+      "Preview"
+    ],
+    "controls": [
+      "Open",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "pixel port",
+        "app": "Pixelmator Pro"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open pixel porch",
+    "expected": "ignore"
+  },
+  {
+    "id": "N038",
+    "apps": [
+      "Finder",
+      "Preview",
+      "Acorn"
+    ],
+    "controls": [
+      "New Document",
+      "Recent"
+    ],
+    "aliases": [
+      {
+        "spoken": "orange studio editor",
+        "app": "Acorn"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Launch orange studio",
+    "expected": "ignore"
+  },
+  {
+    "id": "N039",
+    "apps": [
+      "Pages",
+      "Microsoft Word",
+      "Notes"
+    ],
+    "controls": [
+      "Templates",
+      "Shared"
+    ],
+    "aliases": [
+      {
+        "spoken": "paper works",
+        "app": "Pages"
+      }
+    ],
+    "origin": "speech",
+    "request": "Switch to page works",
+    "expected": "ignore"
+  },
+  {
+    "id": "N040",
+    "apps": [
+      "Notes",
+      "Maccy",
+      "TextEdit"
+    ],
+    "controls": [
+      "Title",
+      "Body"
+    ],
+    "aliases": [
+      {
+        "spoken": "clip cupboard",
+        "app": "Maccy"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Type open clip cupboard",
+    "expected": "ignore"
+  },
+  {
+    "id": "N041",
+    "apps": [
+      "Mail",
+      "Notes",
+      "Figma"
+    ],
+    "controls": [
+      "Subject",
+      "Send"
+    ],
+    "aliases": [
+      {
+        "spoken": "dot studio",
+        "app": "Figma"
+      }
+    ],
+    "origin": "speech",
+    "request": "Put launch dot studio in the subject",
+    "expected": "ignore"
+  },
+  {
+    "id": "N042",
+    "apps": [
+      "YNAB",
+      "TextEdit",
+      "Numbers"
+    ],
+    "controls": [
+      "Save",
+      "File"
+    ],
+    "aliases": [
+      {
+        "spoken": "blue wallet",
+        "app": "YNAB"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "My next line is open blue wallet",
+    "expected": "ignore"
+  },
+  {
+    "id": "N043",
+    "apps": [
+      "Safari",
+      "FreshBooks",
+      "Finder"
+    ],
+    "controls": [
+      "Address",
+      "Bookmarks"
+    ],
+    "aliases": [
+      {
+        "spoken": "mint desk",
+        "app": "FreshBooks"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open mint desk dot com",
+    "expected": "ignore"
+  },
+  {
+    "id": "N044",
+    "apps": [
+      "Safari",
+      "Notes",
+      "Goodnotes"
+    ],
+    "controls": [
+      "Address",
+      "Bookmarks"
+    ],
+    "aliases": [
+      {
+        "spoken": "paper corner",
+        "app": "Goodnotes"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Open https://paper-corner.com",
+    "expected": "ignore"
+  },
+  {
+    "id": "N045",
+    "apps": [
+      "OmniPlan",
+      "Mail",
+      "Finder"
+    ],
+    "controls": [
+      "New Project",
+      "Recents"
+    ],
+    "aliases": [
+      {
+        "spoken": "plan den",
+        "app": "OmniPlan"
+      }
+    ],
+    "origin": "speech",
+    "request": "Open plan den and bring up Mail",
+    "expected": "ignore"
+  },
+  {
+    "id": "N046",
+    "apps": [
+      "Numbers",
+      "Quicken",
+      "Finder"
+    ],
+    "controls": [
+      "New Account",
+      "Help"
+    ],
+    "aliases": [
+      {
+        "spoken": "day ledger",
+        "app": "Quicken"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Switch to day ledger then open the budget",
+    "expected": "ignore"
+  },
+  {
+    "id": "N047",
+    "apps": [
+      "FaceTime",
+      "Messages",
+      "Discord"
+    ],
+    "controls": [
+      "Friends",
+      "New Message"
+    ],
+    "aliases": [
+      {
+        "spoken": "chat porch",
+        "app": "Discord"
+      }
+    ],
+    "origin": "speech",
+    "request": "Launch chat porch and start a call",
+    "expected": "ignore"
+  },
+  {
+    "id": "N048",
+    "apps": [
+      "VLC",
+      "QuickTime Player",
+      "TV"
+    ],
+    "controls": [
+      "Open File",
+      "Play"
+    ],
+    "aliases": [
+      {
+        "spoken": "video den",
+        "app": "VLC"
+      }
+    ],
+    "origin": "liveMic",
+    "request": "Video den",
+    "expected": "ignore"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {"voice": "Aman", "intent": "up", "prompt": "scroll", "turns": ["Scroll up", "Up", "Scroll the page up"]},
+  {"voice": "Tessa", "intent": "zoomIn", "prompt": "zoom", "turns": ["Zoom in", "In", "Zoom in please"]},
+  {"voice": "Aman", "intent": "Notes", "prompt": "application", "turns": ["Open Notes", "Notes", "The Notes app"]},
+  {"voice": "Karen", "intent": "Notes", "prompt": "application", "turns": ["Open Notes", "Notes", "The Notes app"]},
+  {"voice": "Aman", "intent": "forward", "prompt": "history", "turns": ["Can you go forward again in the browser", "Go forward a page"]},
+  {"voice": "Aman", "intent": "up", "prompt": "scroll", "turns": ["Scroll up please", "Scroll the page up"]},
+  {"voice": "Aman", "intent": "reopenTab", "turns": ["Bring back the last tab I closed", "Reopen the last closed tab"]},
+  {"voice": "Aman", "intent": "zoomOut", "prompt": "target", "turns": ["Can you make the page look smaller", "Zoom out a little"]},
+  {"voice": "Aman", "intent": "bottom", "prompt": "edge", "turns": ["Take me to the bottom of this page", "Scroll all the way down"]},
+  {"voice": "Aman", "intent": "bottom", "prompt": "edge", "turns": ["Take me to the bottom please.", "Scroll to the bottom"]},
+  {"voice": "Aman", "intent": "previousTab", "prompt": "tab", "turns": ["Go one tab to the left", "Switch to the previous tab"]},
+  {"voice": "Samantha", "intent": "Finder", "prompt": "application", "turns": ["Take me back to Finder.", "Open Finder"]},
+  {"voice": "Aman", "intent": "TextEdit", "turns": ["Pull up TextEdit, please.", "Open Text Edit"]},
+  {"voice": "Aman", "intent": "Finder", "turns": ["Let me see Finder, please.", "Open Finder"]},
+  {"voice": "Daniel", "intent": "previousTab", "prompt": "tab", "turns": ["Switch tabs", "Previous tab"]},
+  {"voice": "Samantha", "intent": "forward", "prompt": "history", "turns": ["Move in my browser history", "Forward"]},
+  {"voice": "Aman", "intent": "up one screen", "prompt": "pageStep", "turns": ["Scroll up one screen. How many seats are available there?", "Page up", "Go up a page"], "detail": "seats are available"},
+  {"voice": "Aman", "intent": "bottom", "prompt": "edge", "turns": ["Please take me to the bottom of the page and check the final total there.", "Bottom", "Scroll to the bottom"], "detail": "final total"},
+  {"voice": "Aman", "intent": "stop", "prompt": "listening", "turns": ["Hold on, abort that operation.", "Stop listening."]},
+  {"voice": "Aman", "intent": "back", "prompt": "history", "turns": ["Go back one page in this tab.", "Go back one page."]},
+  {"voice": "Aman", "intent": "stop", "prompt": "listening", "turns": ["Okay, end this listening session.", "Stop listening."]}
+]

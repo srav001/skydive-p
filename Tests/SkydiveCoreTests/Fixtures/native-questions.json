@@ -1,0 +1,32 @@
+[
+  {"app":"Field Recorder", "image":"recorder.png", "questions":[
+    {"question":"Which input device is selected?", "keywords":[["MacBook"],["microphone"]]},
+    {"question":"What is the sample rate?", "keywords":[["48,000","48000","48 kHz","48kHz"]]},
+    {"question":"Which file format is selected?", "keywords":[["Apple Lossless","ALAC"]]},
+    {"question":"Which of the three switches is off?", "keywords":[["Automatic gain"]]},
+    {"question":"When will my changes apply?", "keywords":[["next recording"]]},
+    {"question":"What section is selected in the sidebar?", "keywords":[["Audio"]]},
+    {"question":"What is the name of this recording app?", "keywords":[["Field Recorder"]]},
+    {"question":"Which button is immediately left of Save Changes?", "keywords":[["Reset"]]}
+  ]},
+  {"app":"Workbench", "image":"projects.png", "questions":[
+    {"question":"Which project is selected?", "keywords":[["Blue carbon"]]},
+    {"question":"Who owns the Foundry project?", "keywords":[["Isha"]]},
+    {"question":"How many files are in the Book fair project?", "keywords":[["32","thirty-two"]]},
+    {"question":"What stage is Lantern in?", "keywords":[["In progress"]]},
+    {"question":"Which two projects are Approved?", "keywords":[["Foundry"],["Snowfall"]]},
+    {"question":"How many projects are selected?", "keywords":[["1","one"]]},
+    {"question":"Whose project is on hold?", "keywords":[["Mara"]]},
+    {"question":"Which project has 23 files?", "keywords":[["Snowfall"]]}
+  ]},
+  {"app":"Maple Studio", "image":"sharing.png", "questions":[
+    {"question":"Who owns this project?", "keywords":[["Morgan Lee"]]},
+    {"question":"Which permission does Gene Patel have?", "keywords":[["edit"]]},
+    {"question":"What permission does Robin Diaz have?", "keywords":[["view"]]},
+    {"question":"What can anyone with the link do?", "keywords":[["view"]]},
+    {"question":"Is Notify people by email checked?", "keywords":[["yes","is checked","enabled","ticked"]]},
+    {"question":"Which pane is selected?", "keywords":[["Sharing"]]},
+    {"question":"How many people are shown under People with access?", "keywords":[["3","three"]]},
+    {"question":"Which button is in the top right corner?", "keywords":[["Copy Link"]]}
+  ]}
+]

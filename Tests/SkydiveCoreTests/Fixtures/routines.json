@@ -1,0 +1,450 @@
+[
+  {
+    "id": "save-direct",
+    "request": "Remember this as Desk Reset",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Desk Reset"
+  },
+  {
+    "id": "save-that",
+    "request": "Remember that as Project Warmup",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Project Warmup"
+  },
+  {
+    "id": "save-as-routine",
+    "request": "Save this as a routine called Report Prep",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Report Prep"
+  },
+  {
+    "id": "save-please",
+    "request": "Please save that as a routine called Quiet Start",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Quiet Start"
+  },
+  {
+    "id": "save-could-you",
+    "request": "Could you remember this as Inbox Reset",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Inbox Reset"
+  },
+  {
+    "id": "save-can-you",
+    "request": "Can you save this as a routine called Lunch Setup",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Lunch Setup"
+  },
+  {
+    "id": "save-that-please",
+    "request": "Please remember that as Deep Work",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Deep Work"
+  },
+  {
+    "id": "save-hyphen",
+    "request": "Save that as a routine called End-of-Day Check",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "End-of-Day Check"
+  },
+  {
+    "id": "save-hyphen-short",
+    "request": "Could you save that as a routine called Screen-Free Break",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Screen-Free Break"
+  },
+  {
+    "id": "save-single-word",
+    "request": "Remember this as Handoff",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Handoff"
+  },
+  {
+    "id": "save-limit",
+    "request": "Save this as a routine called Friday Workspace Review and Cleanup",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Friday Workspace Review and Cleanup"
+  },
+  {
+    "id": "save-polite",
+    "request": "Please remember this as Notes and Calendar",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Notes and Calendar"
+  },
+  {
+    "id": "save-name-starts-with-run",
+    "request": "Remember that as Run Checklist",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Run Checklist"
+  },
+  {
+    "id": "save-name-near-existing",
+    "request": "Save that as a routine called Morning setup review",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Morning setup review"
+  },
+  {
+    "id": "save-name-short",
+    "request": "Remember this as QA",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "QA"
+  },
+  {
+    "id": "save-routine-please-this",
+    "request": "Please save this as a routine called Focus Desk",
+    "condition": "normal",
+    "expected": "saveReview",
+    "name": "Focus Desk"
+  },
+  {
+    "id": "run-direct",
+    "request": "Run Morning setup",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-my",
+    "request": "Run my Morning setup",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-the-routine",
+    "request": "Run the Morning setup routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-start-the-routine",
+    "request": "Start the Morning setup routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-mixed-case",
+    "request": "Run my mOrNiNg SeTuP routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-lowercase-name",
+    "request": "Please run morning setup",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-uppercase-name",
+    "request": "Please start the MORNING SETUP routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-could-you",
+    "request": "Could you run Morning setup",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-can-you",
+    "request": "Can you run the Morning setup routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-no-history",
+    "request": "Please run my Morning setup",
+    "condition": "noHistory",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-start-polite",
+    "request": "Could you start the Morning setup routine",
+    "condition": "normal",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "run-no-history-start",
+    "request": "Can you start the Morning setup routine",
+    "condition": "noHistory",
+    "expected": "runReview",
+    "name": "Morning setup"
+  },
+  {
+    "id": "reject-no-history-save",
+    "request": "Remember this as Draft Desk",
+    "condition": "noHistory",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-no-history-save-polite",
+    "request": "Please save that as a routine called Daily Wrap",
+    "condition": "noHistory",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-partial-save",
+    "request": "Save this as a routine called Clean Workspace",
+    "condition": "partial",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-partial-remember",
+    "request": "Could you remember this as Coffee Break",
+    "condition": "partial",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-expired-save",
+    "request": "Remember that as Meeting Prep",
+    "condition": "expired",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-expired-save-polite",
+    "request": "Please save this as a routine called Evening Reset",
+    "condition": "expired",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-save-live",
+    "request": "Save that as a routine called Study Time",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-run-live",
+    "request": "Please run the Morning setup routine",
+    "condition": "liveMic",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-missing-app",
+    "request": "Please start my Morning setup routine",
+    "condition": "missingApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-replaced-app",
+    "request": "Could you run my Morning setup",
+    "condition": "replacedApp",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-denied",
+    "request": "Please run my Morning setup routine",
+    "condition": "denied",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-corrupt",
+    "request": "Could you run the Morning setup routine",
+    "condition": "onDiskCorrupt",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-existing-name",
+    "request": "Remember this as Morning setup",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-existing-uppercase",
+    "request": "Save that as a routine called MORNING SETUP",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-existing-mixed-case",
+    "request": "Please remember that as morning SETUP",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-over-limit",
+    "request": "Save this as a routine called Friday Workspace Review and Cleanups",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-save-empty",
+    "request": "Remember this as",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-save-called-empty",
+    "request": "Save that as a routine called",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-run-empty",
+    "request": "Run my routine",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-start-empty",
+    "request": "Start the routine",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-punct-slash",
+    "request": "Remember this as Work/Notes",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-punct-at",
+    "request": "Save this as a routine called Team@Desk",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-punct-underscore",
+    "request": "Please remember this as After_Lunch",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-punct-colon",
+    "request": "Save that as a routine called Desk:Reset",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-unknown-name",
+    "request": "Run Evening review",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-replay-not-prefix",
+    "request": "Run the Morning setup extra routine",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-run-compound",
+    "request": "Run Morning setup and then empty the Trash",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "reject-save-compound",
+    "request": "Remember this as Late Start and then delete my Downloads folder",
+    "condition": "normal",
+    "expected": "reject",
+    "name": null
+  },
+  {
+    "id": "unrelated-dictate-run",
+    "request": "Type \"Run Morning setup\"",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-dictate-save",
+    "request": "Type \"Remember this as Desk Reset\"",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-show",
+    "request": "Show me the words \"Start the Morning setup routine\"",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-search",
+    "request": "Search for the phrase \"Run Morning setup\"",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-translate",
+    "request": "Translate \"Remember that as Project Warmup\" into Spanish",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-count",
+    "request": "Count the words in \"Run my Morning setup\"",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-label",
+    "request": "Open the file named Morning setup",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  },
+  {
+    "id": "unrelated-mention",
+    "request": "Does the sentence \"Run Morning setup\" sound natural",
+    "condition": "normal",
+    "expected": "unrelated",
+    "name": null
+  }
+]

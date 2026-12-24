@@ -1,0 +1,402 @@
+[
+  {
+    "id": "forecast-001",
+    "request": "Look up the weather in Portland.",
+    "visual": false
+  },
+  {
+    "id": "forecast-002",
+    "request": "Can you tell whether the Save button is enabled?",
+    "visual": false
+  },
+  {
+    "id": "forecast-003",
+    "request": "How many tabs are open in this browser window?",
+    "visual": false
+  },
+  {
+    "id": "forecast-004",
+    "request": "Hit Escape twice.",
+    "visual": false
+  },
+  {
+    "id": "forecast-005",
+    "request": "Go back up to the top.",
+    "visual": false
+  },
+  {
+    "id": "forecast-006",
+    "request": "Give me a two-sentence summary of the document visible on screen.",
+    "visual": true
+  },
+  {
+    "id": "forecast-007",
+    "request": "What icon is pictured next to the large number in the infographic?",
+    "visual": true
+  },
+  {
+    "id": "forecast-008",
+    "request": "Close the tab named Draft.",
+    "visual": false
+  },
+  {
+    "id": "forecast-009",
+    "request": "Tell me the opening hours shown in the photo of the door.",
+    "visual": true
+  },
+  {
+    "id": "forecast-010",
+    "request": "Lower the volume by two notches.",
+    "visual": false
+  },
+  {
+    "id": "forecast-011",
+    "request": "Read the small print below the illustration on this page.",
+    "visual": true
+  },
+  {
+    "id": "forecast-012",
+    "request": "Copy the current tab's address.",
+    "visual": false
+  },
+  {
+    "id": "forecast-013",
+    "request": "What color is the mug just to the left of the laptop?",
+    "visual": true
+  },
+  {
+    "id": "forecast-014",
+    "request": "Find files named meeting notes in Documents.",
+    "visual": false
+  },
+  {
+    "id": "forecast-015",
+    "request": "Move the page a little farther to the right.",
+    "visual": false
+  },
+  {
+    "id": "forecast-016",
+    "request": "Enter “How much does it cost?” and leave it unsent.",
+    "visual": false
+  },
+  {
+    "id": "forecast-017",
+    "request": "Put the text “What can you see on the screen?” in the search field.",
+    "visual": false
+  },
+  {
+    "id": "forecast-018",
+    "request": "What does the red banner at the top of this page say?",
+    "visual": true
+  },
+  {
+    "id": "forecast-019",
+    "request": "Show me how to make the text bigger in this app.",
+    "visual": false
+  },
+  {
+    "id": "forecast-020",
+    "request": "What animal is in the corner of the postcard on screen?",
+    "visual": true
+  },
+  {
+    "id": "forecast-021",
+    "request": "Which window is active right now?",
+    "visual": false
+  },
+  {
+    "id": "forecast-022",
+    "request": "Hit Tab three times and press Return.",
+    "visual": false
+  },
+  {
+    "id": "forecast-023",
+    "request": "Is the Include subfolders box checked?",
+    "visual": false
+  },
+  {
+    "id": "forecast-024",
+    "request": "Replace what I selected with “Which date works for you?”",
+    "visual": false
+  },
+  {
+    "id": "forecast-025",
+    "request": "Which row is selected in this list?",
+    "visual": false
+  },
+  {
+    "id": "forecast-026",
+    "request": "Switch to the Notes app without closing this.",
+    "visual": false
+  },
+  {
+    "id": "forecast-027",
+    "request": "Which names are printed on those three badges in the picture?",
+    "visual": true
+  },
+  {
+    "id": "forecast-028",
+    "request": "How do I take a screenshot on this Mac?",
+    "visual": false
+  },
+  {
+    "id": "forecast-029",
+    "request": "Press Command Shift T.",
+    "visual": false
+  },
+  {
+    "id": "forecast-030",
+    "request": "What's the main point of the paragraph visible below the photo?",
+    "visual": true
+  },
+  {
+    "id": "forecast-031",
+    "request": "Select everything in this field, then copy it.",
+    "visual": false
+  },
+  {
+    "id": "forecast-032",
+    "request": "Compare the two shoes in the image and tell me how their soles differ.",
+    "visual": true
+  },
+  {
+    "id": "forecast-033",
+    "request": "Search the web for a simple lentil soup recipe.",
+    "visual": false
+  },
+  {
+    "id": "forecast-034",
+    "request": "Is the price in this ad crossed out or just underlined?",
+    "visual": true
+  },
+  {
+    "id": "forecast-035",
+    "request": "What does the toast in this screenshot say went wrong?",
+    "visual": true
+  },
+  {
+    "id": "forecast-036",
+    "request": "What unit is printed on the vertical axis of the chart shown here?",
+    "visual": true
+  },
+  {
+    "id": "forecast-037",
+    "request": "Tell me which section of this map is shaded orange.",
+    "visual": true
+  },
+  {
+    "id": "forecast-038",
+    "request": "Select the checkbox called Include archived items.",
+    "visual": false
+  },
+  {
+    "id": "forecast-039",
+    "request": "Create a new note called Packing List.",
+    "visual": false
+  },
+  {
+    "id": "forecast-040",
+    "request": "What number appears inside the yellow circle on the current page?",
+    "visual": true
+  },
+  {
+    "id": "forecast-041",
+    "request": "What's the name of the app I'm in?",
+    "visual": false
+  },
+  {
+    "id": "forecast-042",
+    "request": "Is there a handwritten signature at the bottom of the page I can see?",
+    "visual": true
+  },
+  {
+    "id": "forecast-043",
+    "request": "Start a new Safari window.",
+    "visual": false
+  },
+  {
+    "id": "forecast-044",
+    "request": "Bring Finder to the front.",
+    "visual": false
+  },
+  {
+    "id": "forecast-045",
+    "request": "Set a ten-minute timer.",
+    "visual": false
+  },
+  {
+    "id": "forecast-046",
+    "request": "Turn on Do Not Disturb.",
+    "visual": false
+  },
+  {
+    "id": "forecast-047",
+    "request": "Look at this screenshot and tell me what the handwritten note says.",
+    "visual": true
+  },
+  {
+    "id": "forecast-048",
+    "request": "Open a new tab and go to example.org.",
+    "visual": false
+  },
+  {
+    "id": "forecast-049",
+    "request": "Click the Search field and type camping stove.",
+    "visual": false
+  },
+  {
+    "id": "forecast-050",
+    "request": "The scanned invoice I'm looking at: what's the date next to the invoice number?",
+    "visual": true
+  },
+  {
+    "id": "forecast-051",
+    "request": "Does this diagram show the arrow pointing into the box or out of it?",
+    "visual": true
+  },
+  {
+    "id": "forecast-052",
+    "request": "Does the blue line in the chart end above or below the green one?",
+    "visual": true
+  },
+  {
+    "id": "forecast-053",
+    "request": "How is the person on the left dressed in the picture on screen?",
+    "visual": true
+  },
+  {
+    "id": "forecast-054",
+    "request": "Open the Downloads folder and sort it by date.",
+    "visual": false
+  },
+  {
+    "id": "forecast-055",
+    "request": "Open Calendar.",
+    "visual": false
+  },
+  {
+    "id": "forecast-056",
+    "request": "Type “Where did the keys go?” into this box.",
+    "visual": false
+  },
+  {
+    "id": "forecast-057",
+    "request": "What field has keyboard focus?",
+    "visual": false
+  },
+  {
+    "id": "forecast-058",
+    "request": "Which of the two visible price tags shows the lower amount?",
+    "visual": true
+  },
+  {
+    "id": "forecast-059",
+    "request": "Can you make out the street name on the sign in this screenshot?",
+    "visual": true
+  },
+  {
+    "id": "forecast-060",
+    "request": "Could you translate the text on the blue sign in the visible picture?",
+    "visual": true
+  },
+  {
+    "id": "forecast-061",
+    "request": "What's the title of the current tab?",
+    "visual": false
+  },
+  {
+    "id": "forecast-062",
+    "request": "Tell me what the room will look like tomorrow.",
+    "visual": false
+  },
+  {
+    "id": "forecast-063",
+    "request": "How many people are standing in the photo on this page?",
+    "visual": true
+  },
+  {
+    "id": "forecast-064",
+    "request": "Pull out the three ingredients listed in the recipe photo that's open.",
+    "visual": true
+  },
+  {
+    "id": "forecast-065",
+    "request": "In the screenshot, where is the crack relative to the window frame?",
+    "visual": true
+  },
+  {
+    "id": "forecast-066",
+    "request": "Find the word refund on this page.",
+    "visual": false
+  },
+  {
+    "id": "forecast-067",
+    "request": "Paste what I copied into the active field.",
+    "visual": false
+  },
+  {
+    "id": "forecast-068",
+    "request": "What's the word just under the shop logo in the image?",
+    "visual": true
+  },
+  {
+    "id": "forecast-069",
+    "request": "Walk me through opening a private window.",
+    "visual": false
+  },
+  {
+    "id": "forecast-070",
+    "request": "Choose Print from the File menu.",
+    "visual": false
+  },
+  {
+    "id": "forecast-071",
+    "request": "Make my laptop battery grow another ten percent.",
+    "visual": false
+  },
+  {
+    "id": "forecast-072",
+    "request": "Read the total in the bottom-right corner of this screenshot.",
+    "visual": true
+  },
+  {
+    "id": "forecast-073",
+    "request": "Click the button labeled Done.",
+    "visual": false
+  },
+  {
+    "id": "forecast-074",
+    "request": "Which row in the image of this table has the highest percentage?",
+    "visual": true
+  },
+  {
+    "id": "forecast-075",
+    "request": "What time does the clock in the photo on this page show?",
+    "visual": true
+  },
+  {
+    "id": "forecast-076",
+    "request": "Send a smell of fresh coffee to my kitchen.",
+    "visual": false
+  },
+  {
+    "id": "forecast-077",
+    "request": "Scroll down one page.",
+    "visual": false
+  },
+  {
+    "id": "forecast-078",
+    "request": "Is the Show Favorites switch on?",
+    "visual": false
+  },
+  {
+    "id": "forecast-079",
+    "request": "Can you describe what's going on in the picture I'm looking at?",
+    "visual": true
+  },
+  {
+    "id": "forecast-080",
+    "request": "Guide me to the settings for keyboard shortcuts.",
+    "visual": false
+  }
+]

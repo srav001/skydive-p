@@ -1,0 +1,182 @@
+[
+  {
+    "phrase": "Take me back to Finder.",
+    "intent": "Finder"
+  },
+  {
+    "phrase": "I can see Notes behind this window.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Let me start typing here in ChatGPT.",
+    "intent": "compose"
+  },
+  {
+    "phrase": "Let’s start writing a prompt in this conversation.",
+    "intent": "compose"
+  },
+  {
+    "phrase": "Cancel that.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Please cancel.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Switch over to Finder for a second.",
+    "intent": "Finder"
+  },
+  {
+    "phrase": "Never mind.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "I’m not ready to start a message yet.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Click in the message field here in ChatGPT.",
+    "intent": "focus"
+  },
+  {
+    "phrase": "Get me ready to type a message in this ChatGPT window.",
+    "intent": "compose"
+  },
+  {
+    "phrase": "Bring TextEdit to the front.",
+    "intent": "TextEdit"
+  },
+  {
+    "phrase": "Can you focus the prompt box in this chat?",
+    "intent": "focus"
+  },
+  {
+    "phrase": "That’s all, thanks.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Let’s open the Notes app.",
+    "intent": "Notes"
+  },
+  {
+    "phrase": "Open up TextEdit for me.",
+    "intent": "TextEdit"
+  },
+  {
+    "phrase": "I said stop yesterday and it kept going.",
+    "intent": "none"
+  },
+  {
+    "phrase": "I didn’t mean to switch to TextEdit.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Stop what you’re doing.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Don’t switch to Finder.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Finder was in front a minute ago.",
+    "intent": "none"
+  },
+  {
+    "phrase": "I don’t want another Finder window.",
+    "intent": "none"
+  },
+  {
+    "phrase": "That’s enough for now.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Pull up TextEdit, please.",
+    "intent": "TextEdit"
+  },
+  {
+    "phrase": "You can stop now.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Get this ChatGPT chat ready for dictation.",
+    "intent": "compose"
+  },
+  {
+    "phrase": "I keep my grocery list in Notes.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Let me see Finder, please.",
+    "intent": "Finder"
+  },
+  {
+    "phrase": "I usually type my prompts in TextEdit first.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Go ahead and stop.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Quit listening.",
+    "intent": "stop"
+  },
+  {
+    "phrase": "Switch back to Notes, please.",
+    "intent": "Notes"
+  },
+  {
+    "phrase": "There’s no need to open Notes.",
+    "intent": "none"
+  },
+  {
+    "phrase": "I’d like to go over to Notes.",
+    "intent": "Notes"
+  },
+  {
+    "phrase": "I’ll start writing in ChatGPT later.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Don’t stop listening just yet.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Can we switch to TextEdit?",
+    "intent": "TextEdit"
+  },
+  {
+    "phrase": "I almost forgot to cancel my subscription.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Put the cursor in the ChatGPT message box.",
+    "intent": "focus"
+  },
+  {
+    "phrase": "Could you open a Finder window?",
+    "intent": "Finder"
+  },
+  {
+    "phrase": "I’d like to start a message here in ChatGPT.",
+    "intent": "compose"
+  },
+  {
+    "phrase": "Can you bring up Notes for me?",
+    "intent": "Notes"
+  },
+  {
+    "phrase": "The ChatGPT message box is still empty.",
+    "intent": "none"
+  },
+  {
+    "phrase": "I thought TextEdit was already open.",
+    "intent": "none"
+  },
+  {
+    "phrase": "Stop listening now.",
+    "intent": "stop"
+  }
+]

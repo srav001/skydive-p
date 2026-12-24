@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "n001",
+    "origin": "speech",
+    "request": "Open Finner, please.",
+    "apps": [
+      "System Settings",
+      "Finder",
+      "Books"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Finner",
+        "app": "Finder"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Finder"
+  },
+  {
+    "id": "n002",
+    "origin": "liveMic",
+    "request": "Could you launch Sophora for me?",
+    "apps": [
+      "Calculator",
+      "Safari",
+      "App Store"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sophora",
+        "app": "Safari"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Safari"
+  },
+  {
+    "id": "n003",
+    "origin": "speech",
+    "request": "Switch to Mell.",
+    "apps": [
+      "Contacts",
+      "Mail",
+      "Dictionary"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mell",
+        "app": "Mail"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Mail"
+  },
+  {
+    "id": "n004",
+    "origin": "liveMic",
+    "request": "Bring up the Calenderly app.",
+    "apps": [
+      "Clock",
+      "Calendar",
+      "Image Capture"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Calenderly",
+        "app": "Calendar"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Calendar"
+  },
+  {
+    "id": "n005",
+    "origin": "speech",
+    "request": "Activate Knotas, please.",
+    "apps": [
+      "Freeform",
+      "Notes",
+      "Home"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Knotas",
+        "app": "Notes"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Notes"
+  },
+  {
+    "id": "n006",
+    "origin": "liveMic",
+    "request": "Please open the application Riminders.",
+    "apps": [
+      "Music",
+      "Reminders",
+      "Font Book"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Riminders",
+        "app": "Reminders"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Reminders"
+  },
+  {
+    "id": "n007",
+    "origin": "speech",
+    "request": "Would you bring up Mappas?",
+    "apps": [
+      "Weather",
+      "Maps",
+      "Voice Memos"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mappas",
+        "app": "Maps"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Maps"
+  },
+  {
+    "id": "n008",
+    "origin": "liveMic",
+    "request": "Launch Phodos.",
+    "apps": [
+      "Books",
+      "Photos",
+      "Stickies"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Phodos",
+        "app": "Photos"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Photos"
+  },
+  {
+    "id": "n009",
+    "origin": "speech",
+    "request": "Please switch to Maysages.",
+    "apps": [
+      "App Store",
+      "Messages",
+      "Photo Booth"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Maysages",
+        "app": "Messages"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Messages"
+  },
+  {
+    "id": "n010",
+    "origin": "liveMic",
+    "request": "Can you activate the Fays Time app?",
+    "apps": [
+      "Dictionary",
+      "FaceTime",
+      "QuickTime Player"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Fays Time",
+        "app": "FaceTime"
+      }
+    ],
+    "expected": "suggest",
+    "target": "FaceTime"
+  },
+  {
+    "id": "n011",
+    "origin": "speech",
+    "request": "Go ahead and open Pravia.",
+    "apps": [
+      "Image Capture",
+      "Preview",
+      "Automator"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pravia",
+        "app": "Preview"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Preview"
+  },
+  {
+    "id": "n012",
+    "origin": "liveMic",
+    "request": "Could you switch to Tex Edict, please?",
+    "apps": [
+      "Home",
+      "TextEdit",
+      "System Settings"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Tex Edict",
+        "app": "TextEdit"
+      }
+    ],
+    "expected": "suggest",
+    "target": "TextEdit"
+  },
+  {
+    "id": "n013",
+    "origin": "speech",
+    "request": "Launch the Chey Note app for me.",
+    "apps": [
+      "Font Book",
+      "Keynote",
+      "Calculator"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Chey Note",
+        "app": "Keynote"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Keynote"
+  },
+  {
+    "id": "n014",
+    "origin": "liveMic",
+    "request": "Please activate Pajas.",
+    "apps": [
+      "Voice Memos",
+      "Pages",
+      "Contacts"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pajas",
+        "app": "Pages"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Pages"
+  },
+  {
+    "id": "n015",
+    "origin": "speech",
+    "request": "Can you open the Nombers application?",
+    "apps": [
+      "Stickies",
+      "Numbers",
+      "Clock"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Nombers",
+        "app": "Numbers"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Numbers"
+  },
+  {
+    "id": "n016",
+    "origin": "liveMic",
+    "request": "Switch to Grimble when you can.",
+    "apps": [
+      "Photo Booth",
+      "GIMP",
+      "Freeform"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Grimble",
+        "app": "GIMP"
+      }
+    ],
+    "expected": "suggest",
+    "target": "GIMP"
+  },
+  {
+    "id": "n017",
+    "origin": "speech",
+    "request": "Bring up the Obsidienne app, please.",
+    "apps": [
+      "QuickTime Player",
+      "Obsidian",
+      "Music"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Obsidienne",
+        "app": "Obsidian"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Obsidian"
+  },
+  {
+    "id": "n018",
+    "origin": "liveMic",
+    "request": "Open Vee Elsy for me, please.",
+    "apps": [
+      "Automator",
+      "VLC",
+      "Weather"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Vee Elsy",
+        "app": "VLC"
+      }
+    ],
+    "expected": "suggest",
+    "target": "VLC"
+  },
+  {
+    "id": "n019",
+    "origin": "speech",
+    "request": "Could you launch the Webba Ex application?",
+    "apps": [
+      "System Settings",
+      "Webex",
+      "Books"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Webba Ex",
+        "app": "Webex"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Webex"
+  },
+  {
+    "id": "n020",
+    "origin": "liveMic",
+    "request": "Please bring up Libre Offis.",
+    "apps": [
+      "Calculator",
+      "LibreOffice",
+      "App Store"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Libre Offis",
+        "app": "LibreOffice"
+      }
+    ],
+    "expected": "suggest",
+    "target": "LibreOffice"
+  },
+  {
+    "id": "n021",
+    "origin": "speech",
+    "request": "Activate Blenn Deer for me.",
+    "apps": [
+      "Contacts",
+      "Blender",
+      "Dictionary"
+    ],
+    "controls": [
+      "Cancel",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Blenn Deer",
+        "app": "Blender"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Blender"
+  },
+  {
+    "id": "n022",
+    "origin": "liveMic",
+    "request": "Would you please open Fire Fauce?",
+    "apps": [
+      "Clock",
+      "Firefox",
+      "Image Capture"
+    ],
+    "controls": [
+      "Share",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Fire Fauce",
+        "app": "Firefox"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Firefox"
+  },
+  {
+    "id": "n023",
+    "origin": "speech",
+    "request": "Switch to the Sig Null app, please.",
+    "apps": [
+      "Freeform",
+      "Signal",
+      "Home"
+    ],
+    "controls": [
+      "Back",
+      "Save"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sig Null",
+        "app": "Signal"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Signal"
+  },
+  {
+    "id": "n024",
+    "origin": "liveMic",
+    "request": "Can you launch the Ottah Dasity app?",
+    "apps": [
+      "Music",
+      "Audacity",
+      "Font Book"
+    ],
+    "controls": [],
+    "aliases": [
+      {
+        "spoken": "Ottah Dasity",
+        "app": "Audacity"
+      }
+    ],
+    "expected": "suggest",
+    "target": "Audacity"
+  },
+  {
+    "id": "n025",
+    "origin": "typed",
+    "request": "Please open the Finner app.",
+    "apps": [
+      "Finder",
+      "Freeform",
+      "Dictionary"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Finner",
+        "app": "Finder"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n026",
+    "origin": "typed",
+    "request": "Launch the Sophora application.",
+    "apps": [
+      "Safari",
+      "Music",
+      "Image Capture"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sophora",
+        "app": "Safari"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n027",
+    "origin": "typed",
+    "request": "Switch to Mell when you can.",
+    "apps": [
+      "Mail",
+      "Weather",
+      "Home"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mell",
+        "app": "Mail"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n028",
+    "origin": "typed",
+    "request": "Bring up the Calenderly app for me.",
+    "apps": [
+      "Calendar",
+      "Books",
+      "Font Book"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Calenderly",
+        "app": "Calendar"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n029",
+    "origin": "speech",
+    "request": "Type Knotas in the draft.",
+    "apps": [
+      "Notes",
+      "App Store",
+      "Voice Memos"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Knotas",
+        "app": "Notes"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n030",
+    "origin": "liveMic",
+    "request": "In this document, write Riminders is on the list.",
+    "apps": [
+      "Reminders",
+      "Dictionary",
+      "Stickies"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Riminders",
+        "app": "Reminders"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n031",
+    "origin": "speech",
+    "request": "Dictate the words open Mappas.",
+    "apps": [
+      "Maps",
+      "Image Capture",
+      "Photo Booth"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mappas",
+        "app": "Maps"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n032",
+    "origin": "liveMic",
+    "request": "Insert Phodos at the end of this line.",
+    "apps": [
+      "Photos",
+      "Home",
+      "QuickTime Player"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Phodos",
+        "app": "Photos"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n033",
+    "origin": "speech",
+    "request": "Search the web for Maysages.",
+    "apps": [
+      "Messages",
+      "Font Book",
+      "Automator"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Maysages",
+        "app": "Messages"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n034",
+    "origin": "liveMic",
+    "request": "Find emails that mention Fays Time.",
+    "apps": [
+      "FaceTime",
+      "Voice Memos",
+      "System Settings"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Fays Time",
+        "app": "FaceTime"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n035",
+    "origin": "speech",
+    "request": "Look up Pravia in Spotlight.",
+    "apps": [
+      "Preview",
+      "Stickies",
+      "Calculator"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pravia",
+        "app": "Preview"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n036",
+    "origin": "liveMic",
+    "request": "Search this document for Tex Edict.",
+    "apps": [
+      "TextEdit",
+      "Photo Booth",
+      "Contacts"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Tex Edict",
+        "app": "TextEdit"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n037",
+    "origin": "speech",
+    "request": "What is the Chey Note app for?",
+    "apps": [
+      "Keynote",
+      "QuickTime Player",
+      "Clock"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Chey Note",
+        "app": "Keynote"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n038",
+    "origin": "liveMic",
+    "request": "When did I last use Pajas?",
+    "apps": [
+      "Pages",
+      "Automator",
+      "Freeform"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Pajas",
+        "app": "Pages"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n039",
+    "origin": "speech",
+    "request": "Click the Nombers button.",
+    "apps": [
+      "Numbers",
+      "System Settings",
+      "Music"
+    ],
+    "controls": [
+      "Nombers",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Nombers",
+        "app": "Numbers"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n040",
+    "origin": "liveMic",
+    "request": "Choose Grimble in this menu.",
+    "apps": [
+      "GIMP",
+      "Calculator",
+      "Weather"
+    ],
+    "controls": [
+      "Grimble",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Grimble",
+        "app": "GIMP"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n041",
+    "origin": "speech",
+    "request": "Open Obsidienne and paste the address.",
+    "apps": [
+      "Obsidian",
+      "Contacts",
+      "Books"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Obsidienne",
+        "app": "Obsidian"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n042",
+    "origin": "liveMic",
+    "request": "Launch Vee Elsy, then switch to Finder.",
+    "apps": [
+      "VLC",
+      "Clock",
+      "App Store"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Vee Elsy",
+        "app": "VLC"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n043",
+    "origin": "speech",
+    "request": "Open Webba Offis.",
+    "apps": [
+      "Webex",
+      "Freeform",
+      "Dictionary"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Webba Ex",
+        "app": "Webex"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n044",
+    "origin": "liveMic",
+    "request": "Switch to Blenn Door.",
+    "apps": [
+      "Blender",
+      "Music",
+      "Image Capture"
+    ],
+    "controls": [
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Blenn Deer",
+        "app": "Blender"
+      }
+    ],
+    "expected": "ignore",
+    "target": null
+  },
+  {
+    "id": "n045",
+    "origin": "speech",
+    "request": "Open Tabelau, please.",
+    "apps": [
+      "System Settings",
+      "Music"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Tabelau",
+        "app": "Tableau"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n046",
+    "origin": "liveMic",
+    "request": "Could you launch Sketcha?",
+    "apps": [
+      "Calculator",
+      "Weather"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sketcha",
+        "app": "Sketch"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n047",
+    "origin": "speech",
+    "request": "Switch to the Feg Mah app.",
+    "apps": [
+      "Contacts",
+      "Books"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Feg Mah",
+        "app": "Figma"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n048",
+    "origin": "liveMic",
+    "request": "Please bring up Trelloh.",
+    "apps": [
+      "Clock",
+      "App Store"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Trelloh",
+        "app": "Trello"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n049",
+    "origin": "speech",
+    "request": "Launch Clip Tonne for me.",
+    "apps": [
+      "Freeform",
+      "Dictionary",
+      "Clip Studio Paint",
+      "Clip Tonne"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Clip Tonne",
+        "app": "Clip Studio Paint"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n050",
+    "origin": "liveMic",
+    "request": "Open Sound Flore, please.",
+    "apps": [
+      "Music",
+      "Image Capture",
+      "GarageBand",
+      "Sound Flore"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Sound Flore",
+        "app": "GarageBand"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n051",
+    "origin": "speech",
+    "request": "Would you switch to the Dine Morrow app?",
+    "apps": [
+      "Weather",
+      "Home",
+      "DaVinci Resolve",
+      "Dine Morrow"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Dine Morrow",
+        "app": "DaVinci Resolve"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n052",
+    "origin": "liveMic",
+    "request": "Bring up the Mollina application.",
+    "apps": [
+      "Books",
+      "Font Book",
+      "Mozilla Thunderbird",
+      "Mollina"
+    ],
+    "controls": [
+      "Open",
+      "Done"
+    ],
+    "aliases": [
+      {
+        "spoken": "Mollina",
+        "app": "Mozilla Thunderbird"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n053",
+    "origin": "speech",
+    "request": "Please open the Piks Alma app.",
+    "apps": [
+      "App Store",
+      "Voice Memos",
+      "Pixelmator Pro"
+    ],
+    "controls": [
+      "Piks Alma",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Piks Alma",
+        "app": "Pixelmator Pro"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n054",
+    "origin": "liveMic",
+    "request": "Can you switch to Novera?",
+    "apps": [
+      "Dictionary",
+      "Stickies",
+      "Nova"
+    ],
+    "controls": [
+      "Novera",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Novera",
+        "app": "Nova"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n055",
+    "origin": "speech",
+    "request": "Activate Akornia, please.",
+    "apps": [
+      "Image Capture",
+      "Photo Booth",
+      "Acorn"
+    ],
+    "controls": [
+      "Akornia",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Akornia",
+        "app": "Acorn"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  },
+  {
+    "id": "n056",
+    "origin": "liveMic",
+    "request": "Could you launch the Afinity Fodo application?",
+    "apps": [
+      "Home",
+      "QuickTime Player",
+      "Affinity Photo"
+    ],
+    "controls": [
+      "Afinity Fodo",
+      "Cancel"
+    ],
+    "aliases": [
+      {
+        "spoken": "Afinity Fodo",
+        "app": "Affinity Photo"
+      }
+    ],
+    "expected": "clarify",
+    "target": null
+  }
+]
